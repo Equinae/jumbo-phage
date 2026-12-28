@@ -79,3 +79,16 @@ Gate 1 after rerun:
 
 Spot check (5 random jumbo + 5 random non-jumbo, seed 1): 10 of 10 correct for length and host.
 Checked: NC_019410.1, PP496441.1, NC_070882.1 (tier 2, no host field, genus taken from name), OQ992562.1, NC_042098.1, NC_070954.1, NC_047738.1, NC_030698.1, NC_048063.1, NC_016654.1.
+
+src/03...
+
+
+- 403 hosts, 214 needed, 241 phages dropped.
+- HOST GENOME CHECK: 0 hosts with 0 genomes, 10 with 1 genome, 204 with 2 or more, 9 genus fallback.
+- Gate 1b: 390 jumbo with host genome, 369 Tier 1, 6 families, 83 genera. PASS.
+
+
+## 2026-12-28 23:03 Preregistration frozen
+- Commit: https://github.com/Equinae/jumbo-phage/commit/2ddcd83
+- Seen before freezing: flow table, Gate 1 and Gate 1b numbers, 37% jumbo removed by the duplicate step, unresolved host list, host genome counts.
+- AI assistance (Claude) was used for the design and the draft. I reviewed it before committing.
