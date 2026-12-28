@@ -32,11 +32,11 @@ for phylum, genera in {
         Azospirillum Edwardsiella Hafnia Morganella Providencia Raoultella Plesiomonas Xylella Photobacterium
         Aliivibrio Moraxella Haemophilus Neisseria Francisella Bdellovibrio Cupriavidus Variovorax Delftia
         Comamonas Acidovorax Ochrobactrum Brevundimonas Sphingomonas Novosphingobium Bradyrhizobium
-        Mesorhizobium Gluconobacter Acetobacter Lelliottia Kluyvera Marinomonas Idiomarina Thalassomonas""",
+        Mesorhizobium Gluconobacter Acetobacter Lelliottia Kluyvera Marinomonas Idiomarina Thalassomonas Mannheimia Rheinheimera Pasteurella Kosakonia""",
     "Bacillota": """Bacillus Staphylococcus Streptococcus Lactococcus Enterococcus Listeria Clostridium
         Clostridioides Lactobacillus Lacticaseibacillus Lactiplantibacillus Limosilactobacillus Levilactobacillus
         Leuconostoc Oenococcus Pediococcus Paenibacillus Brevibacillus Geobacillus Lysinibacillus Weissella
-        Priestia Anoxybacillus Exiguobacterium Faecalibacterium Ruminococcus Peptoclostridium Streptococcus""",
+        Priestia Anoxybacillus Exiguobacterium Faecalibacterium Ruminococcus Peptoclostridium Streptococcus Brochothrix""",
     "Actinomycetota": """Mycobacterium Mycolicibacterium Gordonia Streptomyces Arthrobacter Rhodococcus
         Microbacterium Corynebacterium Cutibacterium Propionibacterium Nocardia Tsukamurella Brevibacterium
         Micrococcus Actinomyces Bifidobacterium Rothia Janibacter Kitasatospora Nocardioides Dietzia
@@ -45,7 +45,7 @@ for phylum, genera in {
     "Bacteroidota": """Bacteroides Flavobacterium Cellulophaga Prevotella Porphyromonas Capnocytophaga
         Polaribacter Formosa Zobellia Croceibacter Tenacibaculum Chryseobacterium Elizabethkingia Riemerella
         Myroides Parabacteroides Cytophaga Dokdonia""",
-    "Cyanobacteriota": "Synechococcus Prochlorococcus Synechocystis Anabaena Nostoc Microcystis Cyanobium Planktothrix",
+    "Cyanobacteriota": "Synechococcus Prochlorococcus Synechocystis Anabaena Nostoc Microcystis Cyanobium Planktothrix Leptolyngbya Nodularia",
     "Campylobacterota": "Campylobacter Helicobacter Arcobacter",
     "Deinococcota": "Thermus Deinococcus",
     "Fusobacteriota": "Fusobacterium",

@@ -2,40 +2,34 @@ first_word,n_phages,example
 Halorubrum,16,Halorubrum sodomense
 Haloarcula,8,Haloarcula japonica
 Candidatus,8,Candidatus Puniceispirillum marinum IMCC1322
-Mannheimia,7,Mannheimia haemolytica biovar 1 serotype A1; ST1
 Phage,7,Phage NCTB
 Salinibacter,6,Salinibacter
-Rheinheimera,5,Rheinheimera sp. BAL341
-Shewanella,5,Shewanella sp. phage 1/40
-Pasteurella,4,Pasteurella multocida FCf91
 Enterobacteria,4,Enterobacteria phage T6
-Kosakonia,4,Kosakonia cowanii
-Leptolyngbya,4,Leptolyngbya boryana IU 594
-Brochothrix,3,Brochothrix thermosphacta
 Bacteriophage,3,Bacteriophage DSS3_VP1
-Nodularia,3,Nodularia spumigena kac68
-Natrialba,2,Natrialba magadii ATCC 43099
-Persicivirga,2,Persicivirga sp. IMCC12024
 Halobacterium,2,Halobacterium salinarum strain S9
-Lentibacter,2,Lentibacter sp. SH36
-Phormidium,2,Phormidium
 Salinivibrio,2,Salinivibrio sp.
+Phormidium,2,Phormidium
 Lactococcus,2,Lactococcus lactis phage P475
+Persicivirga,2,Persicivirga sp. IMCC12024
+Lentibacter,2,Lentibacter sp. SH36
 Sodalis,2,Sodalis glossinidius
-Maribacter,2,Maribacter forsetii DSM18668
 Stx,2,Stx converting phage vB_EcoS_P27
 Carnobacterium,2,Carnobacterium divergens
 Stx1,2,Stx1 converting phage AU6Stx1
+Maribacter,2,Maribacter forsetii DSM18668
 Methanobacterium,2,Methanobacterium formicicum Khl10
-Parasynechococcus,1,Parasynechococcus marenigrum WH 8102
+Natrialba,2,Natrialba magadii ATCC 43099
 Olleya,1,Olleya sp. HaHaR_3_96
-Actinoplanes,1,Actinoplanes sp. SN223/29
-Rhodoferax,1,Rhodoferax sp. IMCC26218
+Parasynechococcus,1,Parasynechococcus marenigrum WH 8102
+Nitrincola,1,Nitrincola sp. M3-16
 Plectonema,1,Plectonema sp.
 Podophage,1,Podophage Lau218
+Actinoplanes,1,Actinoplanes sp. SN223/29
 Psychrobacter,1,Psychrobacter sp. MV2
 Pteropus,1,Pteropus tonganus
 Puniceicoccales,1,Puniceicoccales sp. IMCC8625
+Rhodoferax,1,Rhodoferax sp. IMCC26218
+Methanothermobacter,1,Methanothermobacter
 Rhodothermus,1,Rhodothermus marinus
 Rhodovulum,1,Rhodovulum sp. P5
 Salicola,1,Salicola sp. PV4
@@ -44,10 +38,10 @@ Tetrasphaera,1,Tetrasphaera jenkinsii
 Thermoanaerobacterium,1,Thermoanaerobacterium saccharolyticum JW/SL-YS485
 Tunturiibacter,1,Tunturiibacter psychrotolerans X4BP1
 Winograskyella,1,Winograskyella sp. HaHa_3_26
-Nitrincola,1,Nitrincola sp. M3-16
-Lomovskayavirus,1,Lomovskayavirus C31
 Myxococcus,1,Myxococcus xanthus strain DK883
-Methanothermobacter,1,Methanothermobacter
+Listonella,1,Listonella pelagia
+Methanoculleus,1,Methanoculleus bourgensis E02.3
+Methanocaldococcus,1,Methanocaldococcus fervens
 Alcaligenes,1,Alcaligenes faecalis 10106
 Aquamicrobium,1,Aquamicrobium sp. H14
 Aquingentivirus,1,Aquingentivirus P7
@@ -71,8 +65,6 @@ Iodobacter,1,Iodobacter sp. CdM7
 Janthinobacterium,1,Janthinobacterium lividum EIF1
 Leclercia,1,Leclercia adecarboxylata P10164
 Leptolyngba,1,Leptolyngba boryana FACHB-402
-Listonella,1,Listonella pelagia
 Aeribacillus,1,Aeribacillus pallidus
-Methanocaldococcus,1,Methanocaldococcus fervens
-Methanoculleus,1,Methanoculleus bourgensis E02.3
+Lomovskayavirus,1,Lomovskayavirus C31
 [Ruminococcus],1,[Ruminococcus] gnavus ATCC 29149

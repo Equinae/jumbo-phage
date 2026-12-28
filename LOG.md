@@ -20,8 +20,6 @@ The closest related work, tests tRNA number and lifestyle versus host compositio
 
 # 2026/12/28
 
-## 2026-12-28
-
 src/02_qc_and_hosts.py 
 
 Flow table (records / jumbo):
@@ -48,3 +46,36 @@ Notes:
 - 154 of 389 jumbo phages (40%) have no family, so protein matching matters more.
 - Duplicate filter removed 228 of 617 jumbo phages (37%). The ones I looked at were mostly 0.998 to 1.000 similar (same phage sequenced more than once).
 - Unresolved hosts: leaving out archaea (Halorubrum, Haloarcula, Natrialba, Halobacterium), Enterobacteria, Phage, Bacteriophage, Candidatus. Archaeal phages are excluded.
+
+
+## rerun
+
+Changes made after seeing counts only (no GC or composition values looked at):
+- NAME_RE now allows "sp." between genus and "phage", so names like "Shewanella sp. phage 1/40" give a Tier 2 host. Found because 5 Shewanella phages had no host field and were dropped.
+- Added 7 host genera to PHYLUM (each phylum checked on NCBI Taxonomy):
+  - Pseudomonadota: Mannheimia, Rheinheimera, Pasteurella, Kosakonia
+  - Cyanobacteriota: Leptolyngbya, Nodularia
+  - Bacillota: Brochothrix
+
+Flow table after rerun (records / jumbo):
+- unique accessions: 5776 / 669
+- filter 1, complete genome only: 5745 / 642
+- filter 2, not metagenome-derived: 5620 / 622
+- filter 3, host resolved: 5493 / 619
+- filter 4, near-duplicates removed: 5068 / 390
+
+Gate 1 after rerun:
+- final phages: 5068 (jumbo: 390, non-jumbo: 4678)
+- jumbo with tier-1 host: 369 (tier 1 + 2: 390)
+- jumbo families (known family only): 6
+- jumbo with unclassified family: 154
+- jumbo genera: 83, jumbo host genera: 41
+- 180-200 kb phages: 34
+- host conflict flag: 33
+- almost no annotation: 1
+- unresolved host names: 127 phages
+- Result: PASS (same as first run).
+
+
+Spot check (5 random jumbo + 5 random non-jumbo, seed 1): 10 of 10 correct for length and host.
+Checked: NC_019410.1, PP496441.1, NC_070882.1 (tier 2, no host field, genus taken from name), OQ992562.1, NC_042098.1, NC_070954.1, NC_047738.1, NC_030698.1, NC_048063.1, NC_016654.1.

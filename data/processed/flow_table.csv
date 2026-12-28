@@ -3,5 +3,5 @@ records parsed (with repeats),5908,
 unique accessions (repeats removed),5776,669.0
 filter 1: complete genome only,5745,642.0
 filter 2: not metagenome-derived,5620,622.0
-filter 3: host resolved (tier 1 or 2),5458,617.0
-filter 4: near-duplicates removed (Jaccard >= 0.8),5038,389.0
+filter 3: host resolved (tier 1 or 2),5493,619.0
+filter 4: near-duplicates removed (Jaccard >= 0.8),5068,390.0
