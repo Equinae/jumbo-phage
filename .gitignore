@@ -3,3 +3,5 @@ data/reference/
 .venv/
 __pycache__/
 .DS_Store
+data/processed/genomes.fasta
+data/processed/proteins.faa
