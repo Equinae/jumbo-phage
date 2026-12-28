@@ -17,3 +17,34 @@ refseq records on disk: 5239
 
 
 The closest related work, tests tRNA number and lifestyle versus host composition in 154 phages, no jumbo and no matched design
+
+# 2026/12/28
+
+## 2026-12-28
+
+src/02_qc_and_hosts.py 
+
+Flow table (records / jumbo):
+- records parsed (with repeats): 5908
+- unique accessions: 5776 / 669
+- filter 1, complete genome only: 5745 / 642
+- filter 2, not metagenome-derived: 5620 / 622
+- filter 3, host resolved: 5458 / 617
+- filter 4, near-duplicates removed (Jaccard >= 0.8): 5038 / 389
+
+Gate 1:
+- final phages: 5038 (jumbo: 389, non-jumbo: 4649)
+- jumbo with tier-1 host: 368 (tier 1 + 2: 389)
+- jumbo families (tier 1, known family only): 6
+- jumbo with unclassified family: 154
+- jumbo genera: 82, jumbo host genera: 40
+- 180-200 kb phages (sensitivity set): 34
+- phages with host conflict flag: 32
+- phages with almost no annotation (< 10 CDS): 1
+- unresolved host names: 162 phages
+- Result: PASS (about 40+ jumbo with host, 6 families, 82 genera).
+
+Notes:
+- 154 of 389 jumbo phages (40%) have no family, so protein matching matters more.
+- Duplicate filter removed 228 of 617 jumbo phages (37%). The ones I looked at were mostly 0.998 to 1.000 similar (same phage sequenced more than once).
+- Unresolved hosts: leaving out archaea (Halorubrum, Haloarcula, Natrialba, Halobacterium), Enterobacteria, Phage, Bacteriophage, Candidatus. Archaeal phages are excluded.

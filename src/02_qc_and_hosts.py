@@ -60,7 +60,7 @@ BAD_GENERA = {"Enterobacteria", "Bacteria", "Bacterium", "Uncultured", "Unknown"
               "Environmental", "Gamma", "Alpha", "Candidatus", "Marine", "Cyanophage", "Phage", "Virus",
               "Synthetic"}
 NOT_SPECIES = {"sp", "spp", "cf", "aff", "subsp", "bacterium", "phage"}
-NAME_RE = re.compile(r"^([A-Z][a-z]+)\s+(?:phage|virus|bacteriophage)\b")
+NAME_RE = re.compile(r"^([A-Z][a-z]+)\s+(?:sp\.?\s+)?(?:phage|virus|bacteriophage)\b")
 INTEGRASE_RE = re.compile(r"integrase|excisionase|site-specific recombinase|(tyrosine|serine) recombinase", re.I)
 
 
