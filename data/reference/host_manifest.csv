@@ -1,0 +1,1001 @@
+host_unit,assembly,file,organism,category,fallback_to_genus
+Erwinia amylovora,GCF_043228865.1,Erwinia_amylovora/GCF_043228865.1.fna.gz,Erwinia amylovora (enterobacteria),reference genome,False
+Erwinia amylovora,GCF_052055515.1,Erwinia_amylovora/GCF_052055515.1.fna.gz,Erwinia amylovora (enterobacteria),na,False
+Erwinia amylovora,GCF_023612755.1,Erwinia_amylovora/GCF_023612755.1.fna.gz,Erwinia amylovora (enterobacteria),na,False
+Erwinia amylovora,GCF_025987825.1,Erwinia_amylovora/GCF_025987825.1.fna.gz,Erwinia amylovora (enterobacteria),na,False
+Erwinia amylovora,GCF_017161565.1,Erwinia_amylovora/GCF_017161565.1.fna.gz,Erwinia amylovora (enterobacteria),na,False
+Pseudomonas aeruginosa,GCF_000006765.1,Pseudomonas_aeruginosa/GCF_000006765.1.fna.gz,Pseudomonas aeruginosa PAO1 (g-proteobacteria),reference genome,False
+Pseudomonas aeruginosa,GCF_054130095.1,Pseudomonas_aeruginosa/GCF_054130095.1.fna.gz,Pseudomonas aeruginosa (g-proteobacteria),na,False
+Pseudomonas aeruginosa,GCF_984923205.1,Pseudomonas_aeruginosa/GCF_984923205.1.fna.gz,Pseudomonas aeruginosa (g-proteobacteria),na,False
+Pseudomonas aeruginosa,GCF_054130415.1,Pseudomonas_aeruginosa/GCF_054130415.1.fna.gz,Pseudomonas aeruginosa (g-proteobacteria),na,False
+Pseudomonas aeruginosa,GCF_990092647.1,Pseudomonas_aeruginosa/GCF_990092647.1.fna.gz,Pseudomonas aeruginosa (g-proteobacteria),na,False
+Escherichia coli,GCF_000008865.2,Escherichia_coli/GCF_000008865.2.fna.gz,Escherichia coli O157:H7 str. Sakai (E. coli),reference genome,False
+Escherichia coli,GCF_000005845.2,Escherichia_coli/GCF_000005845.2.fna.gz,Escherichia coli str. K-12 substr. MG1655 (E. coli),reference genome,False
+Escherichia coli,GCF_988243515.1,Escherichia_coli/GCF_988243515.1.fna.gz,Escherichia coli (E. coli),na,False
+Escherichia coli,GCF_056502095.1,Escherichia_coli/GCF_056502095.1.fna.gz,Escherichia coli (E. coli),na,False
+Escherichia coli,GCF_059719375.1,Escherichia_coli/GCF_059719375.1.fna.gz,Escherichia coli (E. coli),na,False
+Synechococcus,GCF_062030775.1,Synechococcus/GCF_062030775.1.fna.gz,Synechococcus lacustris (cyanobacteria),reference genome,False
+Synechococcus,GCF_022984195.1,Synechococcus/GCF_022984195.1.fna.gz,Synechococcus elongatus PCC 6301 (cyanobacteria),reference genome,False
+Synechococcus,GCF_014279755.1,Synechococcus/GCF_014279755.1.fna.gz,Synechococcus sp. PROS-U-1 (cyanobacteria),na,False
+Synechococcus,GCF_047304555.1,Synechococcus/GCF_047304555.1.fna.gz,Synechococcus sp. WH 6501 (cyanobacteria),na,False
+Synechococcus,GCF_014279975.1,Synechococcus/GCF_014279975.1.fna.gz,Synechococcus sp. BIOS-U3-1 (cyanobacteria),na,False
+Aeromonas hydrophila,GCF_000014805.1,Aeromonas_hydrophila/GCF_000014805.1.fna.gz,Aeromonas hydrophila subsp. hydrophila ATCC 7966 (g-proteobacteria),reference genome,False
+Aeromonas hydrophila,GCF_022759545.1,Aeromonas_hydrophila/GCF_022759545.1.fna.gz,Aeromonas hydrophila (g-proteobacteria),na,False
+Aeromonas hydrophila,GCF_003014775.1,Aeromonas_hydrophila/GCF_003014775.1.fna.gz,Aeromonas hydrophila (g-proteobacteria),na,False
+Aeromonas hydrophila,GCF_043553125.1,Aeromonas_hydrophila/GCF_043553125.1.fna.gz,Aeromonas hydrophila (g-proteobacteria),na,False
+Aeromonas hydrophila,GCF_001687125.1,Aeromonas_hydrophila/GCF_001687125.1.fna.gz,Aeromonas hydrophila (g-proteobacteria),na,False
+Klebsiella pneumoniae,GCF_000240185.1,Klebsiella_pneumoniae/GCF_000240185.1.fna.gz,Klebsiella pneumoniae subsp. pneumoniae HS11286 (enterobacteria),reference genome,False
+Klebsiella pneumoniae,GCF_055824735.1,Klebsiella_pneumoniae/GCF_055824735.1.fna.gz,Klebsiella pneumoniae (enterobacteria),na,False
+Klebsiella pneumoniae,GCF_062122194.1,Klebsiella_pneumoniae/GCF_062122194.1.fna.gz,Klebsiella pneumoniae (enterobacteria),na,False
+Klebsiella pneumoniae,GCF_055383235.2,Klebsiella_pneumoniae/GCF_055383235.2.fna.gz,Klebsiella pneumoniae (enterobacteria),na,False
+Klebsiella pneumoniae,GCF_004311565.2,Klebsiella_pneumoniae/GCF_004311565.2.fna.gz,Klebsiella pneumoniae (enterobacteria),na,False
+Salmonella enterica,GCF_000006945.2,Salmonella_enterica/GCF_000006945.2.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium str. LT2 (enterobacteria),reference genome,False
+Salmonella enterica,GCF_052401555.1,Salmonella_enterica/GCF_052401555.1.fna.gz,Salmonella enterica (enterobacteria),na,False
+Salmonella enterica,GCF_058491075.1,Salmonella_enterica/GCF_058491075.1.fna.gz,Salmonella enterica (enterobacteria),na,False
+Salmonella enterica,GCF_052401545.1,Salmonella_enterica/GCF_052401545.1.fna.gz,Salmonella enterica (enterobacteria),na,False
+Salmonella enterica,GCF_062091013.1,Salmonella_enterica/GCF_062091013.1.fna.gz,Salmonella enterica subsp. enterica serovar Dublin (enterobacteria),na,False
+Vibrio alginolyticus,GCF_023650915.1,Vibrio_alginolyticus/GCF_023650915.1.fna.gz,Vibrio alginolyticus (g-proteobacteria),reference genome,False
+Vibrio alginolyticus,GCF_001679745.1,Vibrio_alginolyticus/GCF_001679745.1.fna.gz,Vibrio alginolyticus (g-proteobacteria),na,False
+Vibrio alginolyticus,GCF_062127550.1,Vibrio_alginolyticus/GCF_062127550.1.fna.gz,Vibrio alginolyticus (g-proteobacteria),na,False
+Vibrio alginolyticus,GCF_009665435.1,Vibrio_alginolyticus/GCF_009665435.1.fna.gz,Vibrio alginolyticus (g-proteobacteria),na,False
+Vibrio alginolyticus,GCF_022343145.1,Vibrio_alginolyticus/GCF_022343145.1.fna.gz,Vibrio alginolyticus (g-proteobacteria),na,False
+Caulobacter vibrioides,GCF_000022005.1,Caulobacter_vibrioides/GCF_000022005.1.fna.gz,Caulobacter vibrioides NA1000 (a-proteobacteria),reference genome,False
+Caulobacter vibrioides,GCF_002310455.2,Caulobacter_vibrioides/GCF_002310455.2.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Caulobacter vibrioides,GCF_052446975.1,Caulobacter_vibrioides/GCF_052446975.1.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Caulobacter vibrioides,GCF_002310295.2,Caulobacter_vibrioides/GCF_002310295.2.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Caulobacter vibrioides,GCF_003856435.1,Caulobacter_vibrioides/GCF_003856435.1.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Staphylococcus aureus,GCF_000013425.1,Staphylococcus_aureus/GCF_000013425.1.fna.gz,Staphylococcus aureus subsp. aureus NCTC 8325 (firmicutes),reference genome,False
+Staphylococcus aureus,GCF_055394105.1,Staphylococcus_aureus/GCF_055394105.1.fna.gz,Staphylococcus aureus (firmicutes),na,False
+Staphylococcus aureus,GCF_055390405.1,Staphylococcus_aureus/GCF_055390405.1.fna.gz,Staphylococcus aureus (firmicutes),na,False
+Staphylococcus aureus,GCF_059717865.1,Staphylococcus_aureus/GCF_059717865.1.fna.gz,Staphylococcus aureus (firmicutes),na,False
+Staphylococcus aureus,GCF_053165455.1,Staphylococcus_aureus/GCF_053165455.1.fna.gz,Staphylococcus aureus (firmicutes),na,False
+Serratia marcescens,GCF_030291735.1,Serratia_marcescens/GCF_030291735.1.fna.gz,Serratia marcescens (enterobacteria),reference genome,False
+Serratia marcescens,GCF_009834305.1,Serratia_marcescens/GCF_009834305.1.fna.gz,Serratia marcescens (enterobacteria),na,False
+Serratia marcescens,GCF_054165965.1,Serratia_marcescens/GCF_054165965.1.fna.gz,Serratia marcescens (enterobacteria),na,False
+Serratia marcescens,GCF_009909345.1,Serratia_marcescens/GCF_009909345.1.fna.gz,Serratia marcescens (enterobacteria),na,False
+Serratia marcescens,GCF_037287525.1,Serratia_marcescens/GCF_037287525.1.fna.gz,Serratia marcescens (enterobacteria),na,False
+Aeromonas salmonicida,GCF_028355655.1,Aeromonas_salmonicida/GCF_028355655.1.fna.gz,Aeromonas salmonicida (g-proteobacteria),reference genome,False
+Aeromonas salmonicida,GCF_020683025.1,Aeromonas_salmonicida/GCF_020683025.1.fna.gz,Aeromonas salmonicida subsp. salmonicida (g-proteobacteria),na,False
+Aeromonas salmonicida,GCF_047276505.1,Aeromonas_salmonicida/GCF_047276505.1.fna.gz,Aeromonas salmonicida (g-proteobacteria),na,False
+Aeromonas salmonicida,GCF_027947675.1,Aeromonas_salmonicida/GCF_027947675.1.fna.gz,Aeromonas salmonicida subsp. salmonicida (g-proteobacteria),na,False
+Aeromonas salmonicida,GCF_054332535.1,Aeromonas_salmonicida/GCF_054332535.1.fna.gz,Aeromonas salmonicida (g-proteobacteria),na,False
+Pseudomonas putida,GCF_000412675.1,Pseudomonas_putida/GCF_000412675.1.fna.gz,Pseudomonas putida NBRC 14164 (g-proteobacteria),reference genome,False
+Pseudomonas putida,GCF_000495455.2,Pseudomonas_putida/GCF_000495455.2.fna.gz,Pseudomonas putida S12 (g-proteobacteria),na,False
+Pseudomonas putida,GCF_037100255.1,Pseudomonas_putida/GCF_037100255.1.fna.gz,Pseudomonas putida (g-proteobacteria),na,False
+Pseudomonas putida,GCF_001886975.1,Pseudomonas_putida/GCF_001886975.1.fna.gz,Pseudomonas putida (g-proteobacteria),na,False
+Pseudomonas putida,GCF_059757495.1,Pseudomonas_putida/GCF_059757495.1.fna.gz,Pseudomonas putida (g-proteobacteria),na,False
+Pseudomonas,GCF_060345365.1,Pseudomonas/GCF_060345365.1.fna.gz,Pseudomonas pudica (g-proteobacteria),reference genome,False
+Pseudomonas,GCF_059716095.1,Pseudomonas/GCF_059716095.1.fna.gz,Pseudomonas gregormendelii (g-proteobacteria),reference genome,False
+Pseudomonas,GCF_059703885.1,Pseudomonas/GCF_059703885.1.fna.gz,Pseudomonas cerasi (g-proteobacteria),reference genome,False
+Pseudomonas,GCF_058743755.1,Pseudomonas/GCF_058743755.1.fna.gz,Pseudomonas laurylsulfatiphila (g-proteobacteria),reference genome,False
+Pseudomonas,GCF_055380095.1,Pseudomonas/GCF_055380095.1.fna.gz,Pseudomonas allii (g-proteobacteria),reference genome,False
+Vibrio parahaemolyticus,GCF_000196095.1,Vibrio_parahaemolyticus/GCF_000196095.1.fna.gz,Vibrio parahaemolyticus RIMD 2210633 (g-proteobacteria),reference genome,False
+Vibrio parahaemolyticus,GCF_062058151.1,Vibrio_parahaemolyticus/GCF_062058151.1.fna.gz,Vibrio parahaemolyticus (g-proteobacteria),na,False
+Vibrio parahaemolyticus,GCF_062123534.1,Vibrio_parahaemolyticus/GCF_062123534.1.fna.gz,Vibrio parahaemolyticus (g-proteobacteria),na,False
+Vibrio parahaemolyticus,GCF_021729965.1,Vibrio_parahaemolyticus/GCF_021729965.1.fna.gz,Vibrio parahaemolyticus (g-proteobacteria),na,False
+Vibrio parahaemolyticus,GCF_021729985.1,Vibrio_parahaemolyticus/GCF_021729985.1.fna.gz,Vibrio parahaemolyticus (g-proteobacteria),na,False
+Brevundimonas pondensis,GCF_017487345.1,Brevundimonas_pondensis/GCF_017487345.1.fna.gz,Brevundimonas pondensis (a-proteobacteria),reference genome,False
+Salmonella,GCF_000006945.2,Salmonella/GCF_000006945.2.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium str. LT2 (enterobacteria),reference genome,False
+Salmonella,GCF_000252995.1,Salmonella/GCF_000252995.1.fna.gz,Salmonella bongori NCTC 12419 (enterobacteria),reference genome,False
+Salmonella,GCF_059739455.1,Salmonella/GCF_059739455.1.fna.gz,Salmonella enterica (enterobacteria),na,False
+Salmonella,GCF_051998265.1,Salmonella/GCF_051998265.1.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium (enterobacteria),na,False
+Salmonella,GCF_062091018.1,Salmonella/GCF_062091018.1.fna.gz,Salmonella enterica subsp. enterica serovar Dublin (enterobacteria),na,False
+Caulobacter crescentus,GCF_000022005.1,Caulobacter_crescentus/GCF_000022005.1.fna.gz,Caulobacter vibrioides NA1000 (a-proteobacteria),reference genome,False
+Caulobacter crescentus,GCF_002310455.2,Caulobacter_crescentus/GCF_002310455.2.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Caulobacter crescentus,GCF_052446975.1,Caulobacter_crescentus/GCF_052446975.1.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Caulobacter crescentus,GCF_003856435.1,Caulobacter_crescentus/GCF_003856435.1.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Caulobacter crescentus,GCF_002310295.2,Caulobacter_crescentus/GCF_002310295.2.fna.gz,Caulobacter vibrioides (a-proteobacteria),na,False
+Ralstonia solanacearum,GCF_001587155.1,Ralstonia_solanacearum/GCF_001587155.1.fna.gz,Ralstonia solanacearum (b-proteobacteria),reference genome,False
+Ralstonia solanacearum,GCF_003515165.1,Ralstonia_solanacearum/GCF_003515165.1.fna.gz,Ralstonia solanacearum (b-proteobacteria),na,False
+Ralstonia solanacearum,GCF_003515485.1,Ralstonia_solanacearum/GCF_003515485.1.fna.gz,Ralstonia solanacearum (b-proteobacteria),na,False
+Ralstonia solanacearum,GCF_003515185.1,Ralstonia_solanacearum/GCF_003515185.1.fna.gz,Ralstonia solanacearum (b-proteobacteria),na,False
+Ralstonia solanacearum,GCF_029219985.1,Ralstonia_solanacearum/GCF_029219985.1.fna.gz,Ralstonia solanacearum MolK2 (b-proteobacteria),na,False
+Bacillus subtilis,GCF_000009045.1,Bacillus_subtilis/GCF_000009045.1.fna.gz,Bacillus subtilis subsp. subtilis str. 168 (firmicutes),reference genome,False
+Bacillus subtilis,GCF_040616335.1,Bacillus_subtilis/GCF_040616335.1.fna.gz,Bacillus subtilis (firmicutes),na,False
+Bacillus subtilis,GCF_054552615.1,Bacillus_subtilis/GCF_054552615.1.fna.gz,Bacillus subtilis (firmicutes),na,False
+Bacillus subtilis,GCF_062039167.1,Bacillus_subtilis/GCF_062039167.1.fna.gz,Bacillus subtilis (firmicutes),na,False
+Bacillus subtilis,GCF_054065575.1,Bacillus_subtilis/GCF_054065575.1.fna.gz,Bacillus subtilis (firmicutes),na,False
+Dickeya solani,GCF_001644705.1,Dickeya_solani/GCF_001644705.1.fna.gz,Dickeya solani IPO 2222 (enterobacteria),reference genome,False
+Dickeya solani,GCF_002846995.1,Dickeya_solani/GCF_002846995.1.fna.gz,Dickeya solani (enterobacteria),na,False
+Dickeya solani,GCF_001401705.2,Dickeya_solani/GCF_001401705.2.fna.gz,Dickeya solani (enterobacteria),na,False
+Dickeya solani,GCF_032681045.1,Dickeya_solani/GCF_032681045.1.fna.gz,Dickeya solani (enterobacteria),na,False
+Dickeya solani,GCF_013334125.1,Dickeya_solani/GCF_013334125.1.fna.gz,Dickeya solani (enterobacteria),na,False
+Aeromonas dhakensis,GCF_002285935.1,Aeromonas_dhakensis/GCF_002285935.1.fna.gz,Aeromonas dhakensis (g-proteobacteria),reference genome,False
+Aeromonas dhakensis,GCF_062114080.1,Aeromonas_dhakensis/GCF_062114080.1.fna.gz,Aeromonas dhakensis (g-proteobacteria),na,False
+Aeromonas dhakensis,GCF_029773285.1,Aeromonas_dhakensis/GCF_029773285.1.fna.gz,Aeromonas dhakensis (g-proteobacteria),na,False
+Aeromonas dhakensis,GCF_037076385.1,Aeromonas_dhakensis/GCF_037076385.1.fna.gz,Aeromonas dhakensis (g-proteobacteria),na,False
+Aeromonas dhakensis,GCF_054343955.1,Aeromonas_dhakensis/GCF_054343955.1.fna.gz,Aeromonas dhakensis (g-proteobacteria),na,False
+Pseudomonas fluorescens,GCF_015074865.1,Pseudomonas_fluorescens/GCF_015074865.1.fna.gz,Pseudomonas fluorescens (g-proteobacteria),na,False
+Pseudomonas fluorescens,GCF_034044755.2,Pseudomonas_fluorescens/GCF_034044755.2.fna.gz,Pseudomonas fluorescens (g-proteobacteria),na,False
+Pseudomonas fluorescens,GCF_010448615.1,Pseudomonas_fluorescens/GCF_010448615.1.fna.gz,Pseudomonas fluorescens (g-proteobacteria),na,False
+Pseudomonas fluorescens,GCF_900475215.1,Pseudomonas_fluorescens/GCF_900475215.1.fna.gz,Pseudomonas fluorescens (g-proteobacteria),na,False
+Pseudomonas fluorescens,GCF_931907645.1,Pseudomonas_fluorescens/GCF_931907645.1.fna.gz,Pseudomonas [fluorescens] SBW25 (g-proteobacteria),na,False
+Vibrio,GCF_059739285.1,Vibrio/GCF_059739285.1.fna.gz,Vibrio halioticoli (g-proteobacteria),reference genome,False
+Vibrio,GCF_059739275.1,Vibrio/GCF_059739275.1.fna.gz,Vibrio ezurae (g-proteobacteria),reference genome,False
+Vibrio,GCF_059739265.1,Vibrio/GCF_059739265.1.fna.gz,Vibrio superstes (g-proteobacteria),reference genome,False
+Vibrio,GCF_055391395.1,Vibrio/GCF_055391395.1.fna.gz,Vibrio sabulosilitoris (g-proteobacteria),reference genome,False
+Vibrio,GCF_050870795.1,Vibrio/GCF_050870795.1.fna.gz,Vibrio sinus (g-proteobacteria),reference genome,False
+Aeromonas veronii,GCF_008693705.1,Aeromonas_veronii/GCF_008693705.1.fna.gz,Aeromonas veronii (g-proteobacteria),reference genome,False
+Aeromonas veronii,GCF_062130184.1,Aeromonas_veronii/GCF_062130184.1.fna.gz,Aeromonas veronii (g-proteobacteria),na,False
+Aeromonas veronii,GCF_057220695.1,Aeromonas_veronii/GCF_057220695.1.fna.gz,Aeromonas veronii (g-proteobacteria),na,False
+Aeromonas veronii,GCF_052954495.1,Aeromonas_veronii/GCF_052954495.1.fna.gz,Aeromonas veronii (g-proteobacteria),na,False
+Aeromonas veronii,GCF_029773485.1,Aeromonas_veronii/GCF_029773485.1.fna.gz,Aeromonas veronii (g-proteobacteria),na,False
+Burkholderia glumae,GCF_000960995.1,Burkholderia_glumae/GCF_000960995.1.fna.gz,Burkholderia glumae LMG 2196 = ATCC 33617 (b-proteobacteria),reference genome,False
+Burkholderia glumae,GCF_016598875.1,Burkholderia_glumae/GCF_016598875.1.fna.gz,Burkholderia glumae (b-proteobacteria),na,False
+Burkholderia glumae,GCF_016026055.1,Burkholderia_glumae/GCF_016026055.1.fna.gz,Burkholderia glumae (b-proteobacteria),na,False
+Burkholderia glumae,GCF_017858835.1,Burkholderia_glumae/GCF_017858835.1.fna.gz,Burkholderia glumae (b-proteobacteria),na,False
+Burkholderia glumae,GCF_024663015.1,Burkholderia_glumae/GCF_024663015.1.fna.gz,Burkholderia glumae (b-proteobacteria),na,False
+Vibrio natriegens,GCF_001456255.1,Vibrio_natriegens/GCF_001456255.1.fna.gz,Vibrio natriegens NBRC 15636 = ATCC 14048 = DSM 759 (g-proteobacteria),reference genome,False
+Vibrio natriegens,GCF_041475595.1,Vibrio_natriegens/GCF_041475595.1.fna.gz,Vibrio natriegens (g-proteobacteria),na,False
+Vibrio natriegens,GCF_049187005.1,Vibrio_natriegens/GCF_049187005.1.fna.gz,Vibrio natriegens (g-proteobacteria),na,False
+Vibrio natriegens,GCF_054110305.1,Vibrio_natriegens/GCF_054110305.1.fna.gz,Vibrio natriegens (g-proteobacteria),na,False
+Vibrio natriegens,GCF_022832815.1,Vibrio_natriegens/GCF_022832815.1.fna.gz,Vibrio natriegens (g-proteobacteria),na,False
+Bacillus cereus,GCF_006094295.1,Bacillus_cereus/GCF_006094295.1.fna.gz,Bacillus cereus ATCC 14579 (firmicutes),reference genome,False
+Bacillus cereus,GCF_054901695.1,Bacillus_cereus/GCF_054901695.1.fna.gz,Bacillus cereus (firmicutes),na,False
+Bacillus cereus,GCF_062090871.1,Bacillus_cereus/GCF_062090871.1.fna.gz,Bacillus cereus (firmicutes),na,False
+Bacillus cereus,GCF_045277855.1,Bacillus_cereus/GCF_045277855.1.fna.gz,Bacillus cereus (firmicutes),na,False
+Bacillus cereus,GCF_021655215.1,Bacillus_cereus/GCF_021655215.1.fna.gz,Bacillus cereus (firmicutes),na,False
+Pseudomonas syringae,GCF_018394375.1,Pseudomonas_syringae/GCF_018394375.1.fna.gz,Pseudomonas syringae (g-proteobacteria),reference genome,False
+Pseudomonas syringae,GCF_001913235.1,Pseudomonas_syringae/GCF_001913235.1.fna.gz,Pseudomonas syringae pv. actinidiae (g-proteobacteria),na,False
+Pseudomonas syringae,GCF_026261685.1,Pseudomonas_syringae/GCF_026261685.1.fna.gz,Pseudomonas syringae (g-proteobacteria),na,False
+Pseudomonas syringae,GCF_000452585.2,Pseudomonas_syringae/GCF_000452585.2.fna.gz,Pseudomonas syringae CC457 (g-proteobacteria),na,False
+Pseudomonas syringae,GCF_030035225.1,Pseudomonas_syringae/GCF_030035225.1.fna.gz,Pseudomonas syringae pv. syringae (g-proteobacteria),na,False
+Stenotrophomonas maltophilia,GCF_020641395.2,Stenotrophomonas_maltophilia/GCF_020641395.2.fna.gz,Stenotrophomonas maltophilia (g-proteobacteria),reference genome,False
+Stenotrophomonas maltophilia,GCF_021117175.1,Stenotrophomonas_maltophilia/GCF_021117175.1.fna.gz,Stenotrophomonas maltophilia (g-proteobacteria),na,False
+Stenotrophomonas maltophilia,GCF_021117195.1,Stenotrophomonas_maltophilia/GCF_021117195.1.fna.gz,Stenotrophomonas maltophilia (g-proteobacteria),na,False
+Stenotrophomonas maltophilia,GCF_051982775.1,Stenotrophomonas_maltophilia/GCF_051982775.1.fna.gz,Stenotrophomonas maltophilia (g-proteobacteria),na,False
+Stenotrophomonas maltophilia,GCF_062133085.1,Stenotrophomonas_maltophilia/GCF_062133085.1.fna.gz,Stenotrophomonas maltophilia (g-proteobacteria),na,False
+Bacillus,GCF_057198225.1,Bacillus/GCF_057198225.1.fna.gz,Bacillus mobilis (firmicutes),reference genome,False
+Bacillus,GCF_056632185.1,Bacillus/GCF_056632185.1.fna.gz,Bacillus mojavensis RO-H-1 = KCTC 3706 (firmicutes),reference genome,False
+Bacillus,GCF_979925865.1,Bacillus/GCF_979925865.1.fna.gz,Bacillus haikouensis (firmicutes),reference genome,False
+Bacillus,GCF_979912685.1,Bacillus/GCF_979912685.1.fna.gz,Bacillus infantis (firmicutes),reference genome,False
+Bacillus,GCF_977971945.1,Bacillus/GCF_977971945.1.fna.gz,Bacillus zhangzhouensis (firmicutes),reference genome,False
+Burkholderia cenocepacia,GCF_001718895.1,Burkholderia_cenocepacia/GCF_001718895.1.fna.gz,Burkholderia cenocepacia (b-proteobacteria),reference genome,False
+Burkholderia cenocepacia,GCF_062119980.1,Burkholderia_cenocepacia/GCF_062119980.1.fna.gz,Burkholderia cenocepacia (b-proteobacteria),na,False
+Burkholderia cenocepacia,GCF_001999785.1,Burkholderia_cenocepacia/GCF_001999785.1.fna.gz,Burkholderia cenocepacia (b-proteobacteria),na,False
+Burkholderia cenocepacia,GCF_014211915.1,Burkholderia_cenocepacia/GCF_014211915.1.fna.gz,Burkholderia cenocepacia (b-proteobacteria),na,False
+Burkholderia cenocepacia,GCF_001606135.1,Burkholderia_cenocepacia/GCF_001606135.1.fna.gz,Burkholderia cenocepacia (b-proteobacteria),na,False
+Cronobacter sakazakii,GCF_003516125.1,Cronobacter_sakazakii/GCF_003516125.1.fna.gz,Cronobacter sakazakii (enterobacteria),reference genome,False
+Cronobacter sakazakii,GCF_000263215.1,Cronobacter_sakazakii/GCF_000263215.1.fna.gz,Cronobacter sakazakii ES15 (enterobacteria),na,False
+Cronobacter sakazakii,GCF_009648895.1,Cronobacter_sakazakii/GCF_009648895.1.fna.gz,Cronobacter sakazakii (enterobacteria),na,False
+Cronobacter sakazakii,GCF_052373735.1,Cronobacter_sakazakii/GCF_052373735.1.fna.gz,Cronobacter sakazakii (enterobacteria),na,False
+Cronobacter sakazakii,GCF_046272085.1,Cronobacter_sakazakii/GCF_046272085.1.fna.gz,Cronobacter sakazakii (enterobacteria),na,False
+Proteus mirabilis,GCF_000069965.1,Proteus_mirabilis/GCF_000069965.1.fna.gz,Proteus mirabilis HI4320 (enterobacteria),reference genome,False
+Proteus mirabilis,GCF_022453625.1,Proteus_mirabilis/GCF_022453625.1.fna.gz,Proteus mirabilis (enterobacteria),na,False
+Proteus mirabilis,GCF_016939735.1,Proteus_mirabilis/GCF_016939735.1.fna.gz,Proteus mirabilis (enterobacteria),na,False
+Proteus mirabilis,GCF_033439945.1,Proteus_mirabilis/GCF_033439945.1.fna.gz,Proteus mirabilis (enterobacteria),na,False
+Proteus mirabilis,GCF_046115405.1,Proteus_mirabilis/GCF_046115405.1.fna.gz,Proteus mirabilis (enterobacteria),na,False
+Yersinia enterocolitica,GCF_000253175.1,Yersinia_enterocolitica/GCF_000253175.1.fna.gz,Yersinia enterocolitica subsp. palearctica Y11 (enterobacteria),reference genome,False
+Yersinia enterocolitica,GCF_027947115.2,Yersinia_enterocolitica/GCF_027947115.2.fna.gz,Yersinia enterocolitica (enterobacteria),na,False
+Yersinia enterocolitica,GCF_059757555.1,Yersinia_enterocolitica/GCF_059757555.1.fna.gz,Yersinia enterocolitica subsp. enterocolitica (enterobacteria),na,False
+Yersinia enterocolitica,GCF_037956065.1,Yersinia_enterocolitica/GCF_037956065.1.fna.gz,Yersinia enterocolitica (enterobacteria),na,False
+Yersinia enterocolitica,GCF_059757595.1,Yersinia_enterocolitica/GCF_059757595.1.fna.gz,Yersinia enterocolitica subsp. enterocolitica (enterobacteria),na,False
+Vibrio harveyi,GCF_030060435.1,Vibrio_harveyi/GCF_030060435.1.fna.gz,Vibrio harveyi (g-proteobacteria),reference genome,False
+Vibrio harveyi,GCF_057439795.1,Vibrio_harveyi/GCF_057439795.1.fna.gz,Vibrio harveyi (g-proteobacteria),na,False
+Vibrio harveyi,GCF_052591495.1,Vibrio_harveyi/GCF_052591495.1.fna.gz,Vibrio harveyi (g-proteobacteria),na,False
+Vibrio harveyi,GCF_050815385.1,Vibrio_harveyi/GCF_050815385.1.fna.gz,Vibrio harveyi (g-proteobacteria),na,False
+Vibrio harveyi,GCF_062029541.1,Vibrio_harveyi/GCF_062029541.1.fna.gz,Vibrio harveyi (g-proteobacteria),na,False
+Yersinia,GCF_044905075.1,Yersinia/GCF_044905075.1.fna.gz,Yersinia vastinensis (enterobacteria),reference genome,False
+Yersinia,GCF_043099325.1,Yersinia/GCF_043099325.1.fna.gz,Yersinia fenwicki (enterobacteria),reference genome,False
+Yersinia,GCF_037060685.1,Yersinia/GCF_037060685.1.fna.gz,Yersinia bercovieri (enterobacteria),reference genome,False
+Yersinia,GCF_025133195.1,Yersinia/GCF_025133195.1.fna.gz,Yersinia alsatica (enterobacteria),reference genome,False
+Yersinia,GCF_017498685.1,Yersinia/GCF_017498685.1.fna.gz,Yersinia ruckeri (enterobacteria),reference genome,False
+Rhizobium,GCF_062066495.1,Rhizobium/GCF_062066495.1.fna.gz,Rhizobium pisi (a-proteobacteria),reference genome,False
+Rhizobium,GCF_051124245.1,Rhizobium/GCF_051124245.1.fna.gz,Rhizobium binae (a-proteobacteria),reference genome,False
+Rhizobium,GCF_062022766.1,Rhizobium/GCF_062022766.1.fna.gz,Rhizobium croatiense (a-proteobacteria),reference genome,False
+Rhizobium,GCF_060939345.1,Rhizobium/GCF_060939345.1.fna.gz,Rhizobium alamii (a-proteobacteria),reference genome,False
+Rhizobium,GCF_051810725.1,Rhizobium/GCF_051810725.1.fna.gz,Rhizobium zaerense (a-proteobacteria),reference genome,False
+Xanthomonas oryzae,GCF_008370835.2,Xanthomonas_oryzae/GCF_008370835.2.fna.gz,Xanthomonas oryzae pv. oryzicola (g-proteobacteria),reference genome,False
+Xanthomonas oryzae,GCF_051043015.2,Xanthomonas_oryzae/GCF_051043015.2.fna.gz,Xanthomonas oryzae pv. oryzicola (g-proteobacteria),na,False
+Xanthomonas oryzae,GCF_987216655.1,Xanthomonas_oryzae/GCF_987216655.1.fna.gz,Xanthomonas oryzae pv. oryzae (g-proteobacteria),na,False
+Xanthomonas oryzae,GCF_987216815.1,Xanthomonas_oryzae/GCF_987216815.1.fna.gz,Xanthomonas oryzae pv. oryzae (g-proteobacteria),na,False
+Xanthomonas oryzae,GCF_052948075.1,Xanthomonas_oryzae/GCF_052948075.1.fna.gz,Xanthomonas oryzae pv. oryzicola (g-proteobacteria),na,False
+Xanthomonas citri,GCF_056846615.1,Xanthomonas_citri/GCF_056846615.1.fna.gz,Xanthomonas citri pv. citri (g-proteobacteria),reference genome,False
+Xanthomonas citri,GCF_056867725.1,Xanthomonas_citri/GCF_056867725.1.fna.gz,Xanthomonas citri pv. citri (g-proteobacteria),na,False
+Xanthomonas citri,GCF_056850455.1,Xanthomonas_citri/GCF_056850455.1.fna.gz,Xanthomonas citri pv. malvacearum (g-proteobacteria),na,False
+Xanthomonas citri,GCF_002218245.1,Xanthomonas_citri/GCF_002218245.1.fna.gz,Xanthomonas citri pv. vignicola (g-proteobacteria),na,False
+Xanthomonas citri,GCF_056867815.1,Xanthomonas_citri/GCF_056867815.1.fna.gz,Xanthomonas citri pv. aurantifolii (g-proteobacteria),na,False
+Xanthomonas vesicatoria,GCF_001908725.1,Xanthomonas_vesicatoria/GCF_001908725.1.fna.gz,Xanthomonas vesicatoria ATCC 35937 (g-proteobacteria),reference genome,False
+Xanthomonas vesicatoria,GCF_040202575.2,Xanthomonas_vesicatoria/GCF_040202575.2.fna.gz,Xanthomonas vesicatoria (g-proteobacteria),na,False
+Xanthomonas vesicatoria,GCF_001908815.1,Xanthomonas_vesicatoria/GCF_001908815.1.fna.gz,Xanthomonas vesicatoria (g-proteobacteria),na,False
+Erwinia billingiae,GCF_000196615.1,Erwinia_billingiae/GCF_000196615.1.fna.gz,Erwinia billingiae Eb661 (enterobacteria),reference genome,False
+Erwinia billingiae,GCF_059367665.1,Erwinia_billingiae/GCF_059367665.1.fna.gz,Erwinia billingiae (enterobacteria),na,False
+Erwinia billingiae,GCF_036865555.1,Erwinia_billingiae/GCF_036865555.1.fna.gz,Erwinia billingiae (enterobacteria),na,False
+Erwinia billingiae,GCF_059366975.1,Erwinia_billingiae/GCF_059366975.1.fna.gz,Erwinia billingiae (enterobacteria),na,False
+Erwinia billingiae,GCF_059367415.1,Erwinia_billingiae/GCF_059367415.1.fna.gz,Erwinia billingiae (enterobacteria),na,False
+Klebsiella aerogenes,GCF_019048125.1,Klebsiella_aerogenes/GCF_019048125.1.fna.gz,Klebsiella aerogenes (enterobacteria),reference genome,False
+Klebsiella aerogenes,GCF_003812185.1,Klebsiella_aerogenes/GCF_003812185.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Klebsiella aerogenes,GCF_034130585.1,Klebsiella_aerogenes/GCF_034130585.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Klebsiella aerogenes,GCF_002796405.1,Klebsiella_aerogenes/GCF_002796405.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Klebsiella aerogenes,GCF_008693885.1,Klebsiella_aerogenes/GCF_008693885.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Vibrio coralliilyticus,GCF_029541605.1,Vibrio_coralliilyticus/GCF_029541605.1.fna.gz,Vibrio coralliilyticus (g-proteobacteria),reference genome,False
+Vibrio coralliilyticus,GCF_057439855.1,Vibrio_coralliilyticus/GCF_057439855.1.fna.gz,Vibrio coralliilyticus (g-proteobacteria),na,False
+Vibrio coralliilyticus,GCF_001693615.1,Vibrio_coralliilyticus/GCF_001693615.1.fna.gz,Vibrio coralliilyticus (g-proteobacteria),na,False
+Vibrio coralliilyticus,GCF_000763535.1,Vibrio_coralliilyticus/GCF_000763535.1.fna.gz,Vibrio coralliilyticus (g-proteobacteria),na,False
+Vibrio coralliilyticus,GCF_057439875.1,Vibrio_coralliilyticus/GCF_057439875.1.fna.gz,Vibrio coralliilyticus (g-proteobacteria),na,False
+Chryseobacterium indologenes,GCF_029339075.1,Chryseobacterium_indologenes/GCF_029339075.1.fna.gz,Chryseobacterium indologenes (CFB group bacteria),na,False
+Chryseobacterium indologenes,GCF_003812605.1,Chryseobacterium_indologenes/GCF_003812605.1.fna.gz,Chryseobacterium indologenes (CFB group bacteria),na,False
+Chryseobacterium indologenes,GCF_050595865.1,Chryseobacterium_indologenes/GCF_050595865.1.fna.gz,Chryseobacterium indologenes (CFB group bacteria),na,False
+Chryseobacterium indologenes,GCF_002025665.1,Chryseobacterium_indologenes/GCF_002025665.1.fna.gz,Chryseobacterium indologenes (CFB group bacteria),na,False
+Chryseobacterium indologenes,GCF_003812865.1,Chryseobacterium_indologenes/GCF_003812865.1.fna.gz,Chryseobacterium indologenes (CFB group bacteria),na,False
+Escherichia,GCF_029962465.1,Escherichia/GCF_029962465.1.fna.gz,Escherichia marmotae (enterobacteria),reference genome,False
+Escherichia,GCF_028622335.1,Escherichia/GCF_028622335.1.fna.gz,Escherichia albertii (enterobacteria),reference genome,False
+Escherichia,GCF_020097475.1,Escherichia/GCF_020097475.1.fna.gz,Escherichia fergusonii (enterobacteria),reference genome,False
+Escherichia,GCF_000008865.2,Escherichia/GCF_000008865.2.fna.gz,Escherichia coli O157:H7 str. Sakai (E. coli),reference genome,False
+Escherichia,GCF_000005845.2,Escherichia/GCF_000005845.2.fna.gz,Escherichia coli str. K-12 substr. MG1655 (E. coli),reference genome,False
+Acinetobacter baumannii,GCF_009035845.1,Acinetobacter_baumannii/GCF_009035845.1.fna.gz,Acinetobacter baumannii (g-proteobacteria),reference genome,False
+Acinetobacter baumannii,GCF_054897925.1,Acinetobacter_baumannii/GCF_054897925.1.fna.gz,Acinetobacter baumannii (g-proteobacteria),na,False
+Acinetobacter baumannii,GCF_051622705.1,Acinetobacter_baumannii/GCF_051622705.1.fna.gz,Acinetobacter baumannii (g-proteobacteria),na,False
+Acinetobacter baumannii,GCF_054898215.1,Acinetobacter_baumannii/GCF_054898215.1.fna.gz,Acinetobacter baumannii (g-proteobacteria),na,False
+Acinetobacter baumannii,GCF_047226445.1,Acinetobacter_baumannii/GCF_047226445.1.fna.gz,Acinetobacter baumannii (g-proteobacteria),na,False
+Bacillus thuringiensis,GCF_056826315.1,Bacillus_thuringiensis/GCF_056826315.1.fna.gz,Bacillus thuringiensis (firmicutes),na,False
+Bacillus thuringiensis,GCF_000803665.1,Bacillus_thuringiensis/GCF_000803665.1.fna.gz,Bacillus thuringiensis serovar galleriae (firmicutes),na,False
+Bacillus thuringiensis,GCF_013267295.1,Bacillus_thuringiensis/GCF_013267295.1.fna.gz,Bacillus thuringiensis (firmicutes),na,False
+Bacillus thuringiensis,GCF_002222555.1,Bacillus_thuringiensis/GCF_002222555.1.fna.gz,Bacillus thuringiensis (firmicutes),na,False
+Bacillus thuringiensis,GCF_001595725.1,Bacillus_thuringiensis/GCF_001595725.1.fna.gz,Bacillus thuringiensis (firmicutes),na,False
+Klebsiella,GCF_988255465.1,Klebsiella/GCF_988255465.1.fna.gz,Klebsiella quasivariicola (enterobacteria),reference genome,False
+Klebsiella,GCF_042137965.1,Klebsiella/GCF_042137965.1.fna.gz,Klebsiella grimontii (enterobacteria),reference genome,False
+Klebsiella,GCF_030505655.1,Klebsiella/GCF_030505655.1.fna.gz,Klebsiella ornithinolytica (enterobacteria),reference genome,False
+Klebsiella,GCF_020526085.1,Klebsiella/GCF_020526085.1.fna.gz,Klebsiella africana (enterobacteria),reference genome,False
+Klebsiella,GCF_020525545.1,Klebsiella/GCF_020525545.1.fna.gz,Klebsiella variicola subsp. variicola (enterobacteria),reference genome,False
+Bacillus pumilus,GCF_000017885.4,Bacillus_pumilus/GCF_000017885.4.fna.gz,Bacillus pumilus SAFR-032 (firmicutes),reference genome,False
+Bacillus pumilus,GCF_029857515.2,Bacillus_pumilus/GCF_029857515.2.fna.gz,Bacillus pumilus (firmicutes),na,False
+Bacillus pumilus,GCF_977007725.1,Bacillus_pumilus/GCF_977007725.1.fna.gz,Bacillus pumilus (firmicutes),na,False
+Bacillus pumilus,GCF_057815365.1,Bacillus_pumilus/GCF_057815365.1.fna.gz,Bacillus pumilus (firmicutes),na,False
+Bacillus pumilus,GCF_056781025.1,Bacillus_pumilus/GCF_056781025.1.fna.gz,Bacillus pumilus (firmicutes),na,False
+Bacillus megaterium,GCF_006094495.1,Bacillus_megaterium/GCF_006094495.1.fna.gz,Priestia megaterium NBRC 15308 = ATCC 14581 (firmicutes),reference genome,False
+Bacillus megaterium,GCF_062043175.1,Bacillus_megaterium/GCF_062043175.1.fna.gz,Priestia megaterium (firmicutes),na,False
+Bacillus megaterium,GCF_057787105.1,Bacillus_megaterium/GCF_057787105.1.fna.gz,Priestia megaterium (firmicutes),na,False
+Bacillus megaterium,GCF_028751625.1,Bacillus_megaterium/GCF_028751625.1.fna.gz,Priestia megaterium (firmicutes),na,False
+Bacillus megaterium,GCF_003072605.2,Bacillus_megaterium/GCF_003072605.2.fna.gz,Priestia megaterium (firmicutes),na,False
+Enterobacter cloacae,GCF_905331265.2,Enterobacter_cloacae/GCF_905331265.2.fna.gz,Enterobacter cloacae (enterobacteria),reference genome,False
+Enterobacter cloacae,GCF_046015535.1,Enterobacter_cloacae/GCF_046015535.1.fna.gz,Enterobacter cloacae (enterobacteria),na,False
+Enterobacter cloacae,GCF_905231985.1,Enterobacter_cloacae/GCF_905231985.1.fna.gz,Enterobacter cloacae (enterobacteria),na,False
+Enterobacter cloacae,GCF_058448705.1,Enterobacter_cloacae/GCF_058448705.1.fna.gz,Enterobacter cloacae subsp. cloacae (enterobacteria),na,False
+Enterobacter cloacae,GCF_045348775.1,Enterobacter_cloacae/GCF_045348775.1.fna.gz,Enterobacter cloacae (enterobacteria),na,False
+Pectobacterium carotovorum,GCF_013488025.1,Pectobacterium_carotovorum/GCF_013488025.1.fna.gz,Pectobacterium carotovorum (enterobacteria),reference genome,False
+Pectobacterium carotovorum,GCF_021049225.1,Pectobacterium_carotovorum/GCF_021049225.1.fna.gz,Pectobacterium carotovorum (enterobacteria),na,False
+Pectobacterium carotovorum,GCF_045038005.1,Pectobacterium_carotovorum/GCF_045038005.1.fna.gz,Pectobacterium carotovorum (enterobacteria),na,False
+Pectobacterium carotovorum,GCF_000294535.1,Pectobacterium_carotovorum/GCF_000294535.1.fna.gz,Pectobacterium carotovorum subsp. carotovorum PCC21 (enterobacteria),na,False
+Pectobacterium carotovorum,GCF_045037985.1,Pectobacterium_carotovorum/GCF_045037985.1.fna.gz,Pectobacterium carotovorum (enterobacteria),na,False
+Prochlorococcus,GCF_000015665.1,Prochlorococcus/GCF_000015665.1.fna.gz,Prochlorococcus marinus str. MIT 9515 (cyanobacteria),reference genome,False
+Prochlorococcus,GCF_047303505.1,Prochlorococcus/GCF_047303505.1.fna.gz,Prochlorococcus sp. MIT 9116 (cyanobacteria),na,False
+Prochlorococcus,GCF_047303175.1,Prochlorococcus/GCF_047303175.1.fna.gz,Prochlorococcus sp. MIT 0603 (cyanobacteria),na,False
+Prochlorococcus,GCF_027359595.1,Prochlorococcus/GCF_027359595.1.fna.gz,Prochlorococcus marinus str. MIT 0912 (cyanobacteria),na,False
+Prochlorococcus,GCF_000015705.1,Prochlorococcus/GCF_000015705.1.fna.gz,Prochlorococcus marinus str. MIT 9303 (cyanobacteria),na,False
+Xanthomonas campestris,GCF_013388375.1,Xanthomonas_campestris/GCF_013388375.1.fna.gz,Xanthomonas campestris pv. raphani (g-proteobacteria),reference genome,False
+Xanthomonas campestris,GCF_028751235.1,Xanthomonas_campestris/GCF_028751235.1.fna.gz,Xanthomonas campestris pv. campestris (g-proteobacteria),na,False
+Xanthomonas campestris,GCF_058243065.2,Xanthomonas_campestris/GCF_058243065.2.fna.gz,Xanthomonas campestris pv. campestris (g-proteobacteria),na,False
+Xanthomonas campestris,GCF_045719825.1,Xanthomonas_campestris/GCF_045719825.1.fna.gz,Xanthomonas campestris pv. raphani (g-proteobacteria),na,False
+Xanthomonas campestris,GCF_062120847.1,Xanthomonas_campestris/GCF_062120847.1.fna.gz,Xanthomonas campestris (g-proteobacteria),na,False
+Serratia,GCF_051803255.1,Serratia/GCF_051803255.1.fna.gz,Serratia bockelmannii (enterobacteria),reference genome,False
+Serratia,GCF_044865145.1,Serratia/GCF_044865145.1.fna.gz,Serratia aquatilis (enterobacteria),reference genome,False
+Serratia,GCF_037948395.1,Serratia/GCF_037948395.1.fna.gz,Serratia nevei (enterobacteria),reference genome,False
+Serratia,GCF_035749905.1,Serratia/GCF_035749905.1.fna.gz,Serratia sarumanii (enterobacteria),reference genome,False
+Serratia,GCF_030291735.1,Serratia/GCF_030291735.1.fna.gz,Serratia marcescens (enterobacteria),reference genome,False
+Aeromonas,GCF_049665575.1,Aeromonas/GCF_049665575.1.fna.gz,Aeromonas oralensis (g-proteobacteria),reference genome,False
+Aeromonas,GCF_044336385.1,Aeromonas/GCF_044336385.1.fna.gz,Aeromonas mytilicola subsp. aquatica (g-proteobacteria),reference genome,False
+Aeromonas,GCF_037818705.1,Aeromonas/GCF_037818705.1.fna.gz,Aeromonas popoffii (g-proteobacteria),reference genome,False
+Aeromonas,GCF_053714435.1,Aeromonas/GCF_053714435.1.fna.gz,Aeromonas piscicola (g-proteobacteria),reference genome,False
+Aeromonas,GCF_028751155.1,Aeromonas/GCF_028751155.1.fna.gz,Aeromonas bestiarum (g-proteobacteria),reference genome,False
+Xanthomonas,GCF_056846615.1,Xanthomonas/GCF_056846615.1.fna.gz,Xanthomonas citri pv. citri (g-proteobacteria),reference genome,False
+Xanthomonas,GCF_046529185.1,Xanthomonas/GCF_046529185.1.fna.gz,Xanthomonas boreopolis (g-proteobacteria),reference genome,False
+Xanthomonas,GCF_041519315.1,Xanthomonas/GCF_041519315.1.fna.gz,Xanthomonas axonopodis pv. maculifoliigardeniae (g-proteobacteria),reference genome,False
+Xanthomonas,GCF_041245805.1,Xanthomonas/GCF_041245805.1.fna.gz,Xanthomonas tesorieronis (g-proteobacteria),reference genome,False
+Xanthomonas,GCF_041242975.1,Xanthomonas/GCF_041242975.1.fna.gz,Xanthomonas medicagonis (g-proteobacteria),reference genome,False
+Agrobacterium tumefaciens,GCF_013318015.2,Agrobacterium_tumefaciens/GCF_013318015.2.fna.gz,Agrobacterium tumefaciens (a-proteobacteria),reference genome,False
+Agrobacterium tumefaciens,GCF_005221405.1,Agrobacterium_tumefaciens/GCF_005221405.1.fna.gz,Agrobacterium tumefaciens (a-proteobacteria),na,False
+Agrobacterium tumefaciens,GCF_002591665.3,Agrobacterium_tumefaciens/GCF_002591665.3.fna.gz,Agrobacterium tumefaciens (a-proteobacteria),na,False
+Agrobacterium tumefaciens,GCF_025560605.1,Agrobacterium_tumefaciens/GCF_025560605.1.fna.gz,Agrobacterium tumefaciens (a-proteobacteria),na,False
+Agrobacterium tumefaciens,GCF_013317615.2,Agrobacterium_tumefaciens/GCF_013317615.2.fna.gz,Agrobacterium tumefaciens (a-proteobacteria),na,False
+Burkholderia,GCF_984669705.1,Burkholderia/GCF_984669705.1.fna.gz,Burkholderia torrens (b-proteobacteria),reference genome,False
+Burkholderia,GCF_984669325.1,Burkholderia/GCF_984669325.1.fna.gz,Burkholderia pulmonis (b-proteobacteria),reference genome,False
+Burkholderia,GCF_964265025.1,Burkholderia/GCF_964265025.1.fna.gz,Burkholderia mycopellens (b-proteobacteria),reference genome,False
+Burkholderia,GCF_964265005.1,Burkholderia/GCF_964265005.1.fna.gz,Burkholderia crassaminum (b-proteobacteria),reference genome,False
+Burkholderia,GCF_048627025.1,Burkholderia/GCF_048627025.1.fna.gz,Burkholderia aenigmatica (b-proteobacteria),reference genome,False
+Rhizobium phaseoli,GCF_001664385.1,Rhizobium_phaseoli/GCF_001664385.1.fna.gz,Rhizobium phaseoli (a-proteobacteria),reference genome,False
+Rhizobium phaseoli,GCF_001664245.1,Rhizobium_phaseoli/GCF_001664245.1.fna.gz,Rhizobium phaseoli (a-proteobacteria),na,False
+Rhizobium phaseoli,GCF_012241395.2,Rhizobium_phaseoli/GCF_012241395.2.fna.gz,Rhizobium phaseoli (a-proteobacteria),na,False
+Rhizobium phaseoli,GCF_001664165.1,Rhizobium_phaseoli/GCF_001664165.1.fna.gz,Rhizobium phaseoli (a-proteobacteria),na,False
+Rhizobium phaseoli,GCF_001664365.1,Rhizobium_phaseoli/GCF_001664365.1.fna.gz,Rhizobium phaseoli (a-proteobacteria),na,False
+Sinorhizobium meliloti,GCF_037023865.1,Sinorhizobium_meliloti/GCF_037023865.1.fna.gz,Ensifer meliloti (a-proteobacteria),reference genome,False
+Sinorhizobium meliloti,GCF_051043275.1,Sinorhizobium_meliloti/GCF_051043275.1.fna.gz,Ensifer meliloti (a-proteobacteria),na,False
+Sinorhizobium meliloti,GCF_051040825.1,Sinorhizobium_meliloti/GCF_051040825.1.fna.gz,Ensifer meliloti (a-proteobacteria),na,False
+Sinorhizobium meliloti,GCF_002302355.1,Sinorhizobium_meliloti/GCF_002302355.1.fna.gz,Ensifer meliloti (a-proteobacteria),na,False
+Sinorhizobium meliloti,GCF_051041505.1,Sinorhizobium_meliloti/GCF_051041505.1.fna.gz,Ensifer meliloti (a-proteobacteria),na,False
+Streptomyces scabiei,GCF_017933235.1,Streptomyces_scabiei/GCF_017933235.1.fna.gz,Streptomyces scabiei (high G+C Gram-positive bacteria),na,False
+Streptomyces scabiei,GCF_017933115.1,Streptomyces_scabiei/GCF_017933115.1.fna.gz,Streptomyces scabiei (high G+C Gram-positive bacteria),na,False
+Streptomyces scabiei,GCF_017933255.1,Streptomyces_scabiei/GCF_017933255.1.fna.gz,Streptomyces scabiei (high G+C Gram-positive bacteria),na,False
+Streptomyces scabiei,GCF_000091305.1,Streptomyces_scabiei/GCF_000091305.1.fna.gz,Streptomyces scabiei 87.22 (high G+C Gram-positive bacteria),na,False
+Kosakonia cowanii,GCF_025758125.1,Kosakonia_cowanii/GCF_025758125.1.fna.gz,Kosakonia cowanii (NIH group 42),reference genome,False
+Kosakonia cowanii,GCF_057838745.1,Kosakonia_cowanii/GCF_057838745.1.fna.gz,Kosakonia cowanii (NIH group 42),na,False
+Kosakonia cowanii,GCF_056712325.1,Kosakonia_cowanii/GCF_056712325.1.fna.gz,Kosakonia cowanii (NIH group 42),na,False
+Kosakonia cowanii,GCF_056712235.1,Kosakonia_cowanii/GCF_056712235.1.fna.gz,Kosakonia cowanii (NIH group 42),na,False
+Kosakonia cowanii,GCF_056712065.1,Kosakonia_cowanii/GCF_056712065.1.fna.gz,Kosakonia cowanii (NIH group 42),na,False
+Microcystis,GCF_050500245.1,Microcystis/GCF_050500245.1.fna.gz,Microcystis ichthyoblabe FBCC-A1114 (cyanobacteria),reference genome,False
+Microcystis,GCF_050500235.1,Microcystis/GCF_050500235.1.fna.gz,Microcystis protocystis FBCC-A270 (cyanobacteria),reference genome,False
+Microcystis,GCF_001264245.1,Microcystis/GCF_001264245.1.fna.gz,Microcystis panniformis FACHB-1757 (cyanobacteria),na,False
+Microcystis,GCF_041506625.1,Microcystis/GCF_041506625.1.fna.gz,Microcystis aeruginosa PCC 7806 (cyanobacteria),na,False
+Microcystis,GCF_976987195.1,Microcystis/GCF_976987195.1.fna.gz,Microcystis aeruginosa NIES-843 (cyanobacteria),na,False
+Ochrobactrum,GCF_002278035.1,Ochrobactrum/GCF_002278035.1.fna.gz,Ochrobactrum quorumnocens (a-proteobacteria),reference genome,False
+Ochrobactrum,GCF_062042869.1,Ochrobactrum/GCF_062042869.1.fna.gz,Ochrobactrum teleogrylli (a-proteobacteria),na,False
+Ochrobactrum,GCF_055382265.1,Ochrobactrum/GCF_055382265.1.fna.gz,Ochrobactrum quorumnocens (a-proteobacteria),na,False
+Ochrobactrum,GCF_018798825.1,Ochrobactrum/GCF_018798825.1.fna.gz,Ochrobactrum sp. BTU1 (a-proteobacteria),na,False
+Ochrobactrum,GCF_062045447.1,Ochrobactrum/GCF_062045447.1.fna.gz,Ochrobactrum teleogrylli (a-proteobacteria),na,False
+Pantoea,GCF_051136265.1,Pantoea/GCF_051136265.1.fna.gz,Candidatus Pantoea rara (enterobacteria),reference genome,False
+Pantoea,GCF_050856905.1,Pantoea/GCF_050856905.1.fna.gz,Pantoea allii (enterobacteria),reference genome,False
+Pantoea,GCF_046118715.1,Pantoea/GCF_046118715.1.fna.gz,Pantoea phytostimulans (enterobacteria),reference genome,False
+Pantoea,GCF_062084274.1,Pantoea/GCF_062084274.1.fna.gz,Pantoea bangladeshensis (enterobacteria),reference genome,False
+Pantoea,GCF_026104315.1,Pantoea/GCF_026104315.1.fna.gz,Pantoea anthophila (enterobacteria),reference genome,False
+Ralstonia,GCF_050626975.1,Ralstonia/GCF_050626975.1.fna.gz,Ralstonia thomasii (b-proteobacteria),reference genome,False
+Ralstonia,GCF_037101365.1,Ralstonia/GCF_037101365.1.fna.gz,Ralstonia syzygii subsp. indonesiensis (b-proteobacteria),reference genome,False
+Ralstonia,GCF_021173085.2,Ralstonia/GCF_021173085.2.fna.gz,Ralstonia wenshanensis (b-proteobacteria),reference genome,False
+Ralstonia,GCF_024925465.1,Ralstonia/GCF_024925465.1.fna.gz,Ralstonia pseudosolanacearum (b-proteobacteria),reference genome,False
+Ralstonia,GCF_018243235.1,Ralstonia/GCF_018243235.1.fna.gz,Ralstonia nicotianae (b-proteobacteria),reference genome,False
+Sphingomonas paucimobilis,GCF_016027095.1,Sphingomonas_paucimobilis/GCF_016027095.1.fna.gz,Sphingomonas paucimobilis (a-proteobacteria),reference genome,False
+Sphingomonas paucimobilis,GCF_016028435.1,Sphingomonas_paucimobilis/GCF_016028435.1.fna.gz,Sphingomonas paucimobilis (a-proteobacteria),na,False
+Sphingomonas paucimobilis,GCF_003314795.2,Sphingomonas_paucimobilis/GCF_003314795.2.fna.gz,Sphingomonas paucimobilis (a-proteobacteria),na,False
+Sphingomonas paucimobilis,GCF_014169955.1,Sphingomonas_paucimobilis/GCF_014169955.1.fna.gz,Sphingomonas paucimobilis (a-proteobacteria),na,False
+Sphingomonas paucimobilis,GCF_016919545.1,Sphingomonas_paucimobilis/GCF_016919545.1.fna.gz,Sphingomonas paucimobilis (a-proteobacteria),na,False
+Tenacibaculum,GCF_052084715.1,Tenacibaculum/GCF_052084715.1.fna.gz,Tenacibaculum aquaeponti (CFB group bacteria),reference genome,False
+Tenacibaculum,GCF_052050075.1,Tenacibaculum/GCF_052050075.1.fna.gz,Tenacibaculum profundi (CFB group bacteria),reference genome,False
+Tenacibaculum,GCF_964507685.1,Tenacibaculum/GCF_964507685.1.fna.gz,Tenacibaculum aestuariivivum (CFB group bacteria),reference genome,False
+Tenacibaculum,GCF_964512435.1,Tenacibaculum/GCF_964512435.1.fna.gz,Tenacibaculum insulae (CFB group bacteria),reference genome,False
+Tenacibaculum,GCF_964048965.1,Tenacibaculum/GCF_964048965.1.fna.gz,Tenacibaculum polynesiense (CFB group bacteria),reference genome,False
+Achromobacter animicus,GCF_059492185.1,Achromobacter_animicus/GCF_059492185.1.fna.gz,Achromobacter animicus (b-proteobacteria),na,False
+Achromobacter animicus,GCF_056867955.1,Achromobacter_animicus/GCF_056867955.1.fna.gz,Achromobacter animicus (b-proteobacteria),na,False
+Aeromonas caviae,GCF_900476005.1,Aeromonas_caviae/GCF_900476005.1.fna.gz,Aeromonas caviae (g-proteobacteria),reference genome,False
+Aeromonas caviae,GCF_061433195.1,Aeromonas_caviae/GCF_061433195.1.fna.gz,Aeromonas caviae (g-proteobacteria),na,False
+Aeromonas caviae,GCF_015508545.1,Aeromonas_caviae/GCF_015508545.1.fna.gz,Aeromonas caviae (g-proteobacteria),na,False
+Aeromonas caviae,GCF_062114108.1,Aeromonas_caviae/GCF_062114108.1.fna.gz,Aeromonas caviae (g-proteobacteria),na,False
+Aeromonas caviae,GCF_030516985.1,Aeromonas_caviae/GCF_030516985.1.fna.gz,Aeromonas caviae (g-proteobacteria),na,False
+Bacillus australimaris,GCF_057198225.1,Bacillus_australimaris/GCF_057198225.1.fna.gz,Bacillus mobilis (firmicutes),reference genome,True
+Bacillus australimaris,GCF_056632185.1,Bacillus_australimaris/GCF_056632185.1.fna.gz,Bacillus mojavensis RO-H-1 = KCTC 3706 (firmicutes),reference genome,True
+Bacillus australimaris,GCF_979925865.1,Bacillus_australimaris/GCF_979925865.1.fna.gz,Bacillus haikouensis (firmicutes),reference genome,True
+Bacillus australimaris,GCF_979912685.1,Bacillus_australimaris/GCF_979912685.1.fna.gz,Bacillus infantis (firmicutes),reference genome,True
+Bacillus australimaris,GCF_977971945.1,Bacillus_australimaris/GCF_977971945.1.fna.gz,Bacillus zhangzhouensis (firmicutes),reference genome,True
+Brevundimonas goettingensis,GCF_017487405.1,Brevundimonas_goettingensis/GCF_017487405.1.fna.gz,Brevundimonas goettingensis (a-proteobacteria),reference genome,False
+Edwardsiella tarda,GCF_041315895.1,Edwardsiella_tarda/GCF_041315895.1.fna.gz,Edwardsiella tarda (enterobacteria),na,False
+Edwardsiella tarda,GCF_051557715.1,Edwardsiella_tarda/GCF_051557715.1.fna.gz,Edwardsiella tarda (enterobacteria),na,False
+Edwardsiella tarda,GCF_059615565.1,Edwardsiella_tarda/GCF_059615565.1.fna.gz,Edwardsiella tarda (enterobacteria),na,False
+Edwardsiella tarda,GCF_051557705.1,Edwardsiella_tarda/GCF_051557705.1.fna.gz,Edwardsiella tarda (enterobacteria),na,False
+Edwardsiella tarda,GCF_041319965.1,Edwardsiella_tarda/GCF_041319965.1.fna.gz,Edwardsiella tarda (enterobacteria),na,False
+Listeria grayi,GCF_900638015.1,Listeria_grayi/GCF_900638015.1.fna.gz,Listeria grayi (firmicutes),reference genome,False
+Photobacterium damselae,GCF_038086725.1,Photobacterium_damselae/GCF_038086725.1.fna.gz,Photobacterium damselae subsp. damselae (g-proteobacteria),reference genome,False
+Photobacterium damselae,GCF_059740845.1,Photobacterium_damselae/GCF_059740845.1.fna.gz,Photobacterium damselae subsp. damselae (g-proteobacteria),na,False
+Photobacterium damselae,GCF_056675655.1,Photobacterium_damselae/GCF_056675655.1.fna.gz,Photobacterium damselae subsp. damselae (g-proteobacteria),na,False
+Photobacterium damselae,GCF_021768365.1,Photobacterium_damselae/GCF_021768365.1.fna.gz,Photobacterium damselae subsp. damselae (g-proteobacteria),na,False
+Photobacterium damselae,GCF_038086915.1,Photobacterium_damselae/GCF_038086915.1.fna.gz,Photobacterium damselae subsp. damselae (g-proteobacteria),na,False
+Pseudomonas chlororaphis,GCF_036689615.1,Pseudomonas_chlororaphis/GCF_036689615.1.fna.gz,Pseudomonas chlororaphis subsp. chlororaphis (g-proteobacteria),reference genome,False
+Pseudomonas chlororaphis,GCF_003850485.1,Pseudomonas_chlororaphis/GCF_003850485.1.fna.gz,Pseudomonas chlororaphis subsp. piscium (g-proteobacteria),na,False
+Pseudomonas chlororaphis,GCF_002844145.1,Pseudomonas_chlororaphis/GCF_002844145.1.fna.gz,Pseudomonas chlororaphis (g-proteobacteria),na,False
+Pseudomonas chlororaphis,GCF_000761195.1,Pseudomonas_chlororaphis/GCF_000761195.1.fna.gz,Pseudomonas chlororaphis subsp. aurantiaca (g-proteobacteria),na,False
+Pseudomonas chlororaphis,GCF_010092525.1,Pseudomonas_chlororaphis/GCF_010092525.1.fna.gz,Pseudomonas chlororaphis subsp. aurantiaca (g-proteobacteria),na,False
+Shewanella oneidensis,GCF_000146165.2,Shewanella_oneidensis/GCF_000146165.2.fna.gz,Shewanella oneidensis MR-1 (g-proteobacteria),reference genome,False
+Staphylococcus lentus,GCF_947036595.1,Staphylococcus_lentus/GCF_947036595.1.fna.gz,Mammaliicoccus lentus (firmicutes),reference genome,False
+Staphylococcus lentus,GCF_030012905.1,Staphylococcus_lentus/GCF_030012905.1.fna.gz,Mammaliicoccus lentus (firmicutes),na,False
+Staphylococcus lentus,GCF_034043375.1,Staphylococcus_lentus/GCF_034043375.1.fna.gz,Mammaliicoccus lentus (firmicutes),na,False
+Staphylococcus lentus,GCF_034042815.1,Staphylococcus_lentus/GCF_034042815.1.fna.gz,Mammaliicoccus lentus (firmicutes),na,False
+Staphylococcus lentus,GCF_029962085.1,Staphylococcus_lentus/GCF_029962085.1.fna.gz,Mammaliicoccus lentus (firmicutes),na,False
+Tenacibaculum maritimum,GCF_900119795.1,Tenacibaculum_maritimum/GCF_900119795.1.fna.gz,Tenacibaculum maritimum NCIMB 2154 (CFB group bacteria),reference genome,False
+Tenacibaculum maritimum,GCF_045580695.1,Tenacibaculum_maritimum/GCF_045580695.1.fna.gz,Tenacibaculum maritimum (CFB group bacteria),na,False
+Tenacibaculum maritimum,GCF_045593525.1,Tenacibaculum_maritimum/GCF_045593525.1.fna.gz,Tenacibaculum maritimum (CFB group bacteria),na,False
+Tenacibaculum maritimum,GCF_062042654.1,Tenacibaculum_maritimum/GCF_062042654.1.fna.gz,Tenacibaculum maritimum (CFB group bacteria),na,False
+Tenacibaculum maritimum,GCF_045572975.1,Tenacibaculum_maritimum/GCF_045572975.1.fna.gz,Tenacibaculum maritimum (CFB group bacteria),na,False
+Vibrio crassostreae,GCF_024347415.1,Vibrio_crassostreae/GCF_024347415.1.fna.gz,Vibrio crassostreae (g-proteobacteria),reference genome,False
+Vibrio crassostreae,GCF_023221655.1,Vibrio_crassostreae/GCF_023221655.1.fna.gz,Vibrio crassostreae (g-proteobacteria),na,False
+Vibrio mediterranei,GCF_062076829.1,Vibrio_mediterranei/GCF_062076829.1.fna.gz,Vibrio mediterranei (g-proteobacteria),reference genome,False
+Vibrio mediterranei,GCF_062076831.1,Vibrio_mediterranei/GCF_062076831.1.fna.gz,Vibrio mediterranei (g-proteobacteria),na,False
+Vibrio mediterranei,GCF_003726935.1,Vibrio_mediterranei/GCF_003726935.1.fna.gz,Vibrio mediterranei (g-proteobacteria),na,False
+Vibrio mediterranei,GCF_002214345.1,Vibrio_mediterranei/GCF_002214345.1.fna.gz,Vibrio mediterranei (g-proteobacteria),na,False
+Vibrio mediterranei,GCF_062127595.1,Vibrio_mediterranei/GCF_062127595.1.fna.gz,Vibrio mediterranei (g-proteobacteria),na,False
+Vibrio natiegens,GCF_059739285.1,Vibrio_natiegens/GCF_059739285.1.fna.gz,Vibrio halioticoli (g-proteobacteria),reference genome,True
+Vibrio natiegens,GCF_059739275.1,Vibrio_natiegens/GCF_059739275.1.fna.gz,Vibrio ezurae (g-proteobacteria),reference genome,True
+Vibrio natiegens,GCF_059739265.1,Vibrio_natiegens/GCF_059739265.1.fna.gz,Vibrio superstes (g-proteobacteria),reference genome,True
+Vibrio natiegens,GCF_055391395.1,Vibrio_natiegens/GCF_055391395.1.fna.gz,Vibrio sabulosilitoris (g-proteobacteria),reference genome,True
+Vibrio natiegens,GCF_050870795.1,Vibrio_natiegens/GCF_050870795.1.fna.gz,Vibrio sinus (g-proteobacteria),reference genome,True
+Mycobacterium smegmatis,GCF_019930745.1,Mycobacterium_smegmatis/GCF_019930745.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),reference genome,False
+Mycobacterium smegmatis,GCF_022370415.1,Mycobacterium_smegmatis/GCF_022370415.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Mycobacterium smegmatis,GCF_988294865.1,Mycobacterium_smegmatis/GCF_988294865.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Mycobacterium smegmatis,GCF_022370375.1,Mycobacterium_smegmatis/GCF_022370375.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Mycobacterium smegmatis,GCF_024599995.1,Mycobacterium_smegmatis/GCF_024599995.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Gordonia terrae,GCF_001698225.1,Gordonia_terrae/GCF_001698225.1.fna.gz,Gordonia terrae (high G+C Gram-positive bacteria),reference genome,False
+Gordonia terrae,GCF_023238525.1,Gordonia_terrae/GCF_023238525.1.fna.gz,Gordonia terrae (high G+C Gram-positive bacteria),na,False
+Gordonia terrae,GCF_051789125.1,Gordonia_terrae/GCF_051789125.1.fna.gz,Gordonia terrae (high G+C Gram-positive bacteria),na,False
+Gordonia terrae,GCF_003183825.1,Gordonia_terrae/GCF_003183825.1.fna.gz,Gordonia terrae (high G+C Gram-positive bacteria),na,False
+Lactococcus lactis,GCF_003176835.1,Lactococcus_lactis/GCF_003176835.1.fna.gz,Lactococcus lactis subsp. lactis (firmicutes),reference genome,False
+Lactococcus lactis,GCF_041879435.1,Lactococcus_lactis/GCF_041879435.1.fna.gz,Lactococcus lactis (firmicutes),na,False
+Lactococcus lactis,GCF_062085741.1,Lactococcus_lactis/GCF_062085741.1.fna.gz,Lactococcus lactis (firmicutes),na,False
+Lactococcus lactis,GCF_000025045.1,Lactococcus_lactis/GCF_000025045.1.fna.gz,Lactococcus lactis subsp. lactis KF147 (firmicutes),na,False
+Lactococcus lactis,GCF_023611865.3,Lactococcus_lactis/GCF_023611865.3.fna.gz,Lactococcus lactis subsp. lactis (firmicutes),na,False
+Streptococcus thermophilus,GCF_903886475.1,Streptococcus_thermophilus/GCF_903886475.1.fna.gz,Streptococcus thermophilus (firmicutes),reference genome,False
+Streptococcus thermophilus,GCF_023278025.1,Streptococcus_thermophilus/GCF_023278025.1.fna.gz,Streptococcus thermophilus (firmicutes),na,False
+Streptococcus thermophilus,GCF_903890945.1,Streptococcus_thermophilus/GCF_903890945.1.fna.gz,Streptococcus thermophilus (firmicutes),na,False
+Streptococcus thermophilus,GCF_001663795.1,Streptococcus_thermophilus/GCF_001663795.1.fna.gz,Streptococcus thermophilus (firmicutes),na,False
+Streptococcus thermophilus,GCF_024731205.1,Streptococcus_thermophilus/GCF_024731205.1.fna.gz,Streptococcus thermophilus (firmicutes),na,False
+Arthrobacter,GCF_045833485.1,Arthrobacter/GCF_045833485.1.fna.gz,Arthrobacter nitrophenolicus (high G+C Gram-positive bacteria),reference genome,False
+Arthrobacter,GCF_059983955.1,Arthrobacter/GCF_059983955.1.fna.gz,Arthrobacter pokkalii (high G+C Gram-positive bacteria),reference genome,False
+Arthrobacter,GCF_021398215.2,Arthrobacter/GCF_021398215.2.fna.gz,Arthrobacter polaris (high G+C Gram-positive bacteria),reference genome,False
+Arthrobacter,GCF_028736055.1,Arthrobacter/GCF_028736055.1.fna.gz,Arthrobacter agilis (high G+C Gram-positive bacteria),reference genome,False
+Arthrobacter,GCF_025244925.1,Arthrobacter/GCF_025244925.1.fna.gz,Arthrobacter zhaoxinii (high G+C Gram-positive bacteria),reference genome,False
+Microbacterium foliorum,GCF_003367705.1,Microbacterium_foliorum/GCF_003367705.1.fna.gz,Microbacterium foliorum (high G+C Gram-positive bacteria),reference genome,False
+Microbacterium foliorum,GCF_006385575.1,Microbacterium_foliorum/GCF_006385575.1.fna.gz,Microbacterium foliorum (high G+C Gram-positive bacteria),na,False
+Arthrobacter globiformis,GCF_046536215.2,Arthrobacter_globiformis/GCF_046536215.2.fna.gz,Arthrobacter globiformis (high G+C Gram-positive bacteria),na,False
+Mycobacterium,GCF_055397605.1,Mycobacterium/GCF_055397605.1.fna.gz,Mycolicibacterium obuense (high G+C Gram-positive bacteria),reference genome,False
+Mycobacterium,GCF_055384815.1,Mycobacterium/GCF_055384815.1.fna.gz,Mycobacterium toneyamaense (high G+C Gram-positive bacteria),reference genome,False
+Mycobacterium,GCF_055383335.1,Mycobacterium/GCF_055383335.1.fna.gz,Mycolicibacterium pyrenivorans (high G+C Gram-positive bacteria),reference genome,False
+Mycobacterium,GCF_055381195.1,Mycobacterium/GCF_055381195.1.fna.gz,Mycolicibacterium crocinum (high G+C Gram-positive bacteria),reference genome,False
+Mycobacterium,GCF_055380785.1,Mycobacterium/GCF_055380785.1.fna.gz,Mycolicibacterium pallens (high G+C Gram-positive bacteria),reference genome,False
+Enterococcus faecalis,GCF_050427495.1,Enterococcus_faecalis/GCF_050427495.1.fna.gz,Enterococcus faecalis (firmicutes),na,False
+Enterococcus faecalis,GCF_050506815.1,Enterococcus_faecalis/GCF_050506815.1.fna.gz,Enterococcus faecalis (firmicutes),na,False
+Enterococcus faecalis,GCF_036280735.1,Enterococcus_faecalis/GCF_036280735.1.fna.gz,Enterococcus faecalis (firmicutes),na,False
+Enterococcus faecalis,GCF_060344645.1,Enterococcus_faecalis/GCF_060344645.1.fna.gz,Enterococcus faecalis (firmicutes),na,False
+Enterococcus faecalis,GCF_050427045.1,Enterococcus_faecalis/GCF_050427045.1.fna.gz,Enterococcus faecalis (firmicutes),na,False
+Propionibacterium acnes,GCF_006739385.1,Propionibacterium_acnes/GCF_006739385.1.fna.gz,Cutibacterium acnes subsp. acnes (high G+C Gram-positive bacteria),reference genome,False
+Propionibacterium acnes,GCF_026967675.1,Propionibacterium_acnes/GCF_026967675.1.fna.gz,Cutibacterium acnes subsp. acnes (high G+C Gram-positive bacteria),na,False
+Propionibacterium acnes,GCF_057501765.1,Propionibacterium_acnes/GCF_057501765.1.fna.gz,Cutibacterium acnes (high G+C Gram-positive bacteria),na,False
+Propionibacterium acnes,GCF_029338475.1,Propionibacterium_acnes/GCF_029338475.1.fna.gz,Cutibacterium acnes (high G+C Gram-positive bacteria),na,False
+Propionibacterium acnes,GCF_057498955.1,Propionibacterium_acnes/GCF_057498955.1.fna.gz,Cutibacterium acnes (high G+C Gram-positive bacteria),na,False
+Gordonia rubripertincta,GCF_014070455.1,Gordonia_rubripertincta/GCF_014070455.1.fna.gz,Gordonia rubripertincta (high G+C Gram-positive bacteria),reference genome,False
+Gordonia rubripertincta,GCF_003568625.1,Gordonia_rubripertincta/GCF_003568625.1.fna.gz,Gordonia rubripertincta (high G+C Gram-positive bacteria),na,False
+Gordonia rubripertincta,GCF_029767035.2,Gordonia_rubripertincta/GCF_029767035.2.fna.gz,Gordonia rubripertincta (high G+C Gram-positive bacteria),na,False
+Gordonia rubripertincta,GCF_062042225.1,Gordonia_rubripertincta/GCF_062042225.1.fna.gz,Gordonia rubripertincta (high G+C Gram-positive bacteria),na,False
+Shigella flexneri,GCF_000006925.2,Shigella_flexneri/GCF_000006925.2.fna.gz,Shigella flexneri 2a str. 301 (enterobacteria),reference genome,False
+Shigella flexneri,GCF_022354305.1,Shigella_flexneri/GCF_022354305.1.fna.gz,Shigella flexneri (enterobacteria),na,False
+Shigella flexneri,GCF_042011445.1,Shigella_flexneri/GCF_042011445.1.fna.gz,Shigella flexneri (enterobacteria),na,False
+Shigella flexneri,GCF_008370775.1,Shigella_flexneri/GCF_008370775.1.fna.gz,Shigella flexneri Y (enterobacteria),na,False
+Shigella flexneri,GCF_002442995.2,Shigella_flexneri/GCF_002442995.2.fna.gz,Shigella flexneri 1c (enterobacteria),na,False
+Streptomyces griseus,GCF_003610995.1,Streptomyces_griseus/GCF_003610995.1.fna.gz,Streptomyces griseus subsp. griseus (high G+C Gram-positive bacteria),na,False
+Streptomyces griseus,GCF_045209705.1,Streptomyces_griseus/GCF_045209705.1.fna.gz,Streptomyces griseus (high G+C Gram-positive bacteria),na,False
+Streptomyces griseus,GCF_045209855.1,Streptomyces_griseus/GCF_045209855.1.fna.gz,Streptomyces griseus (high G+C Gram-positive bacteria),na,False
+Streptomyces griseus,GCF_045162805.1,Streptomyces_griseus/GCF_045162805.1.fna.gz,Streptomyces griseus (high G+C Gram-positive bacteria),na,False
+Streptomyces griseus,GCF_000010605.1,Streptomyces_griseus/GCF_000010605.1.fna.gz,Streptomyces griseus subsp. griseus NBRC 13350 (high G+C Gram-positive bacteria),na,False
+Paenibacillus larvae,GCF_002951935.1,Paenibacillus_larvae/GCF_002951935.1.fna.gz,Paenibacillus larvae subsp. larvae (firmicutes),reference genome,False
+Paenibacillus larvae,GCF_000511405.1,Paenibacillus_larvae/GCF_000511405.1.fna.gz,Paenibacillus larvae subsp. larvae DSM 25430 (firmicutes),na,False
+Paenibacillus larvae,GCF_002951915.1,Paenibacillus_larvae/GCF_002951915.1.fna.gz,Paenibacillus larvae subsp. larvae (firmicutes),na,False
+Paenibacillus larvae,GCF_002951895.1,Paenibacillus_larvae/GCF_002951895.1.fna.gz,Paenibacillus larvae subsp. larvae DSM 25430 (firmicutes),na,False
+Paenibacillus larvae,GCF_002007765.1,Paenibacillus_larvae/GCF_002007765.1.fna.gz,Paenibacillus larvae subsp. pulvifaciens (firmicutes),na,False
+Streptococcus pneumoniae,GCF_001457635.1,Streptococcus_pneumoniae/GCF_001457635.1.fna.gz,Streptococcus pneumoniae (firmicutes),reference genome,False
+Streptococcus pneumoniae,GCF_052434265.1,Streptococcus_pneumoniae/GCF_052434265.1.fna.gz,Streptococcus pneumoniae (firmicutes),na,False
+Streptococcus pneumoniae,GCF_036323035.1,Streptococcus_pneumoniae/GCF_036323035.1.fna.gz,Streptococcus pneumoniae (firmicutes),na,False
+Streptococcus pneumoniae,GCF_062097534.1,Streptococcus_pneumoniae/GCF_062097534.1.fna.gz,Streptococcus pneumoniae (firmicutes),na,False
+Streptococcus pneumoniae,GCF_036323095.1,Streptococcus_pneumoniae/GCF_036323095.1.fna.gz,Streptococcus pneumoniae (firmicutes),na,False
+Listeria monocytogenes,GCF_000196035.1,Listeria_monocytogenes/GCF_000196035.1.fna.gz,Listeria monocytogenes EGD-e (firmicutes),reference genome,False
+Listeria monocytogenes,GCF_051797245.1,Listeria_monocytogenes/GCF_051797245.1.fna.gz,Listeria monocytogenes (firmicutes),na,False
+Listeria monocytogenes,GCF_058140375.1,Listeria_monocytogenes/GCF_058140375.1.fna.gz,Listeria monocytogenes (firmicutes),na,False
+Listeria monocytogenes,GCF_051796835.1,Listeria_monocytogenes/GCF_051796835.1.fna.gz,Listeria monocytogenes (firmicutes),na,False
+Listeria monocytogenes,GCF_052816105.1,Listeria_monocytogenes/GCF_052816105.1.fna.gz,Listeria monocytogenes (firmicutes),na,False
+Clostridium perfringens,GCF_016027375.1,Clostridium_perfringens/GCF_016027375.1.fna.gz,Clostridium perfringens (firmicutes),reference genome,False
+Clostridium perfringens,GCF_020138455.1,Clostridium_perfringens/GCF_020138455.1.fna.gz,Clostridium perfringens (firmicutes),na,False
+Clostridium perfringens,GCF_024599935.1,Clostridium_perfringens/GCF_024599935.1.fna.gz,Clostridium perfringens (firmicutes),na,False
+Clostridium perfringens,GCF_029541585.1,Clostridium_perfringens/GCF_029541585.1.fna.gz,Clostridium perfringens (firmicutes),na,False
+Clostridium perfringens,GCF_052972865.1,Clostridium_perfringens/GCF_052972865.1.fna.gz,Clostridium perfringens (firmicutes),na,False
+Streptomyces lividans,GCF_050703435.1,Streptomyces_lividans/GCF_050703435.1.fna.gz,Streptomyces lividans (high G+C Gram-positive bacteria),na,False
+Streptomyces lividans,GCF_000739105.1,Streptomyces_lividans/GCF_000739105.1.fna.gz,Streptomyces lividans TK24 (high G+C Gram-positive bacteria),na,False
+Streptomyces lividans,GCF_050703475.1,Streptomyces_lividans/GCF_050703475.1.fna.gz,Streptomyces lividans (high G+C Gram-positive bacteria),na,False
+Streptomyces lividans,GCF_050703505.1,Streptomyces_lividans/GCF_050703505.1.fna.gz,Streptomyces lividans (high G+C Gram-positive bacteria),na,False
+Streptomyces lividans,GCF_050703465.1,Streptomyces_lividans/GCF_050703465.1.fna.gz,Streptomyces lividans (high G+C Gram-positive bacteria),na,False
+Microbacterium paraoxydans,GCF_984579815.1,Microbacterium_paraoxydans/GCF_984579815.1.fna.gz,Microbacterium paraoxydans (high G+C Gram-positive bacteria),reference genome,False
+Microbacterium paraoxydans,GCF_019056515.1,Microbacterium_paraoxydans/GCF_019056515.1.fna.gz,Microbacterium paraoxydans (high G+C Gram-positive bacteria),na,False
+Vibrio cholerae,GCF_008369605.1,Vibrio_cholerae/GCF_008369605.1.fna.gz,Vibrio cholerae (g-proteobacteria),reference genome,False
+Vibrio cholerae,GCF_043757505.1,Vibrio_cholerae/GCF_043757505.1.fna.gz,Vibrio cholerae (g-proteobacteria),na,False
+Vibrio cholerae,GCF_003591575.1,Vibrio_cholerae/GCF_003591575.1.fna.gz,Vibrio cholerae (g-proteobacteria),na,False
+Vibrio cholerae,GCF_019704235.1,Vibrio_cholerae/GCF_019704235.1.fna.gz,Vibrio cholerae (g-proteobacteria),na,False
+Vibrio cholerae,GCF_043754845.1,Vibrio_cholerae/GCF_043754845.1.fna.gz,Vibrio cholerae (g-proteobacteria),na,False
+Citrobacter freundii,GCF_904859905.1,Citrobacter_freundii/GCF_904859905.1.fna.gz,Citrobacter freundii (enterobacteria),reference genome,False
+Citrobacter freundii,GCF_020470145.1,Citrobacter_freundii/GCF_020470145.1.fna.gz,Citrobacter freundii (enterobacteria),na,False
+Citrobacter freundii,GCF_015929785.1,Citrobacter_freundii/GCF_015929785.1.fna.gz,Citrobacter freundii (enterobacteria),na,False
+Citrobacter freundii,GCF_986265635.1,Citrobacter_freundii/GCF_986265635.1.fna.gz,Citrobacter freundii (enterobacteria),na,False
+Citrobacter freundii,GCF_986265335.1,Citrobacter_freundii/GCF_986265335.1.fna.gz,Citrobacter freundii (enterobacteria),na,False
+Staphylococcus,GCF_039237145.1,Staphylococcus/GCF_039237145.1.fna.gz,Staphylococcus parequorum (firmicutes),reference genome,False
+Staphylococcus,GCF_033597815.3,Staphylococcus/GCF_033597815.3.fna.gz,Staphylococcus halotolerans (firmicutes),reference genome,False
+Staphylococcus,GCF_044794325.1,Staphylococcus/GCF_044794325.1.fna.gz,Staphylococcus pseudoxylosus (firmicutes),reference genome,False
+Staphylococcus,GCF_043186315.1,Staphylococcus/GCF_043186315.1.fna.gz,Staphylococcus massiliensis (firmicutes),reference genome,False
+Staphylococcus,GCF_040739365.1,Staphylococcus/GCF_040739365.1.fna.gz,Staphylococcus capitis subsp. urealyticus (firmicutes),reference genome,False
+Bacillus anthracis,GCF_000008445.1,Bacillus_anthracis/GCF_000008445.1.fna.gz,Bacillus anthracis str. 'Ames Ancestor' (anthrax bacterium),reference genome,False
+Bacillus anthracis,GCF_022221105.1,Bacillus_anthracis/GCF_022221105.1.fna.gz,Bacillus anthracis (anthrax bacterium),na,False
+Bacillus anthracis,GCF_029636405.1,Bacillus_anthracis/GCF_029636405.1.fna.gz,Bacillus anthracis (anthrax bacterium),na,False
+Bacillus anthracis,GCF_001683215.1,Bacillus_anthracis/GCF_001683215.1.fna.gz,Bacillus anthracis (anthrax bacterium),na,False
+Bacillus anthracis,GCF_026559795.1,Bacillus_anthracis/GCF_026559795.1.fna.gz,Bacillus anthracis (anthrax bacterium),na,False
+Flavobacterium,GCF_988145865.1,Flavobacterium/GCF_988145865.1.fna.gz,Flavobacterium psychrophilum (CFB group bacteria),reference genome,False
+Flavobacterium,GCF_048282555.1,Flavobacterium/GCF_048282555.1.fna.gz,Flavobacterium adiutor (CFB group bacteria),reference genome,False
+Flavobacterium,GCF_047038255.1,Flavobacterium/GCF_047038255.1.fna.gz,Flavobacterium mekongense (CFB group bacteria),reference genome,False
+Flavobacterium,GCF_045348165.1,Flavobacterium/GCF_045348165.1.fna.gz,Flavobacterium soyae (CFB group bacteria),reference genome,False
+Flavobacterium,GCF_042182265.1,Flavobacterium/GCF_042182265.1.fna.gz,Flavobacterium davisii (CFB group bacteria),reference genome,False
+Lactococcus,GCF_037892375.1,Lactococcus/GCF_037892375.1.fna.gz,Lactococcus formosensis (firmicutes),reference genome,False
+Lactococcus,GCF_023499275.1,Lactococcus/GCF_023499275.1.fna.gz,Lactococcus petauri (firmicutes),reference genome,False
+Lactococcus,GCF_017068355.1,Lactococcus/GCF_017068355.1.fna.gz,Lactococcus taiwanensis (firmicutes),reference genome,False
+Lactococcus,GCF_016026695.1,Lactococcus/GCF_016026695.1.fna.gz,Lactococcus garvieae (firmicutes),reference genome,False
+Lactococcus,GCF_006965445.1,Lactococcus/GCF_006965445.1.fna.gz,Lactococcus protaetiae (firmicutes),reference genome,False
+Pectobacterium atrosepticum,GCF_000740965.1,Pectobacterium_atrosepticum/GCF_000740965.1.fna.gz,Pectobacterium atrosepticum (enterobacteria),reference genome,False
+Pectobacterium atrosepticum,GCF_060017515.1,Pectobacterium_atrosepticum/GCF_060017515.1.fna.gz,Pectobacterium atrosepticum (enterobacteria),na,False
+Pectobacterium atrosepticum,GCF_002804265.1,Pectobacterium_atrosepticum/GCF_002804265.1.fna.gz,Pectobacterium atrosepticum (enterobacteria),na,False
+Pectobacterium atrosepticum,GCF_000696465.1,Pectobacterium_atrosepticum/GCF_000696465.1.fna.gz,Pectobacterium atrosepticum (enterobacteria),na,False
+Pectobacterium atrosepticum,GCF_058173895.1,Pectobacterium_atrosepticum/GCF_058173895.1.fna.gz,Pectobacterium atrosepticum (enterobacteria),na,False
+Clostridium difficile,GCF_018885085.1,Clostridium_difficile/GCF_018885085.1.fna.gz,Clostridioides difficile (firmicutes),reference genome,False
+Clostridium difficile,GCF_018884885.1,Clostridium_difficile/GCF_018884885.1.fna.gz,Clostridioides difficile (firmicutes),na,False
+Clostridium difficile,GCF_022695655.1,Clostridium_difficile/GCF_022695655.1.fna.gz,Clostridioides difficile (firmicutes),na,False
+Clostridium difficile,GCF_060588195.1,Clostridium_difficile/GCF_060588195.1.fna.gz,Clostridioides difficile (firmicutes),na,False
+Clostridium difficile,GCF_037914985.1,Clostridium_difficile/GCF_037914985.1.fna.gz,Clostridioides difficile (firmicutes),na,False
+Cellulophaga baltica,GCF_000468615.2,Cellulophaga_baltica/GCF_000468615.2.fna.gz,Cellulophaga baltica 18 (CFB group bacteria),reference genome,False
+Cellulophaga baltica,GCF_000477035.2,Cellulophaga_baltica/GCF_000477035.2.fna.gz,Cellulophaga baltica NN016038 (CFB group bacteria),na,False
+Staphylococcus epidermidis,GCF_006094375.1,Staphylococcus_epidermidis/GCF_006094375.1.fna.gz,Staphylococcus epidermidis (firmicutes),reference genome,False
+Staphylococcus epidermidis,GCF_029691955.1,Staphylococcus_epidermidis/GCF_029691955.1.fna.gz,Staphylococcus epidermidis (firmicutes),na,False
+Staphylococcus epidermidis,GCF_029691895.1,Staphylococcus_epidermidis/GCF_029691895.1.fna.gz,Staphylococcus epidermidis (firmicutes),na,False
+Staphylococcus epidermidis,GCF_047305325.1,Staphylococcus_epidermidis/GCF_047305325.1.fna.gz,Staphylococcus epidermidis (firmicutes),na,False
+Staphylococcus epidermidis,GCF_045939955.1,Staphylococcus_epidermidis/GCF_045939955.1.fna.gz,Staphylococcus epidermidis (firmicutes),na,False
+Enterococcus,GCF_055383875.1,Enterococcus/GCF_055383875.1.fna.gz,Enterococcus songbeiensis (firmicutes),reference genome,False
+Enterococcus,GCF_040049835.1,Enterococcus/GCF_040049835.1.fna.gz,Enterococcus rotai (firmicutes),reference genome,False
+Enterococcus,GCF_029983095.1,Enterococcus/GCF_029983095.1.fna.gz,Enterococcus montenegrensis (firmicutes),reference genome,False
+Enterococcus,GCF_029215545.1,Enterococcus/GCF_029215545.1.fna.gz,Enterococcus casseliflavus (firmicutes),reference genome,False
+Enterococcus,GCF_029023825.1,Enterococcus/GCF_029023825.1.fna.gz,Enterococcus saccharolyticus subsp. saccharolyticus (firmicutes),reference genome,False
+Enterococcus faecium,GCF_009734005.1,Enterococcus_faecium/GCF_009734005.1.fna.gz,Enterococcus faecium (firmicutes),reference genome,False
+Enterococcus faecium,GCF_062122813.1,Enterococcus_faecium/GCF_062122813.1.fna.gz,Enterococcus faecium (firmicutes),na,False
+Enterococcus faecium,GCF_026073915.1,Enterococcus_faecium/GCF_026073915.1.fna.gz,Enterococcus faecium (firmicutes),na,False
+Enterococcus faecium,GCF_059815625.1,Enterococcus_faecium/GCF_059815625.1.fna.gz,Enterococcus faecium (firmicutes),na,False
+Enterococcus faecium,GCF_052068815.2,Enterococcus_faecium/GCF_052068815.2.fna.gz,Enterococcus faecium (firmicutes),na,False
+Lactobacillus plantarum,GCF_009913655.1,Lactobacillus_plantarum/GCF_009913655.1.fna.gz,Lactiplantibacillus plantarum (firmicutes),reference genome,False
+Lactobacillus plantarum,GCF_062103867.1,Lactobacillus_plantarum/GCF_062103867.1.fna.gz,Lactiplantibacillus plantarum (firmicutes),na,False
+Lactobacillus plantarum,GCF_965286275.1,Lactobacillus_plantarum/GCF_965286275.1.fna.gz,Lactiplantibacillus plantarum (firmicutes),na,False
+Lactobacillus plantarum,GCF_048009075.1,Lactobacillus_plantarum/GCF_048009075.1.fna.gz,Lactiplantibacillus plantarum (firmicutes),na,False
+Lactobacillus plantarum,GCF_982553985.1,Lactobacillus_plantarum/GCF_982553985.1.fna.gz,Lactiplantibacillus plantarum (firmicutes),na,False
+Salmonella typhimurium,GCF_000006945.2,Salmonella_typhimurium/GCF_000006945.2.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium str. LT2 (enterobacteria),reference genome,False
+Salmonella typhimurium,GCF_037857465.1,Salmonella_typhimurium/GCF_037857465.1.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium (enterobacteria),na,False
+Salmonella typhimurium,GCF_024266425.1,Salmonella_typhimurium/GCF_024266425.1.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium (enterobacteria),na,False
+Salmonella typhimurium,GCF_045291625.1,Salmonella_typhimurium/GCF_045291625.1.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium (enterobacteria),na,False
+Salmonella typhimurium,GCF_009664635.1,Salmonella_typhimurium/GCF_009664635.1.fna.gz,Salmonella enterica subsp. enterica serovar Typhimurium (enterobacteria),na,False
+Shigella sonnei,GCF_002950395.1,Shigella_sonnei/GCF_002950395.1.fna.gz,Shigella sonnei (enterobacteria),reference genome,False
+Shigella sonnei,GCF_034554795.1,Shigella_sonnei/GCF_034554795.1.fna.gz,Shigella sonnei (enterobacteria),na,False
+Shigella sonnei,GCF_025908455.1,Shigella_sonnei/GCF_025908455.1.fna.gz,Shigella sonnei (enterobacteria),na,False
+Shigella sonnei,GCF_013374815.1,Shigella_sonnei/GCF_013374815.1.fna.gz,Shigella sonnei (enterobacteria),na,False
+Shigella sonnei,GCF_000092525.1,Shigella_sonnei/GCF_000092525.1.fna.gz,Shigella sonnei Ss046 (enterobacteria),na,False
+Achromobacter xylosoxidans,GCF_016728825.1,Achromobacter_xylosoxidans/GCF_016728825.1.fna.gz,Achromobacter xylosoxidans (b-proteobacteria),reference genome,False
+Achromobacter xylosoxidans,GCF_062039155.1,Achromobacter_xylosoxidans/GCF_062039155.1.fna.gz,Achromobacter xylosoxidans (b-proteobacteria),na,False
+Achromobacter xylosoxidans,GCF_053470265.2,Achromobacter_xylosoxidans/GCF_053470265.2.fna.gz,Achromobacter xylosoxidans (b-proteobacteria),na,False
+Achromobacter xylosoxidans,GCF_032703345.1,Achromobacter_xylosoxidans/GCF_032703345.1.fna.gz,Achromobacter xylosoxidans (b-proteobacteria),na,False
+Achromobacter xylosoxidans,GCF_059579495.1,Achromobacter_xylosoxidans/GCF_059579495.1.fna.gz,Achromobacter xylosoxidans (b-proteobacteria),na,False
+Ralstonia pseudosolanacearum,GCF_024925465.1,Ralstonia_pseudosolanacearum/GCF_024925465.1.fna.gz,Ralstonia pseudosolanacearum (b-proteobacteria),reference genome,False
+Ralstonia pseudosolanacearum,GCF_055382065.1,Ralstonia_pseudosolanacearum/GCF_055382065.1.fna.gz,Ralstonia pseudosolanacearum (b-proteobacteria),na,False
+Ralstonia pseudosolanacearum,GCF_055387825.1,Ralstonia_pseudosolanacearum/GCF_055387825.1.fna.gz,Ralstonia pseudosolanacearum (b-proteobacteria),na,False
+Ralstonia pseudosolanacearum,GCF_055379705.1,Ralstonia_pseudosolanacearum/GCF_055379705.1.fna.gz,Ralstonia pseudosolanacearum (b-proteobacteria),na,False
+Ralstonia pseudosolanacearum,GCF_057920885.1,Ralstonia_pseudosolanacearum/GCF_057920885.1.fna.gz,Ralstonia pseudosolanacearum (b-proteobacteria),na,False
+Rhodococcus erythropolis,GCF_000696675.2,Rhodococcus_erythropolis/GCF_000696675.2.fna.gz,Rhodococcus erythropolis R138 (high G+C Gram-positive bacteria),reference genome,False
+Rhodococcus erythropolis,GCF_000975175.1,Rhodococcus_erythropolis/GCF_000975175.1.fna.gz,Rhodococcus erythropolis (high G+C Gram-positive bacteria),na,False
+Rhodococcus erythropolis,GCF_011611865.1,Rhodococcus_erythropolis/GCF_011611865.1.fna.gz,Rhodococcus erythropolis (high G+C Gram-positive bacteria),na,False
+Rhodococcus erythropolis,GCF_022059865.1,Rhodococcus_erythropolis/GCF_022059865.1.fna.gz,Rhodococcus erythropolis (high G+C Gram-positive bacteria),na,False
+Rhodococcus erythropolis,GCF_017068035.1,Rhodococcus_erythropolis/GCF_017068035.1.fna.gz,Rhodococcus erythropolis (high G+C Gram-positive bacteria),na,False
+Cutibacterium acnes,GCF_006739385.1,Cutibacterium_acnes/GCF_006739385.1.fna.gz,Cutibacterium acnes subsp. acnes (high G+C Gram-positive bacteria),reference genome,False
+Cutibacterium acnes,GCF_001469595.1,Cutibacterium_acnes/GCF_001469595.1.fna.gz,Cutibacterium acnes (high G+C Gram-positive bacteria),na,False
+Cutibacterium acnes,GCF_021010715.2,Cutibacterium_acnes/GCF_021010715.2.fna.gz,Cutibacterium acnes (high G+C Gram-positive bacteria),na,False
+Cutibacterium acnes,GCF_057501775.1,Cutibacterium_acnes/GCF_057501775.1.fna.gz,Cutibacterium acnes (high G+C Gram-positive bacteria),na,False
+Cutibacterium acnes,GCF_057501535.1,Cutibacterium_acnes/GCF_057501535.1.fna.gz,Cutibacterium acnes (high G+C Gram-positive bacteria),na,False
+Streptomyces venezuelae,GCF_008639165.1,Streptomyces_venezuelae/GCF_008639165.1.fna.gz,Streptomyces venezuelae ATCC 10712 (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces venezuelae,GCF_008642355.1,Streptomyces_venezuelae/GCF_008642355.1.fna.gz,Streptomyces venezuelae (high G+C Gram-positive bacteria),na,False
+Streptomyces venezuelae,GCF_008639045.1,Streptomyces_venezuelae/GCF_008639045.1.fna.gz,Streptomyces venezuelae (high G+C Gram-positive bacteria),na,False
+Streptomyces venezuelae,GCF_008705255.1,Streptomyces_venezuelae/GCF_008705255.1.fna.gz,Streptomyces venezuelae (high G+C Gram-positive bacteria),na,False
+Streptomyces venezuelae,GCF_008642315.1,Streptomyces_venezuelae/GCF_008642315.1.fna.gz,Streptomyces venezuelae (high G+C Gram-positive bacteria),na,False
+Yersinia pestis,GCF_000009065.1,Yersinia_pestis/GCF_000009065.1.fna.gz,Yersinia pestis CO92 (enterobacteria),reference genome,False
+Yersinia pestis,GCF_052375715.1,Yersinia_pestis/GCF_052375715.1.fna.gz,Yersinia pestis (enterobacteria),na,False
+Yersinia pestis,GCF_053834875.1,Yersinia_pestis/GCF_053834875.1.fna.gz,Yersinia pestis (enterobacteria),na,False
+Yersinia pestis,GCF_046895475.1,Yersinia_pestis/GCF_046895475.1.fna.gz,Yersinia pestis (enterobacteria),na,False
+Yersinia pestis,GCF_046895455.1,Yersinia_pestis/GCF_046895455.1.fna.gz,Yersinia pestis (enterobacteria),na,False
+Streptomyces sanglieri,GCF_062100916.1,Streptomyces_sanglieri/GCF_062100916.1.fna.gz,Streptomyces diastatochromogenes (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces sanglieri,GCF_988280825.1,Streptomyces_sanglieri/GCF_988280825.1.fna.gz,Streptomyces ardesiacus (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces sanglieri,GCF_984686075.1,Streptomyces_sanglieri/GCF_984686075.1.fna.gz,Streptomyces speibonae (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces sanglieri,GCF_058693965.1,Streptomyces_sanglieri/GCF_058693965.1.fna.gz,Streptomyces glaucescens (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces sanglieri,GCF_056827815.1,Streptomyces_sanglieri/GCF_056827815.1.fna.gz,Streptomyces flavofungini (high G+C Gram-positive bacteria),reference genome,True
+Lactobacillus delbrueckii,GCF_001888925.1,Lactobacillus_delbrueckii/GCF_001888925.1.fna.gz,Lactobacillus delbrueckii subsp. jakobsenii ZN7a-9 = DSM 26046 (firmicutes),reference genome,False
+Lactobacillus delbrueckii,GCF_001908415.1,Lactobacillus_delbrueckii/GCF_001908415.1.fna.gz,Lactobacillus delbrueckii subsp. indicus (firmicutes),na,False
+Lactobacillus delbrueckii,GCF_044601355.1,Lactobacillus_delbrueckii/GCF_044601355.1.fna.gz,Lactobacillus delbrueckii subsp. bulgaricus (firmicutes),na,False
+Lactobacillus delbrueckii,GCF_044600755.1,Lactobacillus_delbrueckii/GCF_044600755.1.fna.gz,Lactobacillus delbrueckii subsp. bulgaricus (firmicutes),na,False
+Lactobacillus delbrueckii,GCF_000182835.1,Lactobacillus_delbrueckii/GCF_000182835.1.fna.gz,Lactobacillus delbrueckii subsp. bulgaricus ND02 (firmicutes),na,False
+Mycobacterium smegamtis,GCF_055397605.1,Mycobacterium_smegamtis/GCF_055397605.1.fna.gz,Mycolicibacterium obuense (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegamtis,GCF_055384815.1,Mycobacterium_smegamtis/GCF_055384815.1.fna.gz,Mycobacterium toneyamaense (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegamtis,GCF_055383335.1,Mycobacterium_smegamtis/GCF_055383335.1.fna.gz,Mycolicibacterium pyrenivorans (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegamtis,GCF_055381195.1,Mycobacterium_smegamtis/GCF_055381195.1.fna.gz,Mycolicibacterium crocinum (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegamtis,GCF_055380785.1,Mycobacterium_smegamtis/GCF_055380785.1.fna.gz,Mycolicibacterium pallens (high G+C Gram-positive bacteria),reference genome,True
+Rhizobium etli,GCF_000092045.1,Rhizobium_etli/GCF_000092045.1.fna.gz,Rhizobium etli CFN 42 (a-proteobacteria),reference genome,False
+Rhizobium etli,GCF_000698845.1,Rhizobium_etli/GCF_000698845.1.fna.gz,Rhizobium etli bv. mimosae str. IE4771 (a-proteobacteria),na,False
+Rhizobium etli,GCF_000442435.1,Rhizobium_etli/GCF_000442435.1.fna.gz,Rhizobium etli bv. mimosae str. Mim1 (a-proteobacteria),na,False
+Rhizobium etli,GCF_002119845.1,Rhizobium_etli/GCF_002119845.1.fna.gz,Rhizobium etli (a-proteobacteria),na,False
+Rhizobium etli,GCF_001908375.1,Rhizobium_etli/GCF_001908375.1.fna.gz,Rhizobium etli 8C-3 (a-proteobacteria),na,False
+Streptococcus,GCF_988228545.1,Streptococcus/GCF_988228545.1.fna.gz,Streptococcus infantis (firmicutes),reference genome,False
+Streptococcus,GCF_988233755.1,Streptococcus/GCF_988233755.1.fna.gz,Streptococcus hominis (firmicutes),reference genome,False
+Streptococcus,GCF_988235765.1,Streptococcus/GCF_988235765.1.fna.gz,Streptococcus caecimuris (firmicutes),reference genome,False
+Streptococcus,GCF_059738785.1,Streptococcus/GCF_059738785.1.fna.gz,Streptococcus nakanonensis (firmicutes),reference genome,False
+Streptococcus,GCF_059727625.1,Streptococcus/GCF_059727625.1.fna.gz,Streptococcus mobilis (firmicutes),reference genome,False
+Xanthomonas arboricola,GCF_905367715.1,Xanthomonas_arboricola/GCF_905367715.1.fna.gz,Xanthomonas arboricola pv. juglandis (g-proteobacteria),reference genome,False
+Xanthomonas arboricola,GCF_905220715.1,Xanthomonas_arboricola/GCF_905220715.1.fna.gz,Xanthomonas arboricola pv. corylina (g-proteobacteria),na,False
+Xanthomonas arboricola,GCF_048013395.1,Xanthomonas_arboricola/GCF_048013395.1.fna.gz,Xanthomonas arboricola pv. pruni (g-proteobacteria),na,False
+Xanthomonas arboricola,GCF_050157105.1,Xanthomonas_arboricola/GCF_050157105.1.fna.gz,Xanthomonas arboricola pv. pruni (g-proteobacteria),na,False
+Xanthomonas arboricola,GCF_056269665.1,Xanthomonas_arboricola/GCF_056269665.1.fna.gz,Xanthomonas arboricola pv. corylina (g-proteobacteria),na,False
+Faecalibacterium prausnitzii,GCF_019968015.1,Faecalibacterium_prausnitzii/GCF_019968015.1.fna.gz,Faecalibacterium prausnitzii (firmicutes),na,False
+Faecalibacterium prausnitzii,GCF_019968035.1,Faecalibacterium_prausnitzii/GCF_019968035.1.fna.gz,Faecalibacterium prausnitzii (firmicutes),na,False
+Faecalibacterium prausnitzii,GCF_049532935.1,Faecalibacterium_prausnitzii/GCF_049532935.1.fna.gz,Faecalibacterium prausnitzii (firmicutes),na,False
+Faecalibacterium prausnitzii,GCF_003312465.1,Faecalibacterium_prausnitzii/GCF_003312465.1.fna.gz,Faecalibacterium prausnitzii (firmicutes),na,False
+Faecalibacterium prausnitzii,GCF_002586945.1,Faecalibacterium_prausnitzii/GCF_002586945.1.fna.gz,Faecalibacterium prausnitzii (firmicutes),na,False
+Leuconostoc mesenteroides,GCF_000014445.1,Leuconostoc_mesenteroides/GCF_000014445.1.fna.gz,Leuconostoc mesenteroides subsp. mesenteroides ATCC 8293 (firmicutes),reference genome,False
+Leuconostoc mesenteroides,GCF_033881405.1,Leuconostoc_mesenteroides/GCF_033881405.1.fna.gz,Leuconostoc mesenteroides (firmicutes),na,False
+Leuconostoc mesenteroides,GCF_048320275.1,Leuconostoc_mesenteroides/GCF_048320275.1.fna.gz,Leuconostoc mesenteroides (firmicutes),na,False
+Leuconostoc mesenteroides,GCF_057896145.1,Leuconostoc_mesenteroides/GCF_057896145.1.fna.gz,Leuconostoc mesenteroides (firmicutes),na,False
+Leuconostoc mesenteroides,GCF_982267055.1,Leuconostoc_mesenteroides/GCF_982267055.1.fna.gz,Leuconostoc mesenteroides (firmicutes),na,False
+Pantoea agglomerans,GCF_019048385.1,Pantoea_agglomerans/GCF_019048385.1.fna.gz,Pantoea agglomerans (enterobacteria),reference genome,False
+Pantoea agglomerans,GCF_014842695.2,Pantoea_agglomerans/GCF_014842695.2.fna.gz,Pantoea agglomerans (enterobacteria),na,False
+Pantoea agglomerans,GCF_059509395.1,Pantoea_agglomerans/GCF_059509395.1.fna.gz,Pantoea agglomerans (enterobacteria),na,False
+Pantoea agglomerans,GCF_062123975.1,Pantoea_agglomerans/GCF_062123975.1.fna.gz,Pantoea agglomerans (enterobacteria),na,False
+Pantoea agglomerans,GCF_060038285.1,Pantoea_agglomerans/GCF_060038285.1.fna.gz,Pantoea agglomerans (enterobacteria),na,False
+Pectobacterium,GCF_003312355.2,Pectobacterium/GCF_003312355.2.fna.gz,Pectobacterium peruviense (enterobacteria),reference genome,False
+Pectobacterium,GCF_037076465.1,Pectobacterium/GCF_037076465.1.fna.gz,Pectobacterium araliae (enterobacteria),reference genome,False
+Pectobacterium,GCF_036885195.1,Pectobacterium/GCF_036885195.1.fna.gz,Pectobacterium cacticida (enterobacteria),reference genome,False
+Pectobacterium,GCF_062053317.1,Pectobacterium/GCF_062053317.1.fna.gz,Pectobacterium jejuense (enterobacteria),reference genome,False
+Pectobacterium,GCF_014946775.2,Pectobacterium/GCF_014946775.2.fna.gz,Pectobacterium quasiaquaticum (enterobacteria),reference genome,False
+Pseudoalteromonas,GCF_061434515.1,Pseudoalteromonas/GCF_061434515.1.fna.gz,Pseudoalteromonas thalassia (g-proteobacteria),reference genome,False
+Pseudoalteromonas,GCF_030297135.1,Pseudoalteromonas/GCF_030297135.1.fna.gz,Pseudoalteromonas apostichopi (g-proteobacteria),reference genome,False
+Pseudoalteromonas,GCF_029023665.1,Pseudoalteromonas/GCF_029023665.1.fna.gz,Pseudoalteromonas ostreae (g-proteobacteria),reference genome,False
+Pseudoalteromonas,GCF_028885455.1,Pseudoalteromonas/GCF_028885455.1.fna.gz,Pseudoalteromonas rhizosphaerae (g-proteobacteria),reference genome,False
+Pseudoalteromonas,GCF_024746855.1,Pseudoalteromonas/GCF_024746855.1.fna.gz,Pseudoalteromonas maricaloris (g-proteobacteria),reference genome,False
+Rhodococcus equi,GCF_055384575.1,Rhodococcus_equi/GCF_055384575.1.fna.gz,Rhodococcus (subgen. Prescottella) equi (high G+C Gram-positive bacteria),na,False
+Rhodococcus equi,GCF_022691685.1,Rhodococcus_equi/GCF_022691685.1.fna.gz,Rhodococcus (subgen. Prescottella) equi (high G+C Gram-positive bacteria),na,False
+Rhodococcus equi,GCF_021654675.1,Rhodococcus_equi/GCF_021654675.1.fna.gz,Rhodococcus (subgen. Prescottella) equi (high G+C Gram-positive bacteria),na,False
+Rhodococcus equi,GCF_019703975.1,Rhodococcus_equi/GCF_019703975.1.fna.gz,Rhodococcus (subgen. Prescottella) equi (high G+C Gram-positive bacteria),na,False
+Rhodococcus equi,GCF_000196695.1,Rhodococcus_equi/GCF_000196695.1.fna.gz,Rhodococcus equi 103S (high G+C Gram-positive bacteria),na,False
+Burkholderia cepacia,GCF_009586235.1,Burkholderia_cepacia/GCF_009586235.1.fna.gz,Burkholderia cepacia (b-proteobacteria),reference genome,False
+Burkholderia cepacia,GCF_050632325.1,Burkholderia_cepacia/GCF_050632325.1.fna.gz,Burkholderia cepacia (b-proteobacteria),na,False
+Burkholderia cepacia,GCF_021484945.1,Burkholderia_cepacia/GCF_021484945.1.fna.gz,Burkholderia cepacia (b-proteobacteria),na,False
+Burkholderia cepacia,GCF_023374715.1,Burkholderia_cepacia/GCF_023374715.1.fna.gz,Burkholderia cepacia (b-proteobacteria),na,False
+Burkholderia cepacia,GCF_001411495.1,Burkholderia_cepacia/GCF_001411495.1.fna.gz,Burkholderia cepacia ATCC 25416 (b-proteobacteria),na,False
+Burkholderia pseudomallei,GCF_030297255.1,Burkholderia_pseudomallei/GCF_030297255.1.fna.gz,Burkholderia pseudomallei (b-proteobacteria),reference genome,False
+Burkholderia pseudomallei,GCF_026315005.1,Burkholderia_pseudomallei/GCF_026315005.1.fna.gz,Burkholderia pseudomallei (b-proteobacteria),na,False
+Burkholderia pseudomallei,GCF_002111045.1,Burkholderia_pseudomallei/GCF_002111045.1.fna.gz,Burkholderia pseudomallei (b-proteobacteria),na,False
+Burkholderia pseudomallei,GCF_000959145.1,Burkholderia_pseudomallei/GCF_000959145.1.fna.gz,Burkholderia pseudomallei 406e (b-proteobacteria),na,False
+Burkholderia pseudomallei,GCF_002111345.1,Burkholderia_pseudomallei/GCF_002111345.1.fna.gz,Burkholderia pseudomallei (b-proteobacteria),na,False
+Gordonia,GCF_044358485.1,Gordonia/GCF_044358485.1.fna.gz,Gordonia amarae (high G+C Gram-positive bacteria),reference genome,False
+Gordonia,GCF_058129505.1,Gordonia/GCF_058129505.1.fna.gz,Gordonia bongamensis (high G+C Gram-positive bacteria),reference genome,False
+Gordonia,GCF_032711245.1,Gordonia/GCF_032711245.1.fna.gz,Gordonia abscondita (high G+C Gram-positive bacteria),reference genome,False
+Gordonia,GCF_029639525.1,Gordonia/GCF_029639525.1.fna.gz,Gordonia hongkongensis (high G+C Gram-positive bacteria),reference genome,False
+Gordonia,GCF_029632925.1,Gordonia/GCF_029632925.1.fna.gz,Gordonia sihwensis (high G+C Gram-positive bacteria),reference genome,False
+Gordonia malaquae,GCF_044358485.1,Gordonia_malaquae/GCF_044358485.1.fna.gz,Gordonia amarae (high G+C Gram-positive bacteria),reference genome,True
+Gordonia malaquae,GCF_058129505.1,Gordonia_malaquae/GCF_058129505.1.fna.gz,Gordonia bongamensis (high G+C Gram-positive bacteria),reference genome,True
+Gordonia malaquae,GCF_032711245.1,Gordonia_malaquae/GCF_032711245.1.fna.gz,Gordonia abscondita (high G+C Gram-positive bacteria),reference genome,True
+Gordonia malaquae,GCF_029639525.1,Gordonia_malaquae/GCF_029639525.1.fna.gz,Gordonia hongkongensis (high G+C Gram-positive bacteria),reference genome,True
+Gordonia malaquae,GCF_029632925.1,Gordonia_malaquae/GCF_029632925.1.fna.gz,Gordonia sihwensis (high G+C Gram-positive bacteria),reference genome,True
+Lactobacillus,GCF_056645035.1,Lactobacillus/GCF_056645035.1.fna.gz,Lactobacillus crispatus (firmicutes),reference genome,False
+Lactobacillus,GCF_046109915.1,Lactobacillus/GCF_046109915.1.fna.gz,Lactobacillus helveticus (firmicutes),reference genome,False
+Lactobacillus,GCF_042997415.1,Lactobacillus/GCF_042997415.1.fna.gz,Lactobacillus mulieris (firmicutes),reference genome,False
+Lactobacillus,GCF_055502585.1,Lactobacillus/GCF_055502585.1.fna.gz,Lactobacillus kitasatonis (firmicutes),reference genome,False
+Lactobacillus,GCF_034298135.1,Lactobacillus/GCF_034298135.1.fna.gz,Lactobacillus acidophilus (firmicutes),reference genome,False
+Lactobacillus paracasei,GCF_000155515.2,Lactobacillus_paracasei/GCF_000155515.2.fna.gz,Lacticaseibacillus paracasei subsp. paracasei 8700:2 (firmicutes),reference genome,False
+Lactobacillus paracasei,GCF_024498315.1,Lactobacillus_paracasei/GCF_024498315.1.fna.gz,Lacticaseibacillus paracasei (firmicutes),na,False
+Lactobacillus paracasei,GCF_000026485.1,Lactobacillus_paracasei/GCF_000026485.1.fna.gz,Lacticaseibacillus paracasei (firmicutes),na,False
+Lactobacillus paracasei,GCF_964065205.1,Lactobacillus_paracasei/GCF_964065205.1.fna.gz,Lacticaseibacillus paracasei (firmicutes),na,False
+Lactobacillus paracasei,GCF_015693945.1,Lactobacillus_paracasei/GCF_015693945.1.fna.gz,Lacticaseibacillus paracasei subsp. tolerans (firmicutes),na,False
+Leuconostoc pseudomesenteroides,GCF_016127255.1,Leuconostoc_pseudomesenteroides/GCF_016127255.1.fna.gz,Leuconostoc pseudomesenteroides (firmicutes),reference genome,False
+Leuconostoc pseudomesenteroides,GCF_026810245.1,Leuconostoc_pseudomesenteroides/GCF_026810245.1.fna.gz,Leuconostoc pseudomesenteroides (firmicutes),na,False
+Leuconostoc pseudomesenteroides,GCF_965286035.1,Leuconostoc_pseudomesenteroides/GCF_965286035.1.fna.gz,Leuconostoc pseudomesenteroides (firmicutes),na,False
+Leuconostoc pseudomesenteroides,GCF_060809745.1,Leuconostoc_pseudomesenteroides/GCF_060809745.1.fna.gz,Leuconostoc pseudomesenteroides (firmicutes),na,False
+Leuconostoc pseudomesenteroides,GCF_008033175.1,Leuconostoc_pseudomesenteroides/GCF_008033175.1.fna.gz,Leuconostoc pseudomesenteroides (firmicutes),na,False
+Listeria,GCF_031843265.2,Listeria/GCF_031843265.2.fna.gz,Listeria swaminathanii (firmicutes),reference genome,False
+Listeria,GCF_028596125.1,Listeria/GCF_028596125.1.fna.gz,Listeria innocua (firmicutes),reference genome,False
+Listeria,GCF_900638015.1,Listeria/GCF_900638015.1.fna.gz,Listeria grayi (firmicutes),reference genome,False
+Listeria,GCF_900187315.1,Listeria/GCF_900187315.1.fna.gz,Listeria welshimeri (firmicutes),reference genome,False
+Listeria,GCF_000196035.1,Listeria/GCF_000196035.1.fna.gz,Listeria monocytogenes EGD-e (firmicutes),reference genome,False
+Propionibacterium freudenreichii,GCF_000940845.1,Propionibacterium_freudenreichii/GCF_000940845.1.fna.gz,Propionibacterium freudenreichii subsp. freudenreichii (high G+C Gram-positive bacteria),reference genome,False
+Propionibacterium freudenreichii,GCF_027557955.1,Propionibacterium_freudenreichii/GCF_027557955.1.fna.gz,Propionibacterium freudenreichii (high G+C Gram-positive bacteria),na,False
+Propionibacterium freudenreichii,GCF_900086895.1,Propionibacterium_freudenreichii/GCF_900086895.1.fna.gz,Propionibacterium freudenreichii (high G+C Gram-positive bacteria),na,False
+Propionibacterium freudenreichii,GCF_058182485.1,Propionibacterium_freudenreichii/GCF_058182485.1.fna.gz,Propionibacterium freudenreichii (high G+C Gram-positive bacteria),na,False
+Propionibacterium freudenreichii,GCF_900087165.1,Propionibacterium_freudenreichii/GCF_900087165.1.fna.gz,Propionibacterium freudenreichii (high G+C Gram-positive bacteria),na,False
+Shigella,GCF_022354085.1,Shigella/GCF_022354085.1.fna.gz,Shigella dysenteriae (enterobacteria),reference genome,False
+Shigella,GCF_002950395.1,Shigella/GCF_002950395.1.fna.gz,Shigella sonnei (enterobacteria),reference genome,False
+Shigella,GCF_000006925.2,Shigella/GCF_000006925.2.fna.gz,Shigella flexneri 2a str. 301 (enterobacteria),reference genome,False
+Shigella,GCF_002950055.1,Shigella/GCF_002950055.1.fna.gz,Shigella dysenteriae (enterobacteria),na,False
+Shigella,GCF_038367145.1,Shigella/GCF_038367145.1.fna.gz,Shigella sonnei (enterobacteria),na,False
+Staphylococcus pseudintermedius,GCF_034042775.1,Staphylococcus_pseudintermedius/GCF_034042775.1.fna.gz,Staphylococcus pseudintermedius (firmicutes),reference genome,False
+Staphylococcus pseudintermedius,GCF_948330775.1,Staphylococcus_pseudintermedius/GCF_948330775.1.fna.gz,Staphylococcus pseudintermedius (firmicutes),na,False
+Staphylococcus pseudintermedius,GCF_034015935.1,Staphylococcus_pseudintermedius/GCF_034015935.1.fna.gz,Staphylococcus pseudintermedius (firmicutes),na,False
+Staphylococcus pseudintermedius,GCF_948327855.1,Staphylococcus_pseudintermedius/GCF_948327855.1.fna.gz,Staphylococcus pseudintermedius (firmicutes),na,False
+Staphylococcus pseudintermedius,GCF_030444445.1,Staphylococcus_pseudintermedius/GCF_030444445.1.fna.gz,Staphylococcus pseudintermedius (firmicutes),na,False
+Streptococcus pyogenes,GCF_900475035.1,Streptococcus_pyogenes/GCF_900475035.1.fna.gz,Streptococcus pyogenes (firmicutes),reference genome,False
+Streptococcus pyogenes,GCF_055362005.1,Streptococcus_pyogenes/GCF_055362005.1.fna.gz,Streptococcus pyogenes (firmicutes),na,False
+Streptococcus pyogenes,GCF_045690055.1,Streptococcus_pyogenes/GCF_045690055.1.fna.gz,Streptococcus pyogenes (firmicutes),na,False
+Streptococcus pyogenes,GCF_044361285.1,Streptococcus_pyogenes/GCF_044361285.1.fna.gz,Streptococcus pyogenes (firmicutes),na,False
+Streptococcus pyogenes,GCF_051530285.1,Streptococcus_pyogenes/GCF_051530285.1.fna.gz,Streptococcus pyogenes (firmicutes),na,False
+Streptomyces,GCF_062100916.1,Streptomyces/GCF_062100916.1.fna.gz,Streptomyces diastatochromogenes (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces,GCF_988280825.1,Streptomyces/GCF_988280825.1.fna.gz,Streptomyces ardesiacus (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces,GCF_984686075.1,Streptomyces/GCF_984686075.1.fna.gz,Streptomyces speibonae (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces,GCF_058693965.1,Streptomyces/GCF_058693965.1.fna.gz,Streptomyces glaucescens (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces,GCF_056827815.1,Streptomyces/GCF_056827815.1.fna.gz,Streptomyces flavofungini (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces xanthochromogenes,GCF_036541015.1,Streptomyces_xanthochromogenes/GCF_036541015.1.fna.gz,Streptomyces xanthochromogenes (high G+C Gram-positive bacteria),na,False
+Bordetella bronchiseptica,GCF_900636925.1,Bordetella_bronchiseptica/GCF_900636925.1.fna.gz,Bordetella bronchiseptica (b-proteobacteria),reference genome,False
+Bordetella bronchiseptica,GCF_051904035.1,Bordetella_bronchiseptica/GCF_051904035.1.fna.gz,Bordetella bronchiseptica (b-proteobacteria),na,False
+Bordetella bronchiseptica,GCF_062039230.1,Bordetella_bronchiseptica/GCF_062039230.1.fna.gz,Bordetella bronchiseptica (b-proteobacteria),na,False
+Bordetella bronchiseptica,GCF_003184485.1,Bordetella_bronchiseptica/GCF_003184485.1.fna.gz,Bordetella bronchiseptica (b-proteobacteria),na,False
+Bordetella bronchiseptica,GCF_003443855.2,Bordetella_bronchiseptica/GCF_003443855.2.fna.gz,Bordetella bronchiseptica (b-proteobacteria),na,False
+Brevibacillus laterosporus,GCF_002706795.1,Brevibacillus_laterosporus/GCF_002706795.1.fna.gz,Brevibacillus laterosporus DSM 25 (firmicutes),reference genome,False
+Brevibacillus laterosporus,GCF_003663745.1,Brevibacillus_laterosporus/GCF_003663745.1.fna.gz,Brevibacillus laterosporus (firmicutes),na,False
+Brevibacillus laterosporus,GCF_033192675.1,Brevibacillus_laterosporus/GCF_033192675.1.fna.gz,Brevibacillus laterosporus (firmicutes),na,False
+Brevibacillus laterosporus,GCF_003590075.1,Brevibacillus_laterosporus/GCF_003590075.1.fna.gz,Brevibacillus laterosporus (firmicutes),na,False
+Brevibacillus laterosporus,GCF_002865525.1,Brevibacillus_laterosporus/GCF_002865525.1.fna.gz,Brevibacillus laterosporus (firmicutes),na,False
+Citrobacter rodentium,GCF_021278985.1,Citrobacter_rodentium/GCF_021278985.1.fna.gz,Citrobacter rodentium NBRC 105723 = DSM 16636 (enterobacteria),reference genome,False
+Citrobacter rodentium,GCF_004765685.1,Citrobacter_rodentium/GCF_004765685.1.fna.gz,Citrobacter rodentium (enterobacteria),na,False
+Citrobacter rodentium,GCF_000027085.1,Citrobacter_rodentium/GCF_000027085.1.fna.gz,Citrobacter rodentium ICC168 (enterobacteria),na,False
+Clostridium,GCF_061257085.1,Clostridium/GCF_061257085.1.fna.gz,Clostridium haemolyticum (firmicutes),reference genome,False
+Clostridium,GCF_061256225.1,Clostridium/GCF_061256225.1.fna.gz,Clostridium novyi (firmicutes),reference genome,False
+Clostridium,GCF_988236615.1,Clostridium/GCF_988236615.1.fna.gz,Clostridium fessum (firmicutes),reference genome,False
+Clostridium,GCF_055396605.1,Clostridium/GCF_055396605.1.fna.gz,Clostridium budayi (firmicutes),reference genome,False
+Clostridium,GCF_055391695.1,Clostridium/GCF_055391695.1.fna.gz,Clostridium nitrophenolicum (firmicutes),reference genome,False
+Clostridium tetani,GCF_000007625.1,Clostridium_tetani/GCF_000007625.1.fna.gz,Clostridium tetani E88 (firmicutes),reference genome,False
+Clostridium tetani,GCF_033128225.1,Clostridium_tetani/GCF_033128225.1.fna.gz,Clostridium tetani (firmicutes),na,False
+Clostridium tetani,GCF_037101395.1,Clostridium_tetani/GCF_037101395.1.fna.gz,Clostridium tetani (firmicutes),na,False
+Clostridium tetani,GCF_033128185.1,Clostridium_tetani/GCF_033128185.1.fna.gz,Clostridium tetani (firmicutes),na,False
+Clostridium tetani,GCF_062090933.1,Clostridium_tetani/GCF_062090933.1.fna.gz,Clostridium tetani (firmicutes),na,False
+Corynebacterium vitaeruminis,GCF_000550805.1,Corynebacterium_vitaeruminis/GCF_000550805.1.fna.gz,Corynebacterium vitaeruminis DSM 20294 (high G+C Gram-positive bacteria),reference genome,False
+Corynebacterium xerosis,GCF_003641245.1,Corynebacterium_xerosis/GCF_003641245.1.fna.gz,Corynebacterium xerosis (high G+C Gram-positive bacteria),na,False
+Corynebacterium xerosis,GCF_062011922.1,Corynebacterium_xerosis/GCF_062011922.1.fna.gz,Corynebacterium xerosis (high G+C Gram-positive bacteria),na,False
+Corynebacterium xerosis,GCF_009730475.1,Corynebacterium_xerosis/GCF_009730475.1.fna.gz,Corynebacterium xerosis (high G+C Gram-positive bacteria),na,False
+Erwinia,GCF_043228865.1,Erwinia/GCF_043228865.1.fna.gz,Erwinia amylovora (enterobacteria),reference genome,False
+Erwinia,GCF_059568225.1,Erwinia/GCF_059568225.1.fna.gz,Erwinia papayae (enterobacteria),reference genome,False
+Erwinia,GCF_030758455.1,Erwinia/GCF_030758455.1.fna.gz,Erwinia pyri (enterobacteria),reference genome,False
+Erwinia,GCF_022647505.1,Erwinia/GCF_022647505.1.fna.gz,[Pantoea] beijingensis (enterobacteria),reference genome,False
+Erwinia,GCF_021365465.1,Erwinia/GCF_021365465.1.fna.gz,Erwinia tracheiphila (enterobacteria),reference genome,False
+Flavobacterium psychrophilum,GCF_988145865.1,Flavobacterium_psychrophilum/GCF_988145865.1.fna.gz,Flavobacterium psychrophilum (CFB group bacteria),reference genome,False
+Flavobacterium psychrophilum,GCF_057977025.1,Flavobacterium_psychrophilum/GCF_057977025.1.fna.gz,Flavobacterium psychrophilum (CFB group bacteria),na,False
+Flavobacterium psychrophilum,GCF_057977335.1,Flavobacterium_psychrophilum/GCF_057977335.1.fna.gz,Flavobacterium psychrophilum (CFB group bacteria),na,False
+Flavobacterium psychrophilum,GCF_900130145.1,Flavobacterium_psychrophilum/GCF_900130145.1.fna.gz,Flavobacterium psychrophilum (CFB group bacteria),na,False
+Flavobacterium psychrophilum,GCF_023066195.1,Flavobacterium_psychrophilum/GCF_023066195.1.fna.gz,Flavobacterium psychrophilum (CFB group bacteria),na,False
+Mannheimia haemolytica,GCF_002285575.1,Mannheimia_haemolytica/GCF_002285575.1.fna.gz,Mannheimia haemolytica (g-proteobacteria),reference genome,False
+Mannheimia haemolytica,GCF_030370235.1,Mannheimia_haemolytica/GCF_030370235.1.fna.gz,Mannheimia haemolytica (g-proteobacteria),na,False
+Mannheimia haemolytica,GCF_030370255.1,Mannheimia_haemolytica/GCF_030370255.1.fna.gz,Mannheimia haemolytica (g-proteobacteria),na,False
+Mannheimia haemolytica,GCF_023516375.1,Mannheimia_haemolytica/GCF_023516375.1.fna.gz,Mannheimia haemolytica (g-proteobacteria),na,False
+Mannheimia haemolytica,GCF_002285595.1,Mannheimia_haemolytica/GCF_002285595.1.fna.gz,Mannheimia haemolytica (g-proteobacteria),na,False
+Providencia stuartii,GCF_035747985.1,Providencia_stuartii/GCF_035747985.1.fna.gz,Providencia stuartii (enterobacteria),reference genome,False
+Providencia stuartii,GCF_042165595.1,Providencia_stuartii/GCF_042165595.1.fna.gz,Providencia stuartii (enterobacteria),na,False
+Providencia stuartii,GCF_963855485.1,Providencia_stuartii/GCF_963855485.1.fna.gz,Providencia stuartii (enterobacteria),na,False
+Providencia stuartii,GCF_038069215.1,Providencia_stuartii/GCF_038069215.1.fna.gz,Providencia stuartii (enterobacteria),na,False
+Providencia stuartii,GCF_050158205.1,Providencia_stuartii/GCF_050158205.1.fna.gz,Providencia stuartii (enterobacteria),na,False
+Rhodobacter capsulatus,GCF_000021865.1,Rhodobacter_capsulatus/GCF_000021865.1.fna.gz,Rhodobacter capsulatus SB 1003 (a-proteobacteria),reference genome,False
+Rhodobacter capsulatus,GCF_053669655.1,Rhodobacter_capsulatus/GCF_053669655.1.fna.gz,Rhodobacter capsulatus (a-proteobacteria),na,False
+Rhodobacter capsulatus,GCF_052363175.1,Rhodobacter_capsulatus/GCF_052363175.1.fna.gz,Rhodobacter capsulatus (a-proteobacteria),na,False
+Rhodobacter capsulatus,GCF_014622665.1,Rhodobacter_capsulatus/GCF_014622665.1.fna.gz,Rhodobacter capsulatus (a-proteobacteria),na,False
+Rhodobacter capsulatus,GCF_052362635.1,Rhodobacter_capsulatus/GCF_052362635.1.fna.gz,Rhodobacter capsulatus (a-proteobacteria),na,False
+Salmonella enteritidis,GCF_030122195.1,Salmonella_enteritidis/GCF_030122195.1.fna.gz,Salmonella enterica subsp. enterica serovar Enteritidis (enterobacteria),na,False
+Salmonella enteritidis,GCF_020714645.1,Salmonella_enteritidis/GCF_020714645.1.fna.gz,Salmonella enterica subsp. enterica serovar Enteritidis (enterobacteria),na,False
+Salmonella enteritidis,GCF_000626235.1,Salmonella_enteritidis/GCF_000626235.1.fna.gz,Salmonella enterica subsp. enterica serovar Enteritidis str. EC20110221 (enterobacteria),na,False
+Salmonella enteritidis,GCF_000750215.1,Salmonella_enteritidis/GCF_000750215.1.fna.gz,Salmonella enterica subsp. enterica serovar Enteritidis (enterobacteria),na,False
+Salmonella enteritidis,GCF_000750335.1,Salmonella_enteritidis/GCF_000750335.1.fna.gz,Salmonella enterica subsp. enterica serovar Enteritidis (enterobacteria),na,False
+Shewanella,GCF_055387385.1,Shewanella/GCF_055387385.1.fna.gz,Shewanella marina (g-proteobacteria),reference genome,False
+Shewanella,GCF_037953065.1,Shewanella/GCF_037953065.1.fna.gz,Shewanella chilikensis (g-proteobacteria),reference genome,False
+Shewanella,GCF_059638055.1,Shewanella/GCF_059638055.1.fna.gz,Shewanella colwelliana (g-proteobacteria),reference genome,False
+Shewanella,GCF_033180165.1,Shewanella/GCF_033180165.1.fna.gz,Shewanella youngdeokensis (g-proteobacteria),reference genome,False
+Shewanella,GCF_030848765.1,Shewanella/GCF_030848765.1.fna.gz,Shewanella oncorhynchi (g-proteobacteria),reference genome,False
+Streptomyces coelicolor,GCF_046245115.1,Streptomyces_coelicolor/GCF_046245115.1.fna.gz,Streptomyces coelicolor (high G+C Gram-positive bacteria),na,False
+Streptomyces coelicolor,GCF_000203835.1,Streptomyces_coelicolor/GCF_000203835.1.fna.gz,Streptomyces coelicolor A3(2) (high G+C Gram-positive bacteria),na,False
+Streptomyces coelicolor,GCF_047824265.1,Streptomyces_coelicolor/GCF_047824265.1.fna.gz,Streptomyces coelicolor (high G+C Gram-positive bacteria),na,False
+Streptomyces coelicolor,GCF_008931305.1,Streptomyces_coelicolor/GCF_008931305.1.fna.gz,Streptomyces coelicolor A3(2) (high G+C Gram-positive bacteria),na,False
+Streptomyces coelicolor,GCF_031192905.1,Streptomyces_coelicolor/GCF_031192905.1.fna.gz,Streptomyces coelicolor (high G+C Gram-positive bacteria),na,False
+Yersinia pseudotuberculosis,GCF_900637475.1,Yersinia_pseudotuberculosis/GCF_900637475.1.fna.gz,Yersinia pseudotuberculosis (enterobacteria),reference genome,False
+Yersinia pseudotuberculosis,GCF_045865175.1,Yersinia_pseudotuberculosis/GCF_045865175.1.fna.gz,Yersinia pseudotuberculosis (enterobacteria),na,False
+Yersinia pseudotuberculosis,GCF_000834415.1,Yersinia_pseudotuberculosis/GCF_000834415.1.fna.gz,Yersinia pseudotuberculosis (enterobacteria),na,False
+Yersinia pseudotuberculosis,GCF_052374035.1,Yersinia_pseudotuberculosis/GCF_052374035.1.fna.gz,Yersinia pseudotuberculosis (enterobacteria),na,False
+Yersinia pseudotuberculosis,GCF_000834295.1,Yersinia_pseudotuberculosis/GCF_000834295.1.fna.gz,Yersinia pseudotuberculosis IP 32953 (enterobacteria),na,False
+Klebsiella oxytoca,GCF_900636985.1,Klebsiella_oxytoca/GCF_900636985.1.fna.gz,Klebsiella oxytoca (enterobacteria),reference genome,False
+Klebsiella oxytoca,GCF_024918735.1,Klebsiella_oxytoca/GCF_024918735.1.fna.gz,Klebsiella oxytoca (enterobacteria),na,False
+Klebsiella oxytoca,GCF_062043557.1,Klebsiella_oxytoca/GCF_062043557.1.fna.gz,Klebsiella oxytoca (enterobacteria),na,False
+Klebsiella oxytoca,GCF_036687455.1,Klebsiella_oxytoca/GCF_036687455.1.fna.gz,Klebsiella oxytoca (enterobacteria),na,False
+Klebsiella oxytoca,GCF_062042932.1,Klebsiella_oxytoca/GCF_062042932.1.fna.gz,Klebsiella oxytoca (enterobacteria),na,False
+Lactobacillus brevis,GCF_900475625.1,Lactobacillus_brevis/GCF_900475625.1.fna.gz,Levilactobacillus brevis (firmicutes),reference genome,False
+Lactobacillus brevis,GCF_002117345.1,Lactobacillus_brevis/GCF_002117345.1.fna.gz,Levilactobacillus brevis (firmicutes),na,False
+Lactobacillus brevis,GCF_002138395.1,Lactobacillus_brevis/GCF_002138395.1.fna.gz,Levilactobacillus brevis (firmicutes),na,False
+Lactobacillus brevis,GCF_988235055.1,Lactobacillus_brevis/GCF_988235055.1.fna.gz,Levilactobacillus brevis (firmicutes),na,False
+Lactobacillus brevis,GCF_964065285.1,Lactobacillus_brevis/GCF_964065285.1.fna.gz,Levilactobacillus brevis (firmicutes),na,False
+Lactobacillus casei,GCF_000829055.1,Lactobacillus_casei/GCF_000829055.1.fna.gz,Lacticaseibacillus casei DSM 20011 = JCM 1134 = ATCC 393 (firmicutes),reference genome,False
+Lactobacillus casei,GCF_015476095.1,Lactobacillus_casei/GCF_015476095.1.fna.gz,Lacticaseibacillus casei (firmicutes),na,False
+Lactobacillus casei,GCF_053653815.1,Lactobacillus_casei/GCF_053653815.1.fna.gz,Lacticaseibacillus casei (firmicutes),na,False
+Lactobacillus casei,GCF_032466055.1,Lactobacillus_casei/GCF_032466055.1.fna.gz,Lacticaseibacillus casei (firmicutes),na,False
+Lactobacillus casei,GCF_018363095.1,Lactobacillus_casei/GCF_018363095.1.fna.gz,Lacticaseibacillus casei (firmicutes),na,False
+Polaribacter,GCF_038024125.1,Polaribacter/GCF_038024125.1.fna.gz,Polaribacter gangjinensis (CFB group bacteria),reference genome,False
+Polaribacter,GCF_038024105.1,Polaribacter/GCF_038024105.1.fna.gz,Polaribacter butkevichii (CFB group bacteria),reference genome,False
+Polaribacter,GCF_038024095.1,Polaribacter/GCF_038024095.1.fna.gz,Polaribacter tangerinus (CFB group bacteria),reference genome,False
+Polaribacter,GCF_038024045.1,Polaribacter/GCF_038024045.1.fna.gz,Polaribacter staleyi (CFB group bacteria),reference genome,False
+Polaribacter,GCF_038024035.1,Polaribacter/GCF_038024035.1.fna.gz,Polaribacter pacificus (CFB group bacteria),reference genome,False
+Rhizobium leguminosarum,GCF_062022325.1,Rhizobium_leguminosarum/GCF_062022325.1.fna.gz,Rhizobium leguminosarum (a-proteobacteria),na,False
+Rhizobium leguminosarum,GCF_052946695.1,Rhizobium_leguminosarum/GCF_052946695.1.fna.gz,Rhizobium leguminosarum (a-proteobacteria),na,False
+Rhizobium leguminosarum,GCF_052946975.1,Rhizobium_leguminosarum/GCF_052946975.1.fna.gz,Rhizobium leguminosarum (a-proteobacteria),na,False
+Rhizobium leguminosarum,GCF_002948295.1,Rhizobium_leguminosarum/GCF_002948295.1.fna.gz,Rhizobium leguminosarum bv. viciae (a-proteobacteria),na,False
+Rhizobium leguminosarum,GCF_001612535.2,Rhizobium_leguminosarum/GCF_001612535.2.fna.gz,Rhizobium leguminosarum (a-proteobacteria),na,False
+Ruminococcus,GCF_049562855.1,Ruminococcus/GCF_049562855.1.fna.gz,Ruminococcus callidus (firmicutes),reference genome,False
+Ruminococcus,GCF_025151995.1,Ruminococcus/GCF_025151995.1.fna.gz,Ruminococcus gauvreauii (firmicutes),reference genome,False
+Ruminococcus,GCF_005601135.1,Ruminococcus/GCF_005601135.1.fna.gz,Ruminococcus bovis (firmicutes),reference genome,False
+Ruminococcus,GCF_988234325.1,Ruminococcus/GCF_988234325.1.fna.gz,Ruminococcus intestinalis (firmicutes),na,False
+Ruminococcus,GCF_058119865.1,Ruminococcus/GCF_058119865.1.fna.gz,Ruminococcus sp. 8Y-12 (firmicutes),na,False
+Streptomyces azureus,GCF_062100916.1,Streptomyces_azureus/GCF_062100916.1.fna.gz,Streptomyces diastatochromogenes (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces azureus,GCF_988280825.1,Streptomyces_azureus/GCF_988280825.1.fna.gz,Streptomyces ardesiacus (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces azureus,GCF_984686075.1,Streptomyces_azureus/GCF_984686075.1.fna.gz,Streptomyces speibonae (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces azureus,GCF_058693965.1,Streptomyces_azureus/GCF_058693965.1.fna.gz,Streptomyces glaucescens (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces azureus,GCF_056827815.1,Streptomyces_azureus/GCF_056827815.1.fna.gz,Streptomyces flavofungini (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces griseofuscus,GCF_014673495.1,Streptomyces_griseofuscus/GCF_014673495.1.fna.gz,Streptomyces griseofuscus (high G+C Gram-positive bacteria),reference genome,False
+Xanthomonas translucens,GCF_017301775.1,Xanthomonas_translucens/GCF_017301775.1.fna.gz,Xanthomonas translucens pv. undulosa (g-proteobacteria),reference genome,False
+Xanthomonas translucens,GCF_017301815.1,Xanthomonas_translucens/GCF_017301815.1.fna.gz,Xanthomonas translucens pv. undulosa (g-proteobacteria),na,False
+Xanthomonas translucens,GCF_001021935.1,Xanthomonas_translucens/GCF_001021935.1.fna.gz,Xanthomonas translucens pv. undulosa (g-proteobacteria),na,False
+Xanthomonas translucens,GCF_030582115.1,Xanthomonas_translucens/GCF_030582115.1.fna.gz,Xanthomonas translucens (g-proteobacteria),na,False
+Xanthomonas translucens,GCF_044500585.1,Xanthomonas_translucens/GCF_044500585.1.fna.gz,Xanthomonas translucens pv. undulosa (g-proteobacteria),na,False
+Xylella fastidiosa,GCF_028891345.1,Xylella_fastidiosa/GCF_028891345.1.fna.gz,Xylella fastidiosa (g-proteobacteria),reference genome,False
+Xylella fastidiosa,GCF_014249995.1,Xylella_fastidiosa/GCF_014249995.1.fna.gz,Xylella fastidiosa subsp. fastidiosa (g-proteobacteria),na,False
+Xylella fastidiosa,GCF_055766025.1,Xylella_fastidiosa/GCF_055766025.1.fna.gz,Xylella fastidiosa subsp. fastidiosa (g-proteobacteria),na,False
+Xylella fastidiosa,GCF_004016415.2,Xylella_fastidiosa/GCF_004016415.2.fna.gz,Xylella fastidiosa subsp. sandyi (g-proteobacteria),na,False
+Xylella fastidiosa,GCF_018069645.1,Xylella_fastidiosa/GCF_018069645.1.fna.gz,Xylella fastidiosa subsp. multiplex (g-proteobacteria),na,False
+Acinetobacter,GCF_058743305.1,Acinetobacter/GCF_058743305.1.fna.gz,Acinetobacter bohemicus (g-proteobacteria),reference genome,False
+Acinetobacter,GCF_047300875.1,Acinetobacter/GCF_047300875.1.fna.gz,Acinetobacter zhairuonensis (g-proteobacteria),reference genome,False
+Acinetobacter,GCF_041021915.1,Acinetobacter/GCF_041021915.1.fna.gz,Acinetobacter yuyunsongii (g-proteobacteria),reference genome,False
+Acinetobacter,GCF_041021905.1,Acinetobacter/GCF_041021905.1.fna.gz,Acinetobacter nosocomialis (g-proteobacteria),reference genome,False
+Acinetobacter,GCF_041021895.1,Acinetobacter/GCF_041021895.1.fna.gz,Acinetobacter chenhuanii (g-proteobacteria),reference genome,False
+Acinetobacter pittii,GCF_000191145.1,Acinetobacter_pittii/GCF_000191145.1.fna.gz,Acinetobacter pittii PHEA-2 (g-proteobacteria),reference genome,False
+Acinetobacter pittii,GCF_056340755.1,Acinetobacter_pittii/GCF_056340755.1.fna.gz,Acinetobacter pittii (g-proteobacteria),na,False
+Acinetobacter pittii,GCF_016889305.1,Acinetobacter_pittii/GCF_016889305.1.fna.gz,Acinetobacter pittii (g-proteobacteria),na,False
+Acinetobacter pittii,GCF_055666705.1,Acinetobacter_pittii/GCF_055666705.1.fna.gz,Acinetobacter pittii (g-proteobacteria),na,False
+Acinetobacter pittii,GCF_001617545.1,Acinetobacter_pittii/GCF_001617545.1.fna.gz,Acinetobacter pittii (g-proteobacteria),na,False
+Burkholderia thailandensis,GCF_000012365.1,Burkholderia_thailandensis/GCF_000012365.1.fna.gz,Burkholderia thailandensis E264 (b-proteobacteria),reference genome,False
+Burkholderia thailandensis,GCF_062100698.1,Burkholderia_thailandensis/GCF_062100698.1.fna.gz,Burkholderia thailandensis E264 (b-proteobacteria),na,False
+Burkholderia thailandensis,GCF_001718295.1,Burkholderia_thailandensis/GCF_001718295.1.fna.gz,Burkholderia thailandensis (b-proteobacteria),na,False
+Burkholderia thailandensis,GCF_001718615.1,Burkholderia_thailandensis/GCF_001718615.1.fna.gz,Burkholderia thailandensis (b-proteobacteria),na,False
+Burkholderia thailandensis,GCF_003614815.1,Burkholderia_thailandensis/GCF_003614815.1.fna.gz,Burkholderia thailandensis (b-proteobacteria),na,False
+Campylobacter,GCF_041735015.1,Campylobacter/GCF_041735015.1.fna.gz,Campylobacter bilis (e-proteobacteria),reference genome,False
+Campylobacter,GCF_040008265.1,Campylobacter/GCF_040008265.1.fna.gz,Campylobacter aecornae (e-proteobacteria),reference genome,False
+Campylobacter,GCF_018968685.1,Campylobacter/GCF_018968685.1.fna.gz,Campylobacter novaezeelandiae (e-proteobacteria),reference genome,False
+Campylobacter,GCF_014217995.1,Campylobacter/GCF_014217995.1.fna.gz,Campylobacter vulpis (e-proteobacteria),reference genome,False
+Campylobacter,GCF_011600945.2,Campylobacter/GCF_011600945.2.fna.gz,Campylobacter fetus (e-proteobacteria),reference genome,False
+Campylobacter jejuni,GCF_000009085.1,Campylobacter_jejuni/GCF_000009085.1.fna.gz,Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819 (e-proteobacteria),reference genome,False
+Campylobacter jejuni,GCF_037713025.1,Campylobacter_jejuni/GCF_037713025.1.fna.gz,Campylobacter jejuni (e-proteobacteria),na,False
+Campylobacter jejuni,GCF_037660295.1,Campylobacter_jejuni/GCF_037660295.1.fna.gz,Campylobacter jejuni (e-proteobacteria),na,False
+Campylobacter jejuni,GCF_037688915.1,Campylobacter_jejuni/GCF_037688915.1.fna.gz,Campylobacter jejuni (e-proteobacteria),na,False
+Campylobacter jejuni,GCF_037651215.1,Campylobacter_jejuni/GCF_037651215.1.fna.gz,Campylobacter jejuni (e-proteobacteria),na,False
+Citrobacter,GCF_988228365.1,Citrobacter/GCF_988228365.1.fna.gz,Citrobacter youngae (enterobacteria),reference genome,False
+Citrobacter,GCF_041320245.1,Citrobacter/GCF_041320245.1.fna.gz,Citrobacter meridianamericanus (enterobacteria),reference genome,False
+Citrobacter,GCF_037482245.1,Citrobacter/GCF_037482245.1.fna.gz,Citrobacter europaeus (enterobacteria),reference genome,False
+Citrobacter,GCF_023374935.1,Citrobacter/GCF_023374935.1.fna.gz,Citrobacter portucalensis (enterobacteria),reference genome,False
+Citrobacter,GCF_021278985.1,Citrobacter/GCF_021278985.1.fna.gz,Citrobacter rodentium NBRC 105723 = DSM 16636 (enterobacteria),reference genome,False
+Helicobacter pylori,GCF_003050665.1,Helicobacter_pylori/GCF_003050665.1.fna.gz,Helicobacter pylori (e-proteobacteria),reference genome,False
+Helicobacter pylori,GCF_045040545.1,Helicobacter_pylori/GCF_045040545.1.fna.gz,Helicobacter pylori (e-proteobacteria),na,False
+Helicobacter pylori,GCF_022923135.1,Helicobacter_pylori/GCF_022923135.1.fna.gz,Helicobacter pylori (e-proteobacteria),na,False
+Helicobacter pylori,GCF_022922975.1,Helicobacter_pylori/GCF_022922975.1.fna.gz,Helicobacter pylori (e-proteobacteria),na,False
+Helicobacter pylori,GCF_022922015.1,Helicobacter_pylori/GCF_022922015.1.fna.gz,Helicobacter pylori (e-proteobacteria),na,False
+Lactococcus garvieae,GCF_016026695.1,Lactococcus_garvieae/GCF_016026695.1.fna.gz,Lactococcus garvieae (firmicutes),reference genome,False
+Lactococcus garvieae,GCF_016027715.1,Lactococcus_garvieae/GCF_016027715.1.fna.gz,Lactococcus garvieae (firmicutes),na,False
+Lactococcus garvieae,GCF_054901315.1,Lactococcus_garvieae/GCF_054901315.1.fna.gz,Lactococcus garvieae (firmicutes),na,False
+Lactococcus garvieae,GCF_988235005.1,Lactococcus_garvieae/GCF_988235005.1.fna.gz,Lactococcus garvieae (firmicutes),na,False
+Lactococcus garvieae,GCF_025908255.1,Lactococcus_garvieae/GCF_025908255.1.fna.gz,Lactococcus garvieae (firmicutes),na,False
+Mycobacterium smegmatius,GCF_055397605.1,Mycobacterium_smegmatius/GCF_055397605.1.fna.gz,Mycolicibacterium obuense (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegmatius,GCF_055384815.1,Mycobacterium_smegmatius/GCF_055384815.1.fna.gz,Mycobacterium toneyamaense (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegmatius,GCF_055383335.1,Mycobacterium_smegmatius/GCF_055383335.1.fna.gz,Mycolicibacterium pyrenivorans (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegmatius,GCF_055381195.1,Mycobacterium_smegmatius/GCF_055381195.1.fna.gz,Mycolicibacterium crocinum (high G+C Gram-positive bacteria),reference genome,True
+Mycobacterium smegmatius,GCF_055380785.1,Mycobacterium_smegmatius/GCF_055380785.1.fna.gz,Mycolicibacterium pallens (high G+C Gram-positive bacteria),reference genome,True
+Mycolicibacterium smegmatis,GCF_019930745.1,Mycolicibacterium_smegmatis/GCF_019930745.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),reference genome,False
+Mycolicibacterium smegmatis,GCF_024599995.1,Mycolicibacterium_smegmatis/GCF_024599995.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Mycolicibacterium smegmatis,GCF_024600315.1,Mycolicibacterium_smegmatis/GCF_024600315.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Mycolicibacterium smegmatis,GCF_024600035.1,Mycolicibacterium_smegmatis/GCF_024600035.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Mycolicibacterium smegmatis,GCF_021183665.1,Mycolicibacterium_smegmatis/GCF_021183665.1.fna.gz,Mycolicibacterium smegmatis (high G+C Gram-positive bacteria),na,False
+Pasteurella multocida,GCF_002073255.2,Pasteurella_multocida/GCF_002073255.2.fna.gz,Pasteurella multocida (g-proteobacteria),reference genome,False
+Pasteurella multocida,GCF_029762475.1,Pasteurella_multocida/GCF_029762475.1.fna.gz,Pasteurella multocida (g-proteobacteria),na,False
+Pasteurella multocida,GCF_041442165.1,Pasteurella_multocida/GCF_041442165.1.fna.gz,Pasteurella multocida (g-proteobacteria),na,False
+Pasteurella multocida,GCF_011390865.1,Pasteurella_multocida/GCF_011390865.1.fna.gz,Pasteurella multocida (g-proteobacteria),na,False
+Pasteurella multocida,GCF_026409365.1,Pasteurella_multocida/GCF_026409365.1.fna.gz,Pasteurella multocida (g-proteobacteria),na,False
+Pseudoalteromonas marina,GCF_002407085.1,Pseudoalteromonas_marina/GCF_002407085.1.fna.gz,Pseudoalteromonas marina (g-proteobacteria),na,False
+Ruegeria pomeroyi,GCF_000011965.2,Ruegeria_pomeroyi/GCF_000011965.2.fna.gz,Ruegeria pomeroyi DSS-3 (a-proteobacteria),reference genome,False
+Ruegeria pomeroyi,GCF_018972145.1,Ruegeria_pomeroyi/GCF_018972145.1.fna.gz,Ruegeria pomeroyi (a-proteobacteria),na,False
+Shigella boydii,GCF_002949175.1,Shigella_boydii/GCF_002949175.1.fna.gz,Shigella boydii (enterobacteria),na,False
+Shigella boydii,GCF_002950135.1,Shigella_boydii/GCF_002950135.1.fna.gz,Shigella boydii (enterobacteria),na,False
+Shigella boydii,GCF_013394515.1,Shigella_boydii/GCF_013394515.1.fna.gz,Shigella boydii (enterobacteria),na,False
+Shigella boydii,GCF_016726285.1,Shigella_boydii/GCF_016726285.1.fna.gz,Shigella boydii (enterobacteria),na,False
+Shigella boydii,GCF_001027225.1,Shigella_boydii/GCF_001027225.1.fna.gz,Shigella boydii (enterobacteria),na,False
+Acinetobacter johnsonii,GCF_030867405.1,Acinetobacter_johnsonii/GCF_030867405.1.fna.gz,Acinetobacter johnsonii (g-proteobacteria),na,False
+Acinetobacter johnsonii,GCF_050157305.1,Acinetobacter_johnsonii/GCF_050157305.1.fna.gz,Acinetobacter johnsonii (g-proteobacteria),na,False
+Acinetobacter johnsonii,GCF_016725945.1,Acinetobacter_johnsonii/GCF_016725945.1.fna.gz,Acinetobacter johnsonii (g-proteobacteria),na,False
+Acinetobacter johnsonii,GCF_016027055.1,Acinetobacter_johnsonii/GCF_016027055.1.fna.gz,Acinetobacter johnsonii (g-proteobacteria),na,False
+Acinetobacter johnsonii,GCF_021496325.1,Acinetobacter_johnsonii/GCF_021496325.1.fna.gz,Acinetobacter johnsonii (g-proteobacteria),na,False
+Agrobacterium,GCF_057529205.1,Agrobacterium/GCF_057529205.1.fna.gz,Agrobacterium radiobacter (Agrobacterium genomosp. 4),reference genome,False
+Agrobacterium,GCF_056392075.1,Agrobacterium/GCF_056392075.1.fna.gz,Agrobacterium vacciniicorymbosi (a-proteobacteria),reference genome,False
+Agrobacterium,GCF_030036535.1,Agrobacterium/GCF_030036535.1.fna.gz,Agrobacterium cucumeris (a-proteobacteria),reference genome,False
+Agrobacterium,GCF_005144425.2,Agrobacterium/GCF_005144425.2.fna.gz,Agrobacterium larrymoorei (a-proteobacteria),reference genome,False
+Agrobacterium,GCF_013318015.2,Agrobacterium/GCF_013318015.2.fna.gz,Agrobacterium tumefaciens (a-proteobacteria),reference genome,False
+Arthrobacter sulfureus,GCF_045833485.1,Arthrobacter_sulfureus/GCF_045833485.1.fna.gz,Arthrobacter nitrophenolicus (high G+C Gram-positive bacteria),reference genome,True
+Arthrobacter sulfureus,GCF_059983955.1,Arthrobacter_sulfureus/GCF_059983955.1.fna.gz,Arthrobacter pokkalii (high G+C Gram-positive bacteria),reference genome,True
+Arthrobacter sulfureus,GCF_021398215.2,Arthrobacter_sulfureus/GCF_021398215.2.fna.gz,Arthrobacter polaris (high G+C Gram-positive bacteria),reference genome,True
+Arthrobacter sulfureus,GCF_028736055.1,Arthrobacter_sulfureus/GCF_028736055.1.fna.gz,Arthrobacter agilis (high G+C Gram-positive bacteria),reference genome,True
+Arthrobacter sulfureus,GCF_025244925.1,Arthrobacter_sulfureus/GCF_025244925.1.fna.gz,Arthrobacter zhaoxinii (high G+C Gram-positive bacteria),reference genome,True
+Brochothrix thermosphacta,GCF_001703515.1,Brochothrix_thermosphacta/GCF_001703515.1.fna.gz,Brochothrix thermosphacta (firmicutes),reference genome,False
+Brochothrix thermosphacta,GCF_030503795.1,Brochothrix_thermosphacta/GCF_030503795.1.fna.gz,Brochothrix thermosphacta (firmicutes),na,False
+Brochothrix thermosphacta,GCF_002381265.1,Brochothrix_thermosphacta/GCF_002381265.1.fna.gz,Brochothrix thermosphacta (firmicutes),na,False
+Brochothrix thermosphacta,GCF_001703535.1,Brochothrix_thermosphacta/GCF_001703535.1.fna.gz,Brochothrix thermosphacta (firmicutes),na,False
+Brochothrix thermosphacta,GCF_062080415.1,Brochothrix_thermosphacta/GCF_062080415.1.fna.gz,Brochothrix thermosphacta (firmicutes),na,False
+Cellulophaga,GCF_027915275.1,Cellulophaga/GCF_027915275.1.fna.gz,Cellulophaga omnivescoria (CFB group bacteria),reference genome,False
+Cellulophaga,GCF_000190595.1,Cellulophaga/GCF_000190595.1.fna.gz,Cellulophaga lytica DSM 7489 (CFB group bacteria),reference genome,False
+Cellulophaga,GCF_051200745.1,Cellulophaga/GCF_051200745.1.fna.gz,Cellulophaga omnivescoria (CFB group bacteria),na,False
+Cellulophaga,GCF_034479065.1,Cellulophaga/GCF_034479065.1.fna.gz,Cellulophaga lytica (CFB group bacteria),na,False
+Cellulophaga,GCF_055808755.1,Cellulophaga/GCF_055808755.1.fna.gz,Cellulophaga lytica (CFB group bacteria),na,False
+Corynebacterium glutamicum,GCF_000011325.1,Corynebacterium_glutamicum/GCF_000011325.1.fna.gz,Corynebacterium glutamicum ATCC 13032 (high G+C Gram-positive bacteria),reference genome,False
+Corynebacterium glutamicum,GCF_007430945.1,Corynebacterium_glutamicum/GCF_007430945.1.fna.gz,Corynebacterium glutamicum (high G+C Gram-positive bacteria),na,False
+Corynebacterium glutamicum,GCF_002163915.1,Corynebacterium_glutamicum/GCF_002163915.1.fna.gz,Corynebacterium glutamicum (high G+C Gram-positive bacteria),na,False
+Corynebacterium glutamicum,GCF_001518935.2,Corynebacterium_glutamicum/GCF_001518935.2.fna.gz,Corynebacterium glutamicum (high G+C Gram-positive bacteria),na,False
+Corynebacterium glutamicum,GCF_007431185.1,Corynebacterium_glutamicum/GCF_007431185.1.fna.gz,Corynebacterium glutamicum (high G+C Gram-positive bacteria),na,False
+Cronobacter,GCF_041222865.1,Cronobacter/GCF_041222865.1.fna.gz,Cronobacter turicensis (enterobacteria),reference genome,False
+Cronobacter,GCF_003516125.1,Cronobacter/GCF_003516125.1.fna.gz,Cronobacter sakazakii (enterobacteria),reference genome,False
+Cronobacter,GCF_001277215.2,Cronobacter/GCF_001277215.2.fna.gz,Cronobacter malonaticus LMG 23826 (enterobacteria),reference genome,False
+Cronobacter,GCF_001277255.1,Cronobacter/GCF_001277255.1.fna.gz,Cronobacter condimenti 1330 (enterobacteria),reference genome,False
+Cronobacter,GCF_001277235.1,Cronobacter/GCF_001277235.1.fna.gz,Cronobacter dublinensis subsp. dublinensis LMG 23823 (enterobacteria),reference genome,False
+Dinoroseobacter shibae,GCF_000018145.1,Dinoroseobacter_shibae/GCF_000018145.1.fna.gz,Dinoroseobacter shibae DFL 12 = DSM 16493 (a-proteobacteria),reference genome,False
+Dinoroseobacter shibae,GCF_023558355.1,Dinoroseobacter_shibae/GCF_023558355.1.fna.gz,Dinoroseobacter shibae (a-proteobacteria),na,False
+Dinoroseobacter shibae,GCF_023558335.1,Dinoroseobacter_shibae/GCF_023558335.1.fna.gz,Dinoroseobacter shibae (a-proteobacteria),na,False
+Enterobacter aerogenes,GCF_019048125.1,Enterobacter_aerogenes/GCF_019048125.1.fna.gz,Klebsiella aerogenes (enterobacteria),reference genome,False
+Enterobacter aerogenes,GCF_988247815.1,Enterobacter_aerogenes/GCF_988247815.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Enterobacter aerogenes,GCF_059271475.1,Enterobacter_aerogenes/GCF_059271475.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Enterobacter aerogenes,GCF_024918355.1,Enterobacter_aerogenes/GCF_024918355.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Enterobacter aerogenes,GCF_051611975.1,Enterobacter_aerogenes/GCF_051611975.1.fna.gz,Klebsiella aerogenes (enterobacteria),na,False
+Erwinia pyrifoliae,GCF_002952315.1,Erwinia_pyrifoliae/GCF_002952315.1.fna.gz,Erwinia pyrifoliae (enterobacteria),reference genome,False
+Erwinia pyrifoliae,GCF_060810685.1,Erwinia_pyrifoliae/GCF_060810685.1.fna.gz,Erwinia pyrifoliae (enterobacteria),na,False
+Erwinia pyrifoliae,GCF_025159015.1,Erwinia_pyrifoliae/GCF_025159015.1.fna.gz,Erwinia pyrifoliae (enterobacteria),na,False
+Erwinia pyrifoliae,GCF_025402895.1,Erwinia_pyrifoliae/GCF_025402895.1.fna.gz,Erwinia pyrifoliae (enterobacteria),na,False
+Erwinia pyrifoliae,GCF_025158995.1,Erwinia_pyrifoliae/GCF_025158995.1.fna.gz,Erwinia pyrifoliae (enterobacteria),na,False
+Geobacillus,GCF_030414215.1,Geobacillus/GCF_030414215.1.fna.gz,Geobacillus zalihae (firmicutes),reference genome,False
+Geobacillus,GCF_002072065.1,Geobacillus/GCF_002072065.1.fna.gz,Geobacillus thermodenitrificans (firmicutes),reference genome,False
+Geobacillus,GCF_001618685.1,Geobacillus/GCF_001618685.1.fna.gz,Geobacillus subterraneus (firmicutes),reference genome,False
+Geobacillus,GCF_001610955.1,Geobacillus/GCF_001610955.1.fna.gz,Geobacillus thermoleovorans (firmicutes),reference genome,False
+Geobacillus,GCF_000009785.1,Geobacillus/GCF_000009785.1.fna.gz,Geobacillus kaustophilus HTA426 (firmicutes),reference genome,False
+Klebsiella variicola,GCF_020525545.1,Klebsiella_variicola/GCF_020525545.1.fna.gz,Klebsiella variicola subsp. variicola (enterobacteria),reference genome,False
+Klebsiella variicola,GCF_041861735.1,Klebsiella_variicola/GCF_041861735.1.fna.gz,Klebsiella variicola subsp. variicola (enterobacteria),na,False
+Klebsiella variicola,GCF_015286005.1,Klebsiella_variicola/GCF_015286005.1.fna.gz,Klebsiella variicola (enterobacteria),na,False
+Klebsiella variicola,GCF_041860105.1,Klebsiella_variicola/GCF_041860105.1.fna.gz,Klebsiella variicola subsp. variicola (enterobacteria),na,False
+Klebsiella variicola,GCF_041861775.1,Klebsiella_variicola/GCF_041861775.1.fna.gz,Klebsiella variicola subsp. variicola (enterobacteria),na,False
+Lactobacillus fermentum,GCF_061324395.1,Lactobacillus_fermentum/GCF_061324395.1.fna.gz,Limosilactobacillus fermentum (firmicutes),na,False
+Lactobacillus fermentum,GCF_056530455.1,Lactobacillus_fermentum/GCF_056530455.1.fna.gz,Limosilactobacillus fermentum (firmicutes),na,False
+Lactobacillus fermentum,GCF_062120635.1,Lactobacillus_fermentum/GCF_062120635.1.fna.gz,Limosilactobacillus fermentum (firmicutes),na,False
+Lactobacillus fermentum,GCF_965286585.1,Lactobacillus_fermentum/GCF_965286585.1.fna.gz,Limosilactobacillus fermentum (firmicutes),na,False
+Lactobacillus fermentum,GCF_058355565.1,Lactobacillus_fermentum/GCF_058355565.1.fna.gz,Limosilactobacillus fermentum (firmicutes),na,False
+Lactobacillus gasseri,GCF_000014425.1,Lactobacillus_gasseri/GCF_000014425.1.fna.gz,Lactobacillus gasseri ATCC 33323 = JCM 1131 (firmicutes),reference genome,False
+Lactobacillus gasseri,GCF_040050875.1,Lactobacillus_gasseri/GCF_040050875.1.fna.gz,Lactobacillus gasseri (firmicutes),na,False
+Lactobacillus gasseri,GCF_037100225.1,Lactobacillus_gasseri/GCF_037100225.1.fna.gz,Lactobacillus gasseri (firmicutes),na,False
+Lactobacillus gasseri,GCF_017638885.1,Lactobacillus_gasseri/GCF_017638885.1.fna.gz,Lactobacillus gasseri (firmicutes),na,False
+Lactobacillus gasseri,GCF_000439915.2,Lactobacillus_gasseri/GCF_000439915.2.fna.gz,Lactobacillus gasseri 2016 (firmicutes),na,False
+Lactobacillus johnsonii,GCF_014058685.1,Lactobacillus_johnsonii/GCF_014058685.1.fna.gz,Lactobacillus johnsonii (firmicutes),reference genome,False
+Lactobacillus johnsonii,GCF_009769185.1,Lactobacillus_johnsonii/GCF_009769185.1.fna.gz,Lactobacillus johnsonii (firmicutes),na,False
+Lactobacillus johnsonii,GCF_054030935.1,Lactobacillus_johnsonii/GCF_054030935.1.fna.gz,Lactobacillus johnsonii (firmicutes),na,False
+Lactobacillus johnsonii,GCF_032463685.1,Lactobacillus_johnsonii/GCF_032463685.1.fna.gz,Lactobacillus johnsonii (firmicutes),na,False
+Lactobacillus johnsonii,GCF_045571505.1,Lactobacillus_johnsonii/GCF_045571505.1.fna.gz,Lactobacillus johnsonii (firmicutes),na,False
+Lactobacillus rhamnosus,GCF_900636965.1,Lactobacillus_rhamnosus/GCF_900636965.1.fna.gz,Lacticaseibacillus rhamnosus (firmicutes),reference genome,False
+Lactobacillus rhamnosus,GCF_003353455.1,Lactobacillus_rhamnosus/GCF_003353455.1.fna.gz,Lacticaseibacillus rhamnosus GG (firmicutes),na,False
+Lactobacillus rhamnosus,GCF_029543065.1,Lactobacillus_rhamnosus/GCF_029543065.1.fna.gz,Lacticaseibacillus rhamnosus (firmicutes),na,False
+Lactobacillus rhamnosus,GCF_000418475.1,Lactobacillus_rhamnosus/GCF_000418475.1.fna.gz,Lacticaseibacillus rhamnosus LOCK900 (firmicutes),na,False
+Lactobacillus rhamnosus,GCF_041379775.1,Lactobacillus_rhamnosus/GCF_041379775.1.fna.gz,Lacticaseibacillus rhamnosus (firmicutes),na,False
+Leptolyngbya boryana,GCF_002142475.1,Leptolyngbya_boryana/GCF_002142475.1.fna.gz,Leptolyngbya boryana IAM M-101 (cyanobacteria),reference genome,False
+Leptolyngbya boryana,GCF_002142495.1,Leptolyngbya_boryana/GCF_002142495.1.fna.gz,Leptolyngbya boryana dg5 (cyanobacteria),na,False
+Leptolyngbya boryana,GCF_032620035.1,Leptolyngbya_boryana/GCF_032620035.1.fna.gz,Leptolyngbya boryana CZ1 (cyanobacteria),na,False
+Leptolyngbya boryana,GCF_022372495.1,Leptolyngbya_boryana/GCF_022372495.1.fna.gz,Leptolyngbya boryana IU 594 (cyanobacteria),na,False
+Sphingomonas,GCF_053502645.1,Sphingomonas/GCF_053502645.1.fna.gz,Sphingomonas degradans (a-proteobacteria),reference genome,False
+Sphingomonas,GCF_053502515.1,Sphingomonas/GCF_053502515.1.fna.gz,Sphingomonas paludis (a-proteobacteria),reference genome,False
+Sphingomonas,GCF_052056765.1,Sphingomonas/GCF_052056765.1.fna.gz,Sphingomonas pseudosanguinis (a-proteobacteria),reference genome,False
+Sphingomonas,GCF_049991885.1,Sphingomonas/GCF_049991885.1.fna.gz,Sphingomonas sediminicola (a-proteobacteria),reference genome,False
+Sphingomonas,GCF_047223455.1,Sphingomonas/GCF_047223455.1.fna.gz,Sphingomonas carotinifaciens (a-proteobacteria),reference genome,False
+Streptomyces avermitilis,GCF_000009765.2,Streptomyces_avermitilis/GCF_000009765.2.fna.gz,Streptomyces avermitilis MA-4680 = NBRC 14893 (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces platensis,GCF_008704855.1,Streptomyces_platensis/GCF_008704855.1.fna.gz,Streptomyces platensis (high G+C Gram-positive bacteria),reference genome,False
+Streptomyces platensis,GCF_036347175.1,Streptomyces_platensis/GCF_036347175.1.fna.gz,Streptomyces platensis (high G+C Gram-positive bacteria),na,False
+Streptomyces platensis,GCF_045161275.1,Streptomyces_platensis/GCF_045161275.1.fna.gz,Streptomyces platensis (high G+C Gram-positive bacteria),na,False
+Streptomyces platensis,GCF_058267715.1,Streptomyces_platensis/GCF_058267715.1.fna.gz,Streptomyces platensis (high G+C Gram-positive bacteria),na,False
+Streptomyces platensis,GCF_036345215.1,Streptomyces_platensis/GCF_036345215.1.fna.gz,Streptomyces platensis (high G+C Gram-positive bacteria),na,False
+Streptomyces viridochromogenes,GCF_062100916.1,Streptomyces_viridochromogenes/GCF_062100916.1.fna.gz,Streptomyces diastatochromogenes (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces viridochromogenes,GCF_988280825.1,Streptomyces_viridochromogenes/GCF_988280825.1.fna.gz,Streptomyces ardesiacus (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces viridochromogenes,GCF_984686075.1,Streptomyces_viridochromogenes/GCF_984686075.1.fna.gz,Streptomyces speibonae (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces viridochromogenes,GCF_058693965.1,Streptomyces_viridochromogenes/GCF_058693965.1.fna.gz,Streptomyces glaucescens (high G+C Gram-positive bacteria),reference genome,True
+Streptomyces viridochromogenes,GCF_056827815.1,Streptomyces_viridochromogenes/GCF_056827815.1.fna.gz,Streptomyces flavofungini (high G+C Gram-positive bacteria),reference genome,True
+Sulfitobacter,GCF_062066430.1,Sulfitobacter/GCF_062066430.1.fna.gz,Sulfitobacter delicatus (a-proteobacteria),reference genome,False
+Sulfitobacter,GCF_062019244.1,Sulfitobacter/GCF_062019244.1.fna.gz,Sulfitobacter mediterraneus (a-proteobacteria),reference genome,False
+Sulfitobacter,GCF_041281685.2,Sulfitobacter/GCF_041281685.2.fna.gz,Sulfitobacter rhodophyticola (a-proteobacteria),reference genome,False
+Sulfitobacter,GCF_040790665.1,Sulfitobacter/GCF_040790665.1.fna.gz,Sulfitobacter pontiacus (a-proteobacteria),reference genome,False
+Sulfitobacter,GCF_034376865.1,Sulfitobacter/GCF_034376865.1.fna.gz,Sulfitobacter faviae (a-proteobacteria),reference genome,False
+Thermus thermophilus,GCF_040822545.1,Thermus_thermophilus/GCF_040822545.1.fna.gz,Thermus thermophilus (bacteria),na,False
+Thermus thermophilus,GCF_007165405.1,Thermus_thermophilus/GCF_007165405.1.fna.gz,Thermus thermophilus (bacteria),na,False
+Thermus thermophilus,GCF_030295035.1,Thermus_thermophilus/GCF_030295035.1.fna.gz,Thermus thermophilus (bacteria),na,False
+Thermus thermophilus,GCF_007182855.1,Thermus_thermophilus/GCF_007182855.1.fna.gz,Thermus thermophilus (bacteria),na,False
+Thermus thermophilus,GCF_040365275.1,Thermus_thermophilus/GCF_040365275.1.fna.gz,Thermus thermophilus (bacteria),na,False
+Vibrio vulnificus,GCF_002224265.1,Vibrio_vulnificus/GCF_002224265.1.fna.gz,Vibrio vulnificus NBRC 15645 = ATCC 27562 (g-proteobacteria),reference genome,False
+Vibrio vulnificus,GCF_001675245.1,Vibrio_vulnificus/GCF_001675245.1.fna.gz,Vibrio vulnificus (g-proteobacteria),na,False
+Vibrio vulnificus,GCF_001433435.1,Vibrio_vulnificus/GCF_001433435.1.fna.gz,Vibrio vulnificus (g-proteobacteria),na,False
+Vibrio vulnificus,GCF_003047125.1,Vibrio_vulnificus/GCF_003047125.1.fna.gz,Vibrio vulnificus Env1 (g-proteobacteria),na,False
+Vibrio vulnificus,GCF_001653775.1,Vibrio_vulnificus/GCF_001653775.1.fna.gz,Vibrio vulnificus (g-proteobacteria),na,False

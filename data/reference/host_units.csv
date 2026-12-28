@@ -1,0 +1,215 @@
+host_unit,host_rank,n_phages,n_jumbo,n_genomes,fallback_to_genus
+Erwinia amylovora,species,79,63,5,False
+Pseudomonas aeruginosa,species,250,58,5,False
+Escherichia coli,species,495,21,5,False
+Synechococcus,genus,80,18,5,False
+Aeromonas hydrophila,species,38,17,5,False
+Klebsiella pneumoniae,species,199,11,5,False
+Salmonella enterica,species,238,10,5,False
+Vibrio alginolyticus,species,17,10,5,False
+Caulobacter vibrioides,species,10,10,5,False
+Staphylococcus aureus,species,121,9,5,False
+Serratia marcescens,species,26,9,5,False
+Aeromonas salmonicida,species,18,9,5,False
+Pseudomonas putida,species,15,8,5,False
+Pseudomonas,genus,55,7,5,False
+Vibrio parahaemolyticus,species,27,7,5,False
+Brevundimonas pondensis,species,7,7,1,False
+Salmonella,genus,55,5,5,False
+Caulobacter crescentus,species,9,5,5,False
+Ralstonia solanacearum,species,24,4,5,False
+Bacillus subtilis,species,22,4,5,False
+Dickeya solani,species,11,4,5,False
+Aeromonas dhakensis,species,4,4,5,False
+Pseudomonas fluorescens,species,19,3,5,False
+Vibrio,genus,10,3,5,False
+Aeromonas veronii,species,5,3,5,False
+Burkholderia glumae,species,5,3,5,False
+Vibrio natriegens,species,3,3,5,False
+Bacillus cereus,species,42,2,5,False
+Pseudomonas syringae,species,32,2,5,False
+Stenotrophomonas maltophilia,species,29,2,5,False
+Bacillus,genus,24,2,5,False
+Burkholderia cenocepacia,species,20,2,5,False
+Cronobacter sakazakii,species,19,2,5,False
+Proteus mirabilis,species,19,2,5,False
+Yersinia enterocolitica,species,19,2,5,False
+Vibrio harveyi,species,14,2,5,False
+Yersinia,genus,9,2,5,False
+Rhizobium,genus,8,2,5,False
+Xanthomonas oryzae,species,8,2,5,False
+Xanthomonas citri,species,4,2,5,False
+Xanthomonas vesicatoria,species,4,2,3,False
+Erwinia billingiae,species,3,2,5,False
+Klebsiella aerogenes,species,3,2,5,False
+Vibrio coralliilyticus,species,3,2,5,False
+Chryseobacterium indologenes,species,2,2,5,False
+Escherichia,genus,58,1,5,False
+Acinetobacter baumannii,species,51,1,5,False
+Bacillus thuringiensis,species,40,1,5,False
+Klebsiella,genus,18,1,5,False
+Bacillus pumilus,species,16,1,5,False
+Bacillus megaterium,species,15,1,5,False
+Enterobacter cloacae,species,13,1,5,False
+Pectobacterium carotovorum,species,13,1,5,False
+Prochlorococcus,genus,12,1,5,False
+Xanthomonas campestris,species,10,1,5,False
+Serratia,genus,8,1,5,False
+Aeromonas,genus,7,1,5,False
+Xanthomonas,genus,6,1,5,False
+Agrobacterium tumefaciens,species,5,1,5,False
+Burkholderia,genus,5,1,5,False
+Rhizobium phaseoli,species,5,1,5,False
+Sinorhizobium meliloti,species,5,1,5,False
+Streptomyces scabiei,species,4,1,4,False
+Kosakonia cowanii,species,3,1,5,False
+Microcystis,genus,2,1,5,False
+Ochrobactrum,genus,2,1,5,False
+Pantoea,genus,2,1,5,False
+Ralstonia,genus,2,1,5,False
+Sphingomonas paucimobilis,species,2,1,5,False
+Tenacibaculum,genus,2,1,5,False
+Achromobacter animicus,species,1,1,2,False
+Aeromonas caviae,species,1,1,5,False
+Bacillus australimaris,species,1,1,5,True
+Brevundimonas goettingensis,species,1,1,1,False
+Edwardsiella tarda,species,1,1,5,False
+Listeria grayi,species,1,1,1,False
+Photobacterium damselae,species,1,1,5,False
+Pseudomonas chlororaphis,species,1,1,5,False
+Shewanella oneidensis,species,1,1,1,False
+Staphylococcus lentus,species,1,1,5,False
+Tenacibaculum maritimum,species,1,1,5,False
+Vibrio crassostreae,species,1,1,2,False
+Vibrio mediterranei,species,1,1,5,False
+Vibrio natiegens,species,1,1,5,True
+Mycobacterium smegmatis,species,541,0,5,False
+Gordonia terrae,species,216,0,4,False
+Lactococcus lactis,species,147,0,5,False
+Streptococcus thermophilus,species,125,0,5,False
+Arthrobacter,genus,81,0,5,False
+Microbacterium foliorum,species,75,0,2,False
+Arthrobacter globiformis,species,55,0,1,False
+Mycobacterium,genus,53,0,5,False
+Enterococcus faecalis,species,51,0,5,False
+Propionibacterium acnes,species,47,0,5,False
+Gordonia rubripertincta,species,29,0,4,False
+Shigella flexneri,species,29,0,5,False
+Streptomyces griseus,species,28,0,5,False
+Paenibacillus larvae,species,27,0,5,False
+Streptococcus pneumoniae,species,27,0,5,False
+Listeria monocytogenes,species,26,0,5,False
+Clostridium perfringens,species,23,0,5,False
+Streptomyces lividans,species,22,0,5,False
+Microbacterium paraoxydans,species,20,0,2,False
+Vibrio cholerae,species,20,0,5,False
+Citrobacter freundii,species,18,0,5,False
+Staphylococcus,genus,18,0,5,False
+Bacillus anthracis,species,17,0,5,False
+Flavobacterium,genus,17,0,5,False
+Lactococcus,genus,17,0,5,False
+Pectobacterium atrosepticum,species,17,0,5,False
+Clostridium difficile,species,16,0,5,False
+Cellulophaga baltica,species,15,0,2,False
+Staphylococcus epidermidis,species,15,0,5,False
+Enterococcus,genus,14,0,5,False
+Enterococcus faecium,species,14,0,5,False
+Lactobacillus plantarum,species,13,0,5,False
+Salmonella typhimurium,species,13,0,5,False
+Shigella sonnei,species,13,0,5,False
+Achromobacter xylosoxidans,species,12,0,5,False
+Ralstonia pseudosolanacearum,species,12,0,5,False
+Rhodococcus erythropolis,species,12,0,5,False
+Cutibacterium acnes,species,11,0,5,False
+Streptomyces venezuelae,species,11,0,5,False
+Yersinia pestis,species,11,0,5,False
+Streptomyces sanglieri,species,10,0,5,True
+Lactobacillus delbrueckii,species,9,0,5,False
+Mycobacterium smegamtis,species,9,0,5,True
+Rhizobium etli,species,9,0,5,False
+Streptococcus,genus,9,0,5,False
+Xanthomonas arboricola,species,9,0,5,False
+Faecalibacterium prausnitzii,species,8,0,5,False
+Leuconostoc mesenteroides,species,8,0,5,False
+Pantoea agglomerans,species,8,0,5,False
+Pectobacterium,genus,8,0,5,False
+Pseudoalteromonas,genus,8,0,5,False
+Rhodococcus equi,species,8,0,5,False
+Burkholderia cepacia,species,7,0,5,False
+Burkholderia pseudomallei,species,7,0,5,False
+Gordonia,genus,7,0,5,False
+Gordonia malaquae,species,7,0,5,True
+Lactobacillus,genus,7,0,5,False
+Lactobacillus paracasei,species,7,0,5,False
+Leuconostoc pseudomesenteroides,species,7,0,5,False
+Listeria,genus,7,0,5,False
+Propionibacterium freudenreichii,species,7,0,5,False
+Shigella,genus,7,0,5,False
+Staphylococcus pseudintermedius,species,7,0,5,False
+Streptococcus pyogenes,species,7,0,5,False
+Streptomyces,genus,7,0,5,False
+Streptomyces xanthochromogenes,species,7,0,1,False
+Bordetella bronchiseptica,species,6,0,5,False
+Brevibacillus laterosporus,species,6,0,5,False
+Citrobacter rodentium,species,6,0,3,False
+Clostridium,genus,6,0,5,False
+Clostridium tetani,species,6,0,5,False
+Corynebacterium vitaeruminis,species,6,0,1,False
+Corynebacterium xerosis,species,6,0,3,False
+Erwinia,genus,6,0,5,False
+Flavobacterium psychrophilum,species,6,0,5,False
+Mannheimia haemolytica,species,6,0,5,False
+Providencia stuartii,species,6,0,5,False
+Rhodobacter capsulatus,species,6,0,5,False
+Salmonella enteritidis,species,6,0,5,False
+Shewanella,genus,6,0,5,False
+Streptomyces coelicolor,species,6,0,5,False
+Yersinia pseudotuberculosis,species,6,0,5,False
+Klebsiella oxytoca,species,5,0,5,False
+Lactobacillus brevis,species,5,0,5,False
+Lactobacillus casei,species,5,0,5,False
+Polaribacter,genus,5,0,5,False
+Rhizobium leguminosarum,species,5,0,5,False
+Ruminococcus,genus,5,0,5,False
+Streptomyces azureus,species,5,0,5,True
+Streptomyces griseofuscus,species,5,0,1,False
+Xanthomonas translucens,species,5,0,5,False
+Xylella fastidiosa,species,5,0,5,False
+Acinetobacter,genus,4,0,5,False
+Acinetobacter pittii,species,4,0,5,False
+Burkholderia thailandensis,species,4,0,5,False
+Campylobacter,genus,4,0,5,False
+Campylobacter jejuni,species,4,0,5,False
+Citrobacter,genus,4,0,5,False
+Helicobacter pylori,species,4,0,5,False
+Lactococcus garvieae,species,4,0,5,False
+Mycobacterium smegmatius,species,4,0,5,True
+Mycolicibacterium smegmatis,species,4,0,5,False
+Pasteurella multocida,species,4,0,5,False
+Pseudoalteromonas marina,species,4,0,1,False
+Ruegeria pomeroyi,species,4,0,2,False
+Shigella boydii,species,4,0,5,False
+Acinetobacter johnsonii,species,3,0,5,False
+Agrobacterium,genus,3,0,5,False
+Arthrobacter sulfureus,species,3,0,5,True
+Brochothrix thermosphacta,species,3,0,5,False
+Cellulophaga,genus,3,0,5,False
+Corynebacterium glutamicum,species,3,0,5,False
+Cronobacter,genus,3,0,5,False
+Dinoroseobacter shibae,species,3,0,3,False
+Enterobacter aerogenes,species,3,0,5,False
+Erwinia pyrifoliae,species,3,0,5,False
+Geobacillus,genus,3,0,5,False
+Klebsiella variicola,species,3,0,5,False
+Lactobacillus fermentum,species,3,0,5,False
+Lactobacillus gasseri,species,3,0,5,False
+Lactobacillus johnsonii,species,3,0,5,False
+Lactobacillus rhamnosus,species,3,0,5,False
+Leptolyngbya boryana,species,3,0,4,False
+Sphingomonas,genus,3,0,5,False
+Streptomyces avermitilis,species,3,0,1,False
+Streptomyces platensis,species,3,0,5,False
+Streptomyces viridochromogenes,species,3,0,5,True
+Sulfitobacter,genus,3,0,5,False
+Thermus thermophilus,species,3,0,5,False
+Vibrio vulnificus,species,3,0,5,False
