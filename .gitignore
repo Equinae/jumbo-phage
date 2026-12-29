@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 data/processed/genomes.fasta
 data/processed/proteins.faa
+data/processed/phage_kmers.csv

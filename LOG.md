@@ -89,6 +89,14 @@ src/03...
 
 
 ## 2026-12-28 23:03 Preregistration frozen
-- Commit: https://github.com/Equinae/jumbo-phage/commit/2ddcd83
+- Commit: https://github.com/Equinae/jumbo-phage/commit/2ddcd83 
 - Seen before freezing: flow table, Gate 1 and Gate 1b numbers, 37% jumbo removed by the duplicate step, unresolved host list, host genome counts.
 - AI assistance (Claude) was used for the design and the draft. I reviewed it before committing.
+
+## 2026-12-29
+- Ran 04_features.py on the full data. 214 hosts with a reference style, 4,827 phages with both distances, 241 dropped (host not needed, none jumbo). Self-checks passed (GC matches Biopython).
+- Overall checks, all phages together: phage GC vs host GC correlation 0.85. GC distance median 3.9 pp (90th percentile 14.0, max 36.6). 4-mer distance median 0.147 (90th percentile 0.287, max 0.612).
+- 9 hosts with GC spread above 3 points, all genus-level or genus-fallback.
+- Far tail of GC distance is mostly Pseudomonas aeruginosa low-GC phages (Wroclawvirus, Phikzvirus). No bug found, nothing removed.
+- Genus-level and Tier 2 host references are about equally common among jumbo (13% / 5.4%) and non-jumbo (14% / 6.0%) phages.
+- Implementation choices made before any jumbo vs non-jumbo comparison: plasmids included in a host genome; plain mean over genomes; words counted inside each record, words with N skipped; phages without a host reference left out.
