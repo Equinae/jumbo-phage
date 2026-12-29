@@ -1,0 +1,15 @@
+data,outcome,scale,bin_vs_under_50kb,coef,ci_low,ci_high
+non-jumbo phages only (the registered check),gc_dist_pp,raw,b_50_100kb,0.1862,-0.149,0.5214
+non-jumbo phages only (the registered check),gc_dist_pp,raw,c_100_180kb,3.025,2.1367,3.9134
+non-jumbo phages only (the registered check),gc_dist_pp,raw,d_180_200kb,2.6003,1.3365,3.8641
+non-jumbo phages only (the registered check),js4_dist,raw,b_50_100kb,0.0029,-0.0022,0.008
+non-jumbo phages only (the registered check),js4_dist,raw,c_100_180kb,0.0476,0.0338,0.0614
+non-jumbo phages only (the registered check),js4_dist,raw,d_180_200kb,0.0467,0.0272,0.0661
+"all phages (exploratory, adds the jumbo bin)",gc_dist_pp,raw,b_50_100kb,-0.066,-0.5163,0.3843
+"all phages (exploratory, adds the jumbo bin)",gc_dist_pp,raw,c_100_180kb,4.7164,3.8029,5.63
+"all phages (exploratory, adds the jumbo bin)",gc_dist_pp,raw,d_180_200kb,3.6364,2.1488,5.1241
+"all phages (exploratory, adds the jumbo bin)",gc_dist_pp,raw,e_200kb_plus,1.8313,0.8022,2.8604
+"all phages (exploratory, adds the jumbo bin)",js4_dist,raw,b_50_100kb,-0.0006,-0.0072,0.006
+"all phages (exploratory, adds the jumbo bin)",js4_dist,raw,c_100_180kb,0.0664,0.0531,0.0798
+"all phages (exploratory, adds the jumbo bin)",js4_dist,raw,d_180_200kb,0.0605,0.0387,0.0823
+"all phages (exploratory, adds the jumbo bin)",js4_dist,raw,e_200kb_plus,0.042,0.0269,0.057

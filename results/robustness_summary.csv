@@ -1,0 +1,15 @@
+check,outcome,scale,coef,ci_low,ci_high,p,flags,n,n_jumbo,reading
+registered M2 (reference),gc_dist_pp,raw,-1.7291,-2.5162,-0.942,0.0,,4542,369,holds
+registered M2 (reference),js4_dist,raw,-0.0082,-0.0197,0.0032,0.1588,variance at boundary,4542,369,weaker
+M2b: size added to the model,gc_dist_pp,raw,-3.6092,-4.4788,-2.7396,0.0,,4542,369,holds
+M2b: size added to the model,js4_dist,raw,-0.0309,-0.0436,-0.0181,0.0,variance at boundary,4542,369,holds
+jumbo cutoff 180 kb instead of 200 kb,gc_dist_pp,raw,-1.4857,-2.1994,-0.7719,0.0,,4542,394,holds
+jumbo cutoff 180 kb instead of 200 kb,js4_dist,raw,-0.0059,-0.0163,0.0045,0.2661,variance at boundary,4542,394,weaker
+Tier 1 plus Tier 2 hosts,gc_dist_pp,raw,-1.7565,-2.5017,-1.0113,0.0,,4827,390,holds
+Tier 1 plus Tier 2 hosts,js4_dist,raw,-0.0071,-0.0179,0.0037,0.1977,variance at boundary,4827,390,weaker
+"RefSeq records only (source left out, it is constant)",gc_dist_pp,raw,1.306,0.458,2.1541,0.0025,,4295,122,fails
+"RefSeq records only (source left out, it is constant)",js4_dist,raw,0.0318,0.0192,0.0445,0.0,variance at boundary,4295,122,fails
+without integrase-carrying phages (integrase flag left out),gc_dist_pp,raw,-2.2146,-3.0941,-1.335,0.0,,3277,344,holds
+without integrase-carrying phages (integrase flag left out),js4_dist,raw,-0.0154,-0.0282,-0.0026,0.0181,variance at boundary,3277,344,holds
+host reference at species level only (genus fallback dropped),gc_dist_pp,raw,-1.6336,-2.4231,-0.844,0.0001,,4499,367,holds
+host reference at species level only (genus fallback dropped),js4_dist,raw,-0.007,-0.0185,0.0044,0.2297,variance at boundary,4499,367,weaker

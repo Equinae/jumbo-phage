@@ -1,0 +1,21 @@
+ranked_by,accession,phage_genus,host_unit,host_rank,length,jumbo,gc_phage,gc_host_mean,gc_dist_pp,js4_dist
+gc_dist_pp,NC_015937.1,unclassified,Thermus thermophilus,species,151483,0,32.625,69.193,36.567,0.612
+gc_dist_pp,NC_019521.1,unclassified,Sphingomonas paucimobilis,species,219372,1,31.313,65.688,34.375,0.596
+gc_dist_pp,LC727698.1,Wroclawvirus,Pseudomonas aeruginosa,species,284544,1,33.187,66.28,33.092,0.55
+gc_dist_pp,PX404145.1,Wroclawvirus,Pseudomonas aeruginosa,species,287890,1,33.216,66.28,33.064,0.55
+gc_dist_pp,PP408249.1,Wroclawvirus,Pseudomonas aeruginosa,species,286418,1,33.233,66.28,33.047,0.55
+gc_dist_pp,OR805295.1,Wroclawvirus,Pseudomonas aeruginosa,species,287267,1,33.297,66.28,32.983,0.549
+gc_dist_pp,OR142618.1,Wroclawvirus,Pseudomonas aeruginosa,species,286854,1,33.299,66.28,32.981,0.548
+gc_dist_pp,LC727697.1,Wroclawvirus,Pseudomonas aeruginosa,species,287165,1,33.315,66.28,32.965,0.548
+gc_dist_pp,OR805292.1,Wroclawvirus,Pseudomonas aeruginosa,species,288167,1,33.322,66.28,32.958,0.548
+gc_dist_pp,PX404147.1,Wroclawvirus,Pseudomonas aeruginosa,species,285430,1,33.341,66.28,32.939,0.548
+js4_dist,NC_015937.1,unclassified,Thermus thermophilus,species,151483,0,32.625,69.193,36.567,0.612
+js4_dist,NC_019521.1,unclassified,Sphingomonas paucimobilis,species,219372,1,31.313,65.688,34.375,0.596
+js4_dist,LC727698.1,Wroclawvirus,Pseudomonas aeruginosa,species,284544,1,33.187,66.28,33.092,0.55
+js4_dist,PX404145.1,Wroclawvirus,Pseudomonas aeruginosa,species,287890,1,33.216,66.28,33.064,0.55
+js4_dist,PP408249.1,Wroclawvirus,Pseudomonas aeruginosa,species,286418,1,33.233,66.28,33.047,0.55
+js4_dist,OR805295.1,Wroclawvirus,Pseudomonas aeruginosa,species,287267,1,33.297,66.28,32.983,0.549
+js4_dist,OR142618.1,Wroclawvirus,Pseudomonas aeruginosa,species,286854,1,33.299,66.28,32.981,0.548
+js4_dist,LC727697.1,Wroclawvirus,Pseudomonas aeruginosa,species,287165,1,33.315,66.28,32.965,0.548
+js4_dist,OR805292.1,Wroclawvirus,Pseudomonas aeruginosa,species,288167,1,33.322,66.28,32.958,0.548
+js4_dist,PX404147.1,Wroclawvirus,Pseudomonas aeruginosa,species,285430,1,33.341,66.28,32.939,0.548
