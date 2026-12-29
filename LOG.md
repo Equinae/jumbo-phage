@@ -117,3 +117,16 @@ src/03...
 - Pre-registered consequence: the H1 primary test is the jumbo coefficient in M2, labelled "taxonomic matching, not protein-based". H2 is descriptive only.
 
 H4 bootstrap (2000 resamples of family groups, exploratory). Adding tRNA count changed the jumbo coefficient by 0.14 pp (95% interval -0.02 to 0.36) for GC distance and by 0.0025 (-0.0003 to 0.0059) for 4-mer distance. Both intervals include zero, so H4 is not supported. No mechanism claim.
+
+
+## 2026-12-29 robustness checks, negative control, figure
+
+Ran 07_robustness.py, 07_negative_control.py and 07_figure.py as planned. The scripts were not changed after seeing the results.
+
+Jumbo coefficient in M2 (GC distance, registered value -1.73 pp). Same sign with the 180 kb cutoff (-1.49), Tier 1 plus Tier 2 (-1.76), without integrase-carrying phages (-2.22) and species-level hosts only (-1.63). The sign flips with RefSeq records only (+1.31, interval 0.46 to 2.15). Removing Straboviridae (41 jumbo phages) also flips it (+1.46); no other single family does. By section 7 of the pre-registration the M2 result is tentative.
+
+Size. The M1 size coefficient never changes sign when one family is removed (GC 4.07 to 4.59). Size bins among non-jumbo phages, GC against under 50 kb: 50 to 100 kb +0.19 (-0.15 to 0.52), 100 to 180 kb +3.03 (2.14 to 3.91), 180 to 200 kb +2.60 (1.34 to 3.86). This is a step at about 100 kb and then a plateau, not a smooth climb. Exploratory, all phages: the jumbo bin is +1.83 (0.80 to 2.86), below the 100 to 180 kb bin (+4.72).
+
+Negative control, 1000 shuffles of hosts within Gram type. Size trend: real 4.21, shuffled mean 2.24 (0.57 to 3.95), 0.5% of shuffles as large. Jumbo coefficient: real -1.73, shuffled range -0.89 to 2.28, 8.4% of shuffles as large in absolute value. About half of the size trend also appears with wrong hosts.
+
+Pre-registered checks not done, and why. Near-duplicate removal at Jaccard 0.6 and 0.95, genus-level host composition, the one-recorded-host subset, and matching threshold and 3 vs 5 controls. Each needs an earlier step to be re-run and there was no time. They are listed as limitations in the README.
