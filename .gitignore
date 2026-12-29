@@ -6,3 +6,4 @@ __pycache__/
 data/processed/genomes.fasta
 data/processed/proteins.faa
 data/processed/phage_kmers.csv
+data/processed/mmseqs/

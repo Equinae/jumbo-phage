@@ -100,3 +100,20 @@ src/03...
 - Far tail of GC distance is mostly Pseudomonas aeruginosa low-GC phages (Wroclawvirus, Phikzvirus). No bug found, nothing removed.
 - Genus-level and Tier 2 host references are about equally common among jumbo (13% / 5.4%) and non-jumbo (14% / 6.0%) phages.
 - Implementation choices made before any jumbo vs non-jumbo comparison: plasmids included in a host genome; plain mean over genomes; words counted inside each record, words with N skipped; phages without a host reference left out.
+
+
+### threshold chosen
+- Ran 05_lineage_units.py step 1 (MMseqs2, 30% identity, 50% coverage, 585,133 proteins of 4,827 phages). No outcome was loaded.
+- Containment histogram among 369 Tier 1 jumbo phages: lowest point is the 0.20 to 0.25 bin (317 pairs); real-relative humps start at 0.25. At 0.1 the largest unit is 162 jumbo phages (chaining); from 0.2 to 0.3 it is stable at 49.
+- Chosen linking threshold: 0.25 (right edge of the valley). Chosen before seeing any units, controls or outcomes at 0.25.
+- 0 jumbo phages with fewer than 10 protein clusters.
+
+### Gate 2 FAIL
+
+- Threshold 0.25, chosen from the containment histogram before any controls or outcomes were seen. The first run also printed jumbo-only unit counts for thresholds 0.1 to 0.8, with no controls or outcomes shown.
+- 51 units, 26 with 2 or more jumbo phages and 25 singletons. The largest unit has 49 jumbo phages (13%). Unit names are biologically coherent (for example *Phikzvirus*, T4-like).
+- Only 4 units have 3 or more controls at containment 0.25 or higher, covering 50 of 369 jumbo phages. Gate 2 FAIL (4 < 8).
+- For the other 22 multi-phage units, the closest non-jumbo relative has containment under 0.25 (20 of them under 0.15, the background level). Lowering the control threshold would compare jumbo phages with unrelated phages, so I did not.
+- Pre-registered consequence: the H1 primary test is the jumbo coefficient in M2, labelled "taxonomic matching, not protein-based". H2 is descriptive only.
+
+H4 bootstrap (2000 resamples of family groups, exploratory). Adding tRNA count changed the jumbo coefficient by 0.14 pp (95% interval -0.02 to 0.36) for GC distance and by 0.0025 (-0.0003 to 0.0059) for 4-mer distance. Both intervals include zero, so H4 is not supported. No mechanism claim.

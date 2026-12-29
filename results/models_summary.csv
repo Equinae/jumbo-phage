@@ -1,0 +1,22 @@
+hypothesis,model,outcome,scale,main,term,coef,ci_low,ci_high,p,n,n_groups,resid_skew,raw_skew,flags,std_effect,pct_diff,p_holm
+H3,M1,gc_dist_pp,raw,True,log10_length,4.20803,2.96927,5.44678,0.0,4542,933,0.23924,0.23924,,0.85513,,0.0
+H1,M2,gc_dist_pp,raw,True,jumbo,-1.72913,-2.51622,-0.94204,2e-05,4542,933,0.23403,0.23403,,-0.35138,,3e-05
+H1 check,M2b,gc_dist_pp,raw,True,jumbo,-3.60921,-4.47879,-2.73962,0.0,4542,933,0.28839,0.28839,,-0.73344,,
+H1 check,M2b,gc_dist_pp,raw,True,log10_length,6.91387,5.51079,8.31695,0.0,4542,933,0.28839,0.28839,,1.405,,
+H3,M1,js4_dist,raw,True,log10_length,0.05832,0.04009,0.07656,0.0,4542,933,0.32905,0.32905,variance at boundary,0.73994,,0.0
+H1,M2,js4_dist,raw,True,jumbo,-0.00823,-0.01967,0.00322,0.1588,4542,933,0.30797,0.30797,variance at boundary,-0.1044,,0.1588
+H1 check,M2b,js4_dist,raw,True,jumbo,-0.03086,-0.04362,-0.0181,0.0,4542,933,0.35125,0.35125,variance at boundary,-0.3915,,
+H1 check,M2b,js4_dist,raw,True,log10_length,0.08162,0.06102,0.10222,0.0,4542,933,0.35125,0.35125,variance at boundary,1.03557,,
+H3,M1,gc_dist_z,raw,True,log10_length,9.14796,6.79148,11.50444,0.0,4542,933,0.16628,0.16628,,0.9779,,
+H1,M2,gc_dist_z,raw,True,jumbo,-3.01962,-4.62836,-1.41087,0.00023,4542,933,0.12195,0.12195,,-0.32279,,
+H1 check,M2b,gc_dist_z,raw,True,jumbo,-7.2595,-9.03844,-5.48057,0.0,4542,933,0.18665,0.18665,,-0.77603,,
+H1 check,M2b,gc_dist_z,raw,True,log10_length,14.34934,11.66355,17.03513,0.0,4542,933,0.18665,0.18665,,1.53391,,
+H4,M2 (annotated only),gc_dist_pp,raw,True,jumbo,-1.72886,-2.51603,-0.94169,2e-05,4541,933,0.23414,0.23414,,-0.35133,,
+H4,M3,gc_dist_pp,raw,True,jumbo,-1.86907,-2.65959,-1.07854,0.0,4541,933,0.21309,0.21309,,-0.37982,,
+H4,M3,gc_dist_pp,raw,True,n_trna,0.03987,0.01855,0.06118,0.00025,4541,933,0.21309,0.21309,,0.0081,,
+H4,M2 (annotated only),js4_dist,raw,True,jumbo,-0.00822,-0.01967,0.00322,0.15906,4541,933,0.30803,0.30803,variance at boundary,-0.10434,,
+H4,M3,js4_dist,raw,True,jumbo,-0.01069,-0.02218,0.0008,0.06827,4541,933,0.28686,0.28686,variance at boundary,-0.1356,,
+H4,M3,js4_dist,raw,True,n_trna,0.00068,0.00037,0.00099,2e-05,4541,933,0.28686,0.28686,variance at boundary,0.00863,,
+H4,M2 (annotated only),gc_dist_z,raw,True,jumbo,-3.01833,-4.62725,-1.40941,0.00024,4541,933,0.12186,0.12186,,-0.32265,,
+H4,M3,gc_dist_z,raw,True,jumbo,-3.2402,-4.85484,-1.62556,8e-05,4541,933,0.09923,0.09923,,-0.34637,,
+H4,M3,gc_dist_z,raw,True,n_trna,0.0706,0.02656,0.11464,0.00168,4541,933,0.09923,0.09923,,0.00755,,
