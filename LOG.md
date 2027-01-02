@@ -130,3 +130,13 @@ Size. The M1 size coefficient never changes sign when one family is removed (GC 
 Negative control, 1000 shuffles of hosts within Gram type. Size trend: real 4.21, shuffled mean 2.24 (0.57 to 3.95), 0.5% of shuffles as large. Jumbo coefficient: real -1.73, shuffled range -0.89 to 2.28, 8.4% of shuffles as large in absolute value. About half of the size trend also appears with wrong hosts.
 
 Pre-registered checks not done, and why. Near-duplicate removal at Jaccard 0.6 and 0.95, genus-level host composition, the one-recorded-host subset, and matching threshold and 3 vs 5 controls. Each needs an earlier step to be re-run and there was no time. They are listed as limitations in the README.
+
+## 2026-12-31
+
+Hand review of largest distances
+NC_015937.1: NCBI host field is Thermus thermophilus HB27, matches the table.
+NC_019521.1: NCBI lab_host field is Sphingomonas paucimobilis, matches the table.
+LC727698.1: NCBI host field is Pseudomonas aeruginosa, matches the table.
+The large distances are therefore not caused by wrong host names. The other 7 Wroclawvirus records in the top ten were not opened one by one.s
+## 2027-01-02 B8 README, licence, environment
+README written from the B4 to B7 printouts. LICENSE, environment.yml and requirements.txt added. Privacy check done, no email address in the files or in the git history. Hand review of 3 of the 10 largest distances done, all three hosts match the table. Fresh-clone test still to do.
