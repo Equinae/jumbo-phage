@@ -140,3 +140,6 @@ LC727698.1: NCBI host field is Pseudomonas aeruginosa, matches the table.
 The large distances are therefore not caused by wrong host names. The other 7 Wroclawvirus records in the top ten were not opened one by one.s
 ## 2027-01-02 B8 README, licence, environment
 README written from the B4 to B7 printouts. LICENSE, environment.yml and requirements.txt added. Privacy check done, no email address in the files or in the git history. Hand review of 3 of the 10 largest distances done, all three hosts match the table. Fresh-clone test still to do.
+
+## 2027-01-02 fresh-clone test
+Cloned the repository into a clean folder and ran 06_models.py. Code check passed and all main numbers match the README. README run list now says BOOT=2000 is needed for the H4 bootstrap.

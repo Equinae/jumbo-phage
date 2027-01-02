@@ -136,7 +136,7 @@ Needs conda, about 15 GB of disk space and an internet connection. The raw downl
     python src/04_features.py
     python src/05_lineage_units.py             # first run prints the histogram
     THRESHOLD=0.25 python src/05_lineage_units.py
-    python src/06_models.py
+    BOOT=2000 python src/06_models.py          # BOOT=2000 runs the H4 bootstrap, about 10 minutes
     python src/06_diagnose_m2.py               # exploratory
     python src/07_robustness.py
     python src/07b_negative_control.py
